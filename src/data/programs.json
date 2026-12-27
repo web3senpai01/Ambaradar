@@ -1,0 +1,3115 @@
+{
+  "updatedAt": "2026-12-27T07:16:14Z",
+  "curatedBy": "@Senpai_o1",
+  "programs": [
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "popdex-epoch-2",
+      "name": "PopDEX Ambassador Program (Epoch 2)",
+      "project": "PopDEX",
+      "projectHandle": "@popdex_",
+      "projectXUrl": "https://x.com/popdex_",
+      "niche": "DeFi",
+      "rewardSummary": "$10,000 USDT cash prize pool for Epoch 2",
+      "rewardType": "Prize Pool",
+      "summary": "Earn points through content, trading, and referrals during Epoch 2 for a share of the $10,000 USDT pool.",
+      "requirements": [
+        "Create original content about PopDEX, trade, or refer active traders",
+        "Earn points across content, trading, invites and tasks",
+        "Active X presence in crypto/DeFi"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Trader / DeFi User",
+        "Thread Writer"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": "2027-01-24",
+      "deadlineLabel": "Ends Jan 24, 2027",
+      "verifiedSourceUrl": "https://x.com/popdex_/status/2135615069761475033",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://popdex.org/ambassador",
+      "featured": true,
+      "officialPostUrl": "https://x.com/popdex_/status/2135615069761475033"
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "coffer-ambassador",
+      "name": "Coffer Ambassador Program",
+      "project": "Coffer",
+      "projectHandle": "@coffer_so",
+      "projectXUrl": "https://x.com/coffer_so",
+      "niche": "DeFi",
+      "rewardSummary": "Monthly USDC rewards + $20 for every real LP you bring",
+      "rewardType": "Monthly USDC",
+      "summary": "For Solana LPs and DeFi explainers: monthly USDC, a $20 bonus per real liquidity provider referred, and a private circle of Solana LPs and creators.",
+      "requirements": [
+        "Provide liquidity on Solana and post about it",
+        "Explain DeFi in chats and X Spaces",
+        "Short 8-question application (about 3 minutes)"
+      ],
+      "idealRoles": [
+        "Trader / DeFi User",
+        "Content Creator",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "verifiedSourceUrl": "https://x.com/coffer_so/status/2130320367839261072",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://apply.coffer.so/ambassadors",
+      "officialPostUrl": "https://x.com/coffer_so/status/2130320367839261072"
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "vanta-ambassador-phase-6",
+      "name": "Vanta Ambassador Program (Phase 6)",
+      "project": "Vanta",
+      "projectHandle": "@Vanta_exchange",
+      "projectXUrl": "https://x.com/Vanta_exchange",
+      "niche": "DeFi",
+      "rewardSummary": "Shared milestone rewards, KOL perks and merch",
+      "rewardType": "Perks & Rewards",
+      "summary": "Long-term KOL partnership with Vanta: create content, onboard users and drive real trading activity on Vanta V2.0, with X engagement counting toward your Contribution Score.",
+      "requirements": [
+        "Active community and strong social presence",
+        "Audience interested in crypto, trading or Web3",
+        "Create content, onboard users and drive trading activity"
+      ],
+      "idealRoles": [
+        "KOL / Influencer",
+        "Trader / DeFi User",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Rolling (application form open)",
+      "verifiedSourceUrl": "https://x.com/Vanta_exchange/status/2133397202546639149",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfj2535qA8CO8UDqWMpYe394sT89cea3o7qfeiTI3r5mp3qqw/viewform",
+      "officialPostUrl": "https://x.com/Vanta_exchange/status/2133397202546639149"
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "baltex-ambassador",
+      "name": "Baltex Ambassador Program",
+      "project": "Baltex",
+      "projectHandle": "@baltexio",
+      "projectXUrl": "https://x.com/baltexio",
+      "niche": "DeFi",
+      "rewardSummary": "Monthly USDC pool up to $500 for top performers + 1.5x lifetime commissions",
+      "rewardType": "Monthly USDC",
+      "summary": "Promote Baltex cross-chain swaps with threads, videos and memes, and earn from a monthly USDC pool plus boosted lifetime commissions on users you bring.",
+      "requirements": [
+        "2K+ followers on X",
+        "Run crypto communities or post real alpha threads, videos, memes or breakdowns",
+        "Have a Baltex partner account (partner.baltex.io)"
+      ],
+      "idealRoles": [
+        "Thread Writer",
+        "KOL / Influencer",
+        "Community Builder"
+      ],
+      "minFollowers": "1K–5K",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "verifiedSourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdYtqV0LMqv_DgxDeHal57BRj618ztYcSvoP6vmO6XPcENe-w/viewform",
+      "verifiedSourceLabel": "Official Application Form (listed in @shelleymaeph roundup)",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdYtqV0LMqv_DgxDeHal57BRj618ztYcSvoP6vmO6XPcENe-w/viewform",
+      "officialPostUrl": null
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "quantarc-ambassador-cohort-2",
+      "name": "Quant Arc Ambassador Program (Cohort 2)",
+      "project": "Quant Arc",
+      "projectHandle": "@quantarcai",
+      "projectXUrl": "https://x.com/quantarcai",
+      "niche": "DeFi",
+      "rewardSummary": "Rewards and payouts scaled by contribution",
+      "rewardType": "Perks & Rewards",
+      "summary": "Grow the Quant Arc quant-strategy ecosystem through original write-ups, backtest walkthroughs, threads and community Spaces, with direct team access.",
+      "requirements": [
+        "Write about Quant Arc in your own voice",
+        "Be active in Discord and X regularly",
+        "Help new builders with strategies, backtesting and setup",
+        "Genuine interest in algorithmic trading"
+      ],
+      "idealRoles": [
+        "Thread Writer",
+        "Community Builder",
+        "Trader / DeFi User"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": "2027-01-14",
+      "deadlineLabel": "Apply by Jan 14, 2027",
+      "verifiedSourceUrl": "https://x.com/quantarcai/status/2135379420202385661",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://forms.gle/xA892m93c3AFmCr16",
+      "officialPostUrl": "https://x.com/quantarcai/status/2135379420202385661"
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "streak-creator-season-2",
+      "name": "STREAK Creator Program (Season 2)",
+      "project": "Streak.App",
+      "projectHandle": "@SwipeTheMarket",
+      "projectXUrl": "https://x.com/SwipeTheMarket",
+      "niche": "DeFi",
+      "rewardSummary": "$5,000 distributed monthly, split by points",
+      "rewardType": "Prize Pool",
+      "summary": "Create posts, memes and Telegram content about STREAK, earn points, and share a $5,000 monthly pool proportional to your contribution.",
+      "requirements": [
+        "Post on X or Telegram and tag @SwipeTheMarket",
+        "Submit content through the form (max twice per month)",
+        "Have a STREAK referral link and a BEP-20 wallet"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Video Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Monthly program",
+      "verifiedSourceUrl": "https://x.com/SwipeTheMarket/status/2135808214658699302",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfj9JQ5EDsJZloNRMJBkbArbForzfpeTfxl53mUFJNmfAuLQA/viewform",
+      "officialPostUrl": "https://x.com/SwipeTheMarket/status/2135808214658699302"
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "bybit-ambassador",
+      "name": "Bybit Ambassador Program",
+      "project": "Bybit",
+      "projectHandle": "@Bybit_Official",
+      "projectXUrl": "https://x.com/Bybit_Official",
+      "niche": "CEX & Exchanges",
+      "rewardSummary": "Monthly base reward + merch + early product briefs",
+      "rewardType": "Monthly USDC",
+      "summary": "Become the voice of Bybit as a community moderator or content creator across Telegram, Discord, Reddit, X, Instagram, TikTok and YouTube.",
+      "requirements": [
+        "18 or older, Bybit account, eligible region",
+        "Content track: one public account at least 6 months old with 400+ genuine followers",
+        "At least 3 original posts per week over the past 3 months",
+        "Moderation track: community support or hosting experience"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "verifiedSourceUrl": "https://announcements.bybit.com/article/ambassador-program-become-the-voice-of-bybit--art8ae981087ce6/",
+      "verifiedSourceLabel": "Official Bybit Announcement (Dec 21, 2026)",
+      "applyUrl": "https://announcements.bybit.com/article/ambassador-program-become-the-voice-of-bybit--art8ae981087ce6/",
+      "featured": true,
+      "officialPostUrl": null
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "binance-creator-network",
+      "name": "Binance Creator Network",
+      "project": "Binance",
+      "projectHandle": "@binance",
+      "projectXUrl": "https://x.com/binance",
+      "niche": "CEX & Exchanges",
+      "rewardSummary": "Bi-weekly creator competitions with prize pools for top creators",
+      "rewardType": "Prize Pool",
+      "summary": "Ongoing creator community with bi-weekly content challenges, educational resources and exclusive content opportunities in the Binance ecosystem.",
+      "requirements": [
+        "Create crypto content",
+        "Open for supported regions only",
+        "Join through the official Binance Creator Network page"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Video Creator",
+        "Thread Writer"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Always open",
+      "verifiedSourceUrl": "https://www.binance.com/en/learn/creatornetwork",
+      "verifiedSourceLabel": "Official Binance Page",
+      "applyUrl": "https://www.binance.com/en/learn/creatornetwork",
+      "officialPostUrl": null
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "okx-emerging-creator-hub",
+      "name": "OKX Emerging Creator Hub",
+      "project": "OKX",
+      "projectHandle": "@okx",
+      "projectXUrl": "https://x.com/okx",
+      "niche": "CEX & Exchanges",
+      "rewardSummary": "Up to $200 per eligible content piece + up to $600 monthly growth rewards",
+      "rewardType": "Fixed / Per Post",
+      "summary": "Always-on creator hub for original content about crypto, trading, Web3 and tech. Applications are reviewed monthly and up to four pieces per month count for rewards.",
+      "requirements": [
+        "Create original content on crypto, trading, finance, Web3 or tech",
+        "Audience in an eligible OKX region",
+        "Submit up to four eligible pieces per month"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Video Creator",
+        "Thread Writer"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Always open (monthly review)",
+      "verifiedSourceUrl": "https://www.okx.com/campaigns/create-grow-earn-with-okx",
+      "verifiedSourceLabel": "Official OKX Campaign Page",
+      "applyUrl": "https://www.okx.com/campaigns/create-grow-earn-with-okx",
+      "featured": true,
+      "officialPostUrl": null
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "ocean-network-ambassador",
+      "name": "Ocean Network Ambassador Program",
+      "project": "Ocean Network",
+      "projectHandle": "@oceanprotocol",
+      "projectXUrl": "https://x.com/oceanprotocol",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "Monthly USDC pool split by points, plus top-performer bonuses",
+      "rewardType": "Monthly USDC",
+      "summary": "Content-first program: explain Ocean Network through short videos, tutorials, infographics and X carousels, earning monthly points for quality and reach.",
+      "requirements": [
+        "Have created content before (or pass a skills assessment)",
+        "Active on YouTube, X, Medium, Mirror or Reddit",
+        "At least two approved submissions per monthly cycle",
+        "Clear written or spoken English"
+      ],
+      "idealRoles": [
+        "Video Creator",
+        "Thread Writer",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Rolling (spots limited)",
+      "verifiedSourceUrl": "https://oceanambassadors.notion.site/Ocean-Network-Ambassador-Program-350f237ffa36807b9ef9dbf8ba28e6fa",
+      "verifiedSourceLabel": "Official Program Page (Notion, Status: Open)",
+      "applyUrl": "https://forms.gle/9buWtn8JetNWHVhFA",
+      "officialPostUrl": null
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "botanika-ambassador",
+      "name": "Botanika Ambassador Program",
+      "project": "Botanika",
+      "projectHandle": "@botanika_sol",
+      "projectXUrl": "https://x.com/botanika_sol",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "Ambassador role and rewards (amount not listed)",
+      "rewardType": "Perks & Rewards",
+      "summary": "Help grow Botanika's storage, AI and DePIN data layer on Solana across X, Discord and Telegram through content and daily community presence.",
+      "requirements": [
+        "Active on X with at least 300 followers",
+        "Willing to be present daily in Discord and Telegram",
+        "Can explain decentralized storage, DePIN and AI tools simply"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "verifiedSourceUrl": "https://x.com/botanika_sol/status/2132824468703596938",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSf37k3-kFkbJN3UVGlqMeRajU7kWGRBpDD8-02RdQkUo9LQuQ/viewform",
+      "officialPostUrl": "https://x.com/botanika_sol/status/2132824468703596938"
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "alphea-ambassador",
+      "name": "ALPHEA Ambassador Program",
+      "project": "ALPHEA",
+      "projectHandle": "@alpheanetwork",
+      "projectXUrl": "https://x.com/alpheanetwork",
+      "niche": "AI & Web3",
+      "rewardSummary": "Ambassador role + future rewards",
+      "rewardType": "Perks & Rewards",
+      "summary": "Explain ALPHEA's AI-native execution infrastructure in plain language and keep the community active across X, Telegram and Discord.",
+      "requirements": [
+        "Active on X with at least 300 followers and an engaged audience",
+        "Daily presence in Discord and Telegram",
+        "Break down AI-native infrastructure in plain language"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator",
+        "Thread Writer"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "verifiedSourceUrl": "https://x.com/alpheanetwork/status/2133520370640572632",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLScM_PLZ9A6FglzHTHIST7-Q27Iifze5ynOxeVOv-Yil8hBexA/viewform",
+      "officialPostUrl": "https://x.com/alpheanetwork/status/2133520370640572632"
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "lebrel-ambassador",
+      "name": "Lebrel Ambassador Program",
+      "project": "Lebrel AI",
+      "projectHandle": "@LebrelAI",
+      "projectXUrl": "https://x.com/LebrelAI",
+      "niche": "AI & Web3",
+      "rewardSummary": "Ambassador rewards (amount not listed)",
+      "rewardType": "Perks & Rewards",
+      "summary": "Represent Lebrel, a verifiable AI hub on Solana, through educational content, product demos, technical content or videos.",
+      "requirements": [
+        "Creators, developers or community members passionate about AI",
+        "Share your social profiles and languages",
+        "Describe how you would contribute"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Developer / Technical",
+        "Video Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "verifiedSourceUrl": "https://x.com/LebrelAI/status/2133940363400471003",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://forms.gle/o7LFqrrQ6iMPawD79",
+      "officialPostUrl": "https://x.com/LebrelAI/status/2133940363400471003"
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "action-model-ambassador-creator",
+      "name": "Action Model Ambassador & Creator Program",
+      "project": "Action Model",
+      "projectHandle": "@ActionModelAI",
+      "projectXUrl": "https://x.com/ActionModelAI",
+      "niche": "AI & Web3",
+      "rewardSummary": "Exclusive rewards, early access and community roles",
+      "rewardType": "Perks & Rewards",
+      "summary": "Join the Action Model Ambassador Network to educate and grow communities around community-owned AI automation.",
+      "requirements": [
+        "Passionate about AI and Web3",
+        "Enjoy creating content or growing communities",
+        "Apply through the official ambassador page"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "verifiedSourceUrl": "https://x.com/ActionModelAI/status/2133569060738891856",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://actionmodel.com/ambassadors",
+      "officialPostUrl": "https://x.com/ActionModelAI/status/2133569060738891856"
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "de1-ambassador",
+      "name": "De¹ Ambassador Program",
+      "project": "De¹",
+      "projectHandle": "@De1_ai",
+      "projectXUrl": "https://x.com/De1_ai",
+      "niche": "AI & Web3",
+      "rewardSummary": "Future rewards after a two-week trial (subject to eligibility)",
+      "rewardType": "Perks & Rewards",
+      "summary": "Creators and community builders start with a two-week trial, then join the long-term De¹ ambassador program for agentic finance.",
+      "requirements": [
+        "Share your X and Discord profiles",
+        "Provide 2–3 examples of original content or community work",
+        "Pick contribution tracks such as content, video, community growth or regional building"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder",
+        "Thread Writer"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "verifiedSourceUrl": "https://x.com/De1_ai/status/2133192924472942791",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://forms.gle/64hymQaaSAKLpipT8",
+      "officialPostUrl": "https://x.com/De1_ai/status/2133192924472942791"
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "rocx-global-ambassador-2027",
+      "name": "RocX Global Ambassador Program 2027",
+      "project": "RocX",
+      "projectHandle": "@RocX_official",
+      "projectXUrl": "https://x.com/RocX_official",
+      "niche": "AI & Web3",
+      "rewardSummary": "Ambassador rewards (pool not listed)",
+      "rewardType": "Perks & Rewards",
+      "summary": "RocX is recruiting KOLs, influencers and content creators for 2027, focused on the US, Europe and LATAM, to create original content and grow local communities.",
+      "requirements": [
+        "Strong presence on X, YouTube, TikTok or Telegram",
+        "Active in your local crypto community",
+        "Publish original RocX content and register it with PoA"
+      ],
+      "idealRoles": [
+        "KOL / Influencer",
+        "Content Creator",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Rolling (Jan 2027 intake)",
+      "verifiedSourceUrl": "https://x.com/RocX_official/status/2136001298956984574",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://forms.gle/r2JPsdmGqk79MQPk7",
+      "officialPostUrl": "https://x.com/RocX_official/status/2136001298956984574"
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "instabox-ambassador",
+      "name": "InstaBox Ambassador Program",
+      "project": "InstaBox",
+      "projectHandle": "@instabox_sh",
+      "projectXUrl": "https://x.com/instabox_sh",
+      "niche": "AI & Web3",
+      "rewardSummary": "$100+/month in compute credits + 25% of referral paid usage for 12 months",
+      "rewardType": "Commission / RevShare",
+      "summary": "Build a project, teach a workshop or publish a guide using InstaBox cloud computers for AI agents, and earn credits plus referral commission.",
+      "requirements": [
+        "Describe a project or tutorial you would build on InstaBox",
+        "Share your website or social channel and audience",
+        "At least one contribution a month (social posts optional)"
+      ],
+      "idealRoles": [
+        "Developer / Technical",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "verifiedSourceUrl": "https://instabox.sh/blog/ambassador-program",
+      "verifiedSourceLabel": "Official InstaBox Blog",
+      "applyUrl": "https://partners.dub.co/instabox/apply",
+      "officialPostUrl": null
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "boat-ambassadors",
+      "name": "Boat Ambassador Program",
+      "project": "Boat",
+      "projectHandle": "@boatdotdev",
+      "projectXUrl": "https://x.com/boatdotdev",
+      "niche": "AI & Web3",
+      "rewardSummary": "$100/month compute credits + 25% of referral payments for 12 months",
+      "rewardType": "Commission / RevShare",
+      "summary": "Build in public on Boat's cloud VM fleets for agents, post weekly, and earn credits plus a share of what the people you bring pay.",
+      "requirements": [
+        "Build on Boat and post about it at least once a week",
+        "Exclusive: no ambassador deals with other cloud sandbox or VM providers",
+        "Switching from another program? Say so when you apply"
+      ],
+      "idealRoles": [
+        "Developer / Technical",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "verifiedSourceUrl": "https://x.com/boatdotdev/status/2134682149202661842",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://partners.dub.co/boat",
+      "officialPostUrl": "https://x.com/boatdotdev/status/2134682149202661842"
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "tangem-ambassador",
+      "name": "Tangem Ambassador Program",
+      "project": "Tangem",
+      "projectHandle": "@Tangem",
+      "projectXUrl": "https://x.com/Tangem",
+      "niche": "Wallets & Payments",
+      "rewardSummary": "Boosted referral commissions, Tangem products, merch and special opportunities",
+      "rewardType": "Perks & Rewards",
+      "summary": "Help others discover simple, secure self-custody with Tangem through content, community activities, AMAs and local events.",
+      "requirements": [
+        "No large audience needed",
+        "Interest in crypto and willingness to share your experience",
+        "Consistent contribution to content, missions or community activities"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "verifiedSourceUrl": "https://tangem.typeform.com/Ambassador",
+      "verifiedSourceLabel": "Official Tangem Application Form",
+      "applyUrl": "https://tangem.typeform.com/Ambassador",
+      "officialPostUrl": null
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "tria-ambassador",
+      "name": "Tria Ambassador Program",
+      "project": "Tria",
+      "projectHandle": "@useTria",
+      "projectXUrl": "https://x.com/useTria",
+      "niche": "Wallets & Payments",
+      "rewardSummary": "USDC commissions on card sales, card spend and futures fees",
+      "rewardType": "Commission / RevShare",
+      "summary": "Earn recurring USDC across three streams: every Tria card your referrals activate, their card spend, and futures fees on Tria-connected venues.",
+      "requirements": [
+        "Best for people who run a community or move volume",
+        "Existing ambassadors sponsor new ones; others can request an invite",
+        "Team personally reviews each application"
+      ],
+      "idealRoles": [
+        "KOL / Influencer",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "verifiedSourceUrl": "https://ambassador.tria.so",
+      "verifiedSourceLabel": "Official Tria Ambassador Site",
+      "applyUrl": "https://ambassador.tria.so",
+      "officialPostUrl": null
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "zoi-ambassador",
+      "name": "Zoi Ambassador Program",
+      "project": "Zoi Network",
+      "projectHandle": "@zoi_network",
+      "projectXUrl": "https://x.com/zoi_network",
+      "niche": "Wallets & Payments",
+      "rewardSummary": "Ambassador role and rewards in upcoming batches",
+      "rewardType": "Perks & Rewards",
+      "summary": "Apply, complete the 5 Zoi Academy lessons and pass the exam, then bring 5 new active members within 30 days to qualify for upcoming ambassador batches.",
+      "requirements": [
+        "Submit an application on the Zoi ambassador site",
+        "Complete Zoi Academy and pass the exam",
+        "Bring 5 new active members within 30 days of passing"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Rolling (batch-based)",
+      "verifiedSourceUrl": "https://x.com/zoi_network/status/2133977678633959806",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://ambassador.zoi.network/apply",
+      "officialPostUrl": "https://x.com/zoi_network/status/2133977678633959806"
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "utorg-ambassador",
+      "name": "Utorg Ambassador Program",
+      "project": "Utorg",
+      "projectHandle": "@utorgcom",
+      "projectXUrl": "https://x.com/utorgcom",
+      "niche": "Wallets & Payments",
+      "rewardSummary": "€20–€40 per new card user, or €60 per first-time depositor, paid monthly in USDC",
+      "rewardType": "Commission / RevShare",
+      "summary": "Get paid for every new user who downloads Utapp, passes KYC and gets a free Utorg crypto card, with higher rates for higher volume.",
+      "requirements": [
+        "Contact the Utorg team by email or Telegram to agree terms",
+        "Choose a CPA model",
+        "No bots or incentivized installs"
+      ],
+      "idealRoles": [
+        "KOL / Influencer",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "verifiedSourceUrl": "https://utorg.com/blog/become-a-utorg-ambassador-and-get-paid-for-every-new-card-user-you-bring-to-utapp",
+      "verifiedSourceLabel": "Official Utorg Blog",
+      "applyUrl": "https://utorg.com/blog/become-a-utorg-ambassador-and-get-paid-for-every-new-card-user-you-bring-to-utapp",
+      "officialPostUrl": null
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "mecone-creator-program",
+      "name": "Mecone Creator Program",
+      "project": "Mecone",
+      "projectHandle": "@meconemarkets",
+      "projectXUrl": "https://x.com/meconemarkets",
+      "niche": "Creator Networks",
+      "rewardSummary": "$25 per approved post, $50 per approved video, bonuses up to $250/month",
+      "rewardType": "Fixed / Per Post",
+      "summary": "Explain what Mecone does on X in posts or videos, working from a weekly topic brief, and get paid for every approved piece.",
+      "requirements": [
+        "Accounts start at 1K followers",
+        "Posting and reply activity matters more than size",
+        "Submit your X handle, one post or video, and one opening line"
+      ],
+      "idealRoles": [
+        "Thread Writer",
+        "Video Creator",
+        "Content Creator"
+      ],
+      "minFollowers": "1K–5K",
+      "deadline": null,
+      "deadlineLabel": "Pilot cohort, applications open",
+      "verifiedSourceUrl": "https://mecone.trade/creators",
+      "verifiedSourceLabel": "Official Mecone Creator Page",
+      "applyUrl": "https://mecone.trade/creators",
+      "officialPostUrl": null
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "rally-inner-circle",
+      "name": "Rally Inner Circle",
+      "project": "Rally",
+      "projectHandle": "@RallyOnChain",
+      "projectXUrl": "https://x.com/RallyOnChain",
+      "niche": "Creator Networks",
+      "rewardSummary": "Paid creator campaigns on X; creators can set their own rates",
+      "rewardType": "Fixed / Per Post",
+      "summary": "Rally is a creator marketing platform for crypto on X. Build your creator profile to join campaigns and get picked by projects for collaborations.",
+      "requirements": [
+        "Create a creator profile on Rally",
+        "Post on X for campaigns",
+        "Quality and niche are reviewed for targeted collaborations"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "KOL / Influencer",
+        "Thread Writer"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Always open",
+      "verifiedSourceUrl": "https://www.rally.fun",
+      "verifiedSourceLabel": "Official Rally Site",
+      "applyUrl": "https://app.rally.fun/profile/",
+      "officialPostUrl": null
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "id": "solana-university-ambassador",
+      "name": "Solana University Ambassador Program",
+      "project": "Solana",
+      "projectHandle": "@solana_devs",
+      "projectXUrl": "https://x.com/solana_devs",
+      "niche": "Campus & Student",
+      "rewardSummary": "Semester stipend in USDC + event funding and merch",
+      "rewardType": "Stipend / Grants",
+      "summary": "Undergraduate students bring Solana to campus for one semester (Jan–May) by running workshops, weekly build nights and a Demo Day.",
+      "requirements": [
+        "18+ and enrolled as an undergraduate",
+        "Graduating May 2027 or later",
+        "Available 4–6 hours each week, January through May",
+        "Not a formal ambassador for a competing chain"
+      ],
+      "idealRoles": [
+        "Student / Campus",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": "2027-01-08",
+      "deadlineLabel": "Apply by Jan 8, 2027",
+      "verifiedSourceUrl": "https://x.com/solana_devs/status/2135831265500606572",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://solana.com/university",
+      "featured": true,
+      "officialPostUrl": "https://x.com/solana_devs/status/2135831265500606572"
+    },
+    {
+      "id": "vara-network-ambassador",
+      "name": "Vara Network Ambassador Program",
+      "project": "Vara Network",
+      "projectHandle": "@VaraNetwork",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "Selective task incentives, event support, merch and senior roles",
+      "rewardType": "Perks & Rewards",
+      "summary": "Apply through the official Vara form to contribute as a technical builder, writer, event organizer or community lead.",
+      "requirements": [
+        "Open to technical contributors, writers, event organizers and community leaders",
+        "Form asks for region, social profiles and language skills",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Developer / Technical",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://vara.network/ambassadors/apply",
+      "verifiedSourceLabel": "Official Vara Application Page",
+      "applyUrl": "https://vara.network/ambassadors/apply",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/VaraNetwork",
+      "officialPostUrl": null
+    },
+    {
+      "id": "soneium-ambassador",
+      "name": "Soneium Ambassador Program",
+      "project": "Soneium",
+      "projectHandle": "@soneium",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "Recognition, team resources, event support and community rewards",
+      "rewardType": "Perks & Rewards",
+      "summary": "Sony-backed Soneium ambassador program for community contributors who onboard users, host meetups and support builders.",
+      "requirements": [
+        "Community contributors welcome, including past Soneium community program members",
+        "Onboard users, answer questions, host meetups and support builders",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://soneium.org/en/blog/soneium-ambassador-program/",
+      "verifiedSourceLabel": "Official Soneium Blog",
+      "applyUrl": "https://form.typeform.com/to/yXfi1CeG",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/soneium",
+      "officialPostUrl": null
+    },
+    {
+      "id": "etc-ambassador-program",
+      "name": "ETC Ambassador Program",
+      "project": "ETC Grants DAO",
+      "projectHandle": "@ETCGrantsDao",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "Points redeemable for ETC after a one-month trial",
+      "rewardType": "Perks & Rewards",
+      "summary": "ETC Grants DAO ambassador program with community, student and content tracks. Approved points can be redeemed for ETC.",
+      "requirements": [
+        "Open worldwide to students, content creators and community builders",
+        "English or Chinese",
+        "File monthly reports; KYC required before first redemption"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder",
+        "Student / Campus"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdKV_L1Xk6tEEsuVBqhsTntYTi5zGctz6wvEZK6LOfrj_Hvkw/viewform",
+      "verifiedSourceLabel": "Official ETC Ambassador Application Form",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdKV_L1Xk6tEEsuVBqhsTntYTi5zGctz6wvEZK6LOfrj_Hvkw/viewform",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/ETCGrantsDao",
+      "officialPostUrl": null
+    },
+    {
+      "id": "guardis-ambassador",
+      "name": "Guardis Ambassador Program",
+      "project": "Guardis",
+      "projectHandle": "@guardis_io",
+      "niche": "DeFi",
+      "rewardSummary": "Ambassador role and rewards (amount not listed)",
+      "rewardType": "Perks & Rewards",
+      "summary": "Grow Guardis, the smart-money and intelligence layer for on-chain trading, through content and community work on X, Discord and Telegram.",
+      "requirements": [
+        "300+ followers preferred on X",
+        "Create content and grow the community across X, Discord and Telegram",
+        "Active presence in on-chain trading communities"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder",
+        "Trader / DeFi User"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfBYL9kbjvIs05_m1-HN0gui0oaOt709qEKE2DxotC5T2jqrg/viewform",
+      "verifiedSourceLabel": "Official Guardis Application Form",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfBYL9kbjvIs05_m1-HN0gui0oaOt709qEKE2DxotC5T2jqrg/viewform",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/guardis_io",
+      "officialPostUrl": null
+    },
+    {
+      "id": "zentra-fi-ambassador",
+      "name": "Zentra Fi Ambassador Program",
+      "project": "Zentra Fi",
+      "projectHandle": "@ZENTRA_Hq",
+      "niche": "DeFi",
+      "rewardSummary": "Ambassador role after a two-week trial (amount not listed)",
+      "rewardType": "Perks & Rewards",
+      "summary": "Join Zentra Fi, a lending and yield protocol on Canton Network, as a creator, builder or community contributor.",
+      "requirements": [
+        "Creators, builders and contributors",
+        "Selected applicants start with a two-week trial",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder",
+        "Trader / DeFi User"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdsx4OOQAqZgsNSXzsrzMMQIsxkeZ3KxuFP4zVoL0TB9P5M-A/viewform",
+      "verifiedSourceLabel": "Official Zentra Fi Application Form",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdsx4OOQAqZgsNSXzsrzMMQIsxkeZ3KxuFP4zVoL0TB9P5M-A/viewform",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/ZENTRA_Hq",
+      "officialPostUrl": null
+    },
+    {
+      "id": "decentrawood-ambassador",
+      "name": "Decentrawood Ambassador Program",
+      "project": "Decentrawood",
+      "projectHandle": "@decentrawood",
+      "niche": "Gaming & Metaverse",
+      "rewardSummary": "$DEOD rewards, with curator notes citing up to $500/week for top contributors",
+      "rewardType": "Perks & Rewards",
+      "summary": "Represent the Decentrawood gaming and metaverse ecosystem. The program lists 30 ambassador spots.",
+      "requirements": [
+        "Creators, developers, marketers, gamers and community members",
+        "30 ambassador spots",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder",
+        "Video Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://decentrawood.com/ambassador",
+      "verifiedSourceLabel": "Official Decentrawood Ambassador Page",
+      "applyUrl": "https://decentrawood.com/ambassador",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/decentrawood",
+      "officialPostUrl": null
+    },
+    {
+      "id": "stepup-giwa-ambassador",
+      "name": "StepUp by GIWA Ambassador Program",
+      "project": "StepUp by GIWA",
+      "projectHandle": "@GiwaStepUp",
+      "niche": "DePIN & RWA",
+      "rewardSummary": "USDC / $SUP for high contributors, ambassador gear and monthly rewards",
+      "rewardType": "Monthly USDC",
+      "summary": "StepUp ambassador program for runners and creators active on X, Instagram, Threads or Telegram.",
+      "requirements": [
+        "Active on X or other creator platforms; runners especially welcome",
+        "Anyone can apply",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://x.com/GiwaStepUp/status/2134952014014808534",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://forms.gle/2xiM4vPq4RgoV8jJ8",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/GiwaStepUp",
+      "officialPostUrl": "https://x.com/GiwaStepUp/status/2134952014014808534"
+    },
+    {
+      "id": "anystock-ambassador",
+      "name": "Anystock Ambassador Program",
+      "project": "AnyStock",
+      "projectHandle": "@anystock_xyz",
+      "niche": "DeFi",
+      "rewardSummary": "Ambassador rewards for creating, sharing and bringing people in (amount not listed)",
+      "rewardType": "Perks & Rewards",
+      "summary": "Official Anystock post says the ambassador program is open. Comment \"Ambassador\" and the team DMs you.",
+      "requirements": [
+        "Comment \"Ambassador\" on the official post to get a DM",
+        "Create, share and bring people in",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://x.com/anystock_xyz/status/2134711562191475089",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://x.com/anystock_xyz/status/2134711562191475089",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/anystock_xyz",
+      "officialPostUrl": "https://x.com/anystock_xyz/status/2134711562191475089"
+    },
+    {
+      "id": "heft-press-ambassador",
+      "name": "Heft Press Ambassador Program",
+      "project": "Heft",
+      "projectHandle": "@Heft_official",
+      "niche": "Wallets & Payments",
+      "rewardSummary": "30-day program: 5,000 GRAM + 5,000,000 $HEFT",
+      "rewardType": "Prize Pool",
+      "summary": "Creator ambassador program on TON. Approved creators post about Heft and earn points on a leaderboard.",
+      "requirements": [
+        "Only airdrop-eligible wallets can apply",
+        "Apply from the Heft Press card in the Heft app with your X handle or Telegram channel",
+        "Up to 3 submissions a day"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Thread Writer",
+        "Video Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": "2027-01-20",
+      "deadlineLabel": "30-day program from Dec 21, 2026",
+      "verifiedSourceUrl": "https://x.com/Heft_official/status/2135044239268499798",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://x.com/Heft_official/status/2135044239268499798",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "projectXUrl": "https://x.com/Heft_official",
+      "officialPostUrl": "https://x.com/Heft_official/status/2135044239268499798"
+    },
+    {
+      "id": "computesdk-ambassador",
+      "name": "ComputeSDK Ambassador Program",
+      "project": "ComputeSDK",
+      "projectHandle": "@computesdk",
+      "niche": "AI & Web3",
+      "rewardSummary": "$100 in sandbox credits, growing up to $500+/month",
+      "rewardType": "Monthly USDC",
+      "summary": "ComputeSDK ambassador program for people who use and promote sandbox infrastructure. Applications are by DM.",
+      "requirements": [
+        "DM the official ComputeSDK account with your application",
+        "Credits cover 35+ sandbox providers",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Developer / Technical",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://x.com/computesdk/status/2136086589725917627",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://x.com/computesdk/status/2136086589725917627",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/computesdk",
+      "officialPostUrl": "https://x.com/computesdk/status/2136086589725917627"
+    },
+    {
+      "id": "slothcoin-ambassador",
+      "name": "Sloth Coin Ambassador Program",
+      "project": "Sloth Coin",
+      "projectHandle": "@SlothCoinSLOC",
+      "niche": "DePIN & RWA",
+      "rewardSummary": "Ambassador rewards for content and community growth (amount not listed)",
+      "rewardType": "Perks & Rewards",
+      "summary": "Conservation-backed Sloth Coin ambassador program for people who post, educate and support the community on X and Telegram.",
+      "requirements": [
+        "300+ followers on X",
+        "Post about Sloth Coin and rainforest conservation",
+        "Support community culture on X and Telegram"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://x.com/SlothCoinSLOC/status/2133535056681415024",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdWwL3KEWanvFWpESUHL7fGA1nNxUVCkzeB0ic1psTxTY_buw/viewform",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/SlothCoinSLOC",
+      "officialPostUrl": "https://x.com/SlothCoinSLOC/status/2133535056681415024"
+    },
+    {
+      "id": "quantum-shield-ambassador",
+      "name": "Quantum Shield Ambassador Program",
+      "project": "Quantum Shield",
+      "projectHandle": "@quantums_shield",
+      "niche": "Wallets & Payments",
+      "rewardSummary": "Monthly USDT and USDC payouts based on content, engagement and referrals",
+      "rewardType": "Monthly USDC",
+      "summary": "Privacy wallet ambassador program. Publish original privacy content, climb the leaderboard and refer users.",
+      "requirements": [
+        "Publish original Web3 privacy posts",
+        "Leaderboard and referral activity",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Thread Writer"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://quantumsshield.com/ambassadors/",
+      "verifiedSourceLabel": "Official Quantum Shield Ambassador Page",
+      "applyUrl": "https://quantumsshield.com/ambassadors/",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/quantums_shield",
+      "officialPostUrl": null
+    },
+    {
+      "id": "lbank-mutuals-creator",
+      "name": "LBank Mutuals Creator & Ambassador Program",
+      "project": "LBank",
+      "projectHandle": "@LBank_Exchange",
+      "niche": "CEX & Exchanges",
+      "rewardSummary": "Share of a $1M creator fund, referral commissions and milestone incentives",
+      "rewardType": "Commission / RevShare",
+      "summary": "Global LBank creator program for content creators, analysts and community leaders. Judged on content quality, not follower count.",
+      "requirements": [
+        "Content creators, market analysts and community builders",
+        "Form asks for LBank UID",
+        "No follower minimum; quality over follower count"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "KOL / Influencer",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "featured": true,
+      "verifiedSourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSciE0jSY_Y77kyYHwgs5ZRwfMzUZLd7mEkjNbr6IVYQ35OWMQ/viewform",
+      "verifiedSourceLabel": "Official LBank Mutuals Application Form",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSciE0jSY_Y77kyYHwgs5ZRwfMzUZLd7mEkjNbr6IVYQ35OWMQ/viewform",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/LBank_Exchange",
+      "officialPostUrl": null
+    },
+    {
+      "id": "startale-campus-ambassador",
+      "name": "Startale Campus Ambassador Program",
+      "project": "Startale",
+      "projectHandle": "@StartaleApp",
+      "niche": "Campus & Student",
+      "rewardSummary": "$3 USDSC for every friend who makes a first purchase, no cap",
+      "rewardType": "Commission / RevShare",
+      "summary": "Campus ambassador program for university students. Share your code and earn when invited friends make their first purchase.",
+      "requirements": [
+        "University students 18+",
+        "Applications open Dec 1 to Dec 31, 2026 UTC",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Student / Campus",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": "2026-12-31",
+      "deadlineLabel": "Apply by Dec 31, 2026",
+      "featured": true,
+      "verifiedSourceUrl": "https://startale.com/en/app/ambassador",
+      "verifiedSourceLabel": "Official Startale Campus Ambassador Page",
+      "applyUrl": "https://startaleapp.typeform.com/ambassador",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "projectXUrl": "https://x.com/StartaleApp",
+      "officialPostUrl": null
+    },
+    {
+      "id": "orbinum-ambassador",
+      "name": "Orbinum Ambassador Program",
+      "project": "Orbinum Network",
+      "projectHandle": "@orbinumnetwork",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "Ecosystem opportunities and eligibility for later ecosystem rewards",
+      "rewardType": "Perks & Rewards",
+      "summary": "First ambassador program for Orbinum, a privacy-focused Substrate L1 with EVM compatibility.",
+      "requirements": [
+        "Fill the official application form",
+        "Selected applicants contacted via Discord or Telegram",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator",
+        "Developer / Technical"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://forms.gle/GKk6rv2RzavsV7YX6",
+      "verifiedSourceLabel": "Official Orbinum Application Form",
+      "applyUrl": "https://forms.gle/GKk6rv2RzavsV7YX6",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/orbinumnetwork",
+      "officialPostUrl": null
+    },
+    {
+      "id": "midnight-nightforce",
+      "name": "Midnight Nightforce Ambassador Program",
+      "project": "Midnight",
+      "projectHandle": "@MidnightNtwrk",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "Ambassador recognition, community roles and ecosystem perks",
+      "rewardType": "Perks & Rewards",
+      "summary": "Midnight Nightforce is the official ambassador track for community members growing the privacy network.",
+      "requirements": [
+        "Community members who can represent Midnight",
+        "Application through the official Nightforce page",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://midnight.network/nightforce",
+      "verifiedSourceLabel": "Official Midnight Nightforce Page",
+      "applyUrl": "https://midnight.network/nightforce",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/MidnightNtwrk",
+      "officialPostUrl": null
+    },
+    {
+      "id": "stellar-ambassador",
+      "name": "Stellar Ambassador Program",
+      "project": "Stellar",
+      "projectHandle": "@StellarOrg",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "Ambassador role, community support and ecosystem recognition",
+      "rewardType": "Perks & Rewards",
+      "summary": "Stellar ambassador intake for people who grow the ecosystem through education, events and community work.",
+      "requirements": [
+        "Apply through the official Stellar ambassador intake form",
+        "Support education, events and community growth",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator",
+        "Developer / Technical"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://stellar.gitbook.io/ambassador-program/get-involved/become-an-ambassador",
+      "verifiedSourceLabel": "Official Stellar Ambassador Docs",
+      "applyUrl": "https://airtable.com/appWdW69QmA0v16SM/pagLIW9lbEHzkWU4V/form",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/StellarOrg",
+      "officialPostUrl": null
+    },
+    {
+      "id": "cyfrin-ambassador",
+      "name": "Cyfrin Ambassador Program",
+      "project": "Cyfrin",
+      "projectHandle": "@cyfrin",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "Mentorship, recognition, resources and merchandise",
+      "rewardType": "Perks & Rewards",
+      "summary": "Cyfrin ambassador program for people interested in blockchain security, education and community building.",
+      "requirements": [
+        "Applicants aged 18+",
+        "Host events, share educational content and support newcomers",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator",
+        "Developer / Technical"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://ambassadors.cyfrin.io/",
+      "verifiedSourceLabel": "Official Cyfrin Ambassadors Page",
+      "applyUrl": "https://cyfrin.typeform.com/ambassadors",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/cyfrin",
+      "officialPostUrl": null
+    },
+    {
+      "id": "elk-ambassador",
+      "name": "Elk Finance Ambassador Program",
+      "project": "Elk Finance",
+      "projectHandle": "@elk_finance",
+      "niche": "DeFi",
+      "rewardSummary": "Volunteer trial, then post-trial ambassador benefits",
+      "rewardType": "Perks & Rewards",
+      "summary": "Cross-chain Elk ambassador program covering community, content, events, translation, design or development.",
+      "requirements": [
+        "Strong communication skills",
+        "Some roles expect knowledge of Elk products",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator",
+        "Developer / Technical"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://elk.finance/become-an-ambassador/",
+      "verifiedSourceLabel": "Official Elk Ambassador Page",
+      "applyUrl": "https://elk.finance/become-an-ambassador/",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/elk_finance",
+      "officialPostUrl": null
+    },
+    {
+      "id": "nexo-ambassador",
+      "name": "Nexo Ambassador Program",
+      "project": "Nexo",
+      "projectHandle": "@Nexo",
+      "niche": "CEX & Exchanges",
+      "rewardSummary": "Competitive salary and result-based incentives",
+      "rewardType": "Stipend / Grants",
+      "summary": "Nexo ambassador program for senior local contributors who build partnerships, community and content.",
+      "requirements": [
+        "Local crypto and marketing connections",
+        "B2B, networking and public-speaking experience preferred",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "KOL / Influencer"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://nexo.com/ambassadors",
+      "verifiedSourceLabel": "Official Nexo Ambassador Page",
+      "applyUrl": "https://nexo.com/ambassadors",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/Nexo",
+      "officialPostUrl": null
+    },
+    {
+      "id": "oasis-sentinels",
+      "name": "Oasis Sentinels Ambassador Program",
+      "project": "Oasis",
+      "projectHandle": "@OasisProtocol",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "Exclusive bounties, mentorship and early ecosystem access",
+      "rewardType": "Perks & Rewards",
+      "summary": "Oasis Sentinels program for community builders who lead meetups, create content and represent Oasis.",
+      "requirements": [
+        "Lead meetups, create content or represent Oasis",
+        "Apply through the official Sentinels form",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://oasis.net/community-hub",
+      "verifiedSourceLabel": "Official Oasis Community Hub",
+      "applyUrl": "https://forms.gle/ekh8PtB4aTstQrTF9",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/OasisProtocol",
+      "officialPostUrl": null
+    },
+    {
+      "id": "injective-ambassador",
+      "name": "Injective Ambassador Program",
+      "project": "Injective",
+      "projectHandle": "@injective",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "INJ rewards based on the impact of your work",
+      "rewardType": "Perks & Rewards",
+      "summary": "Open to content creators, organizers, developers and educators who grow Injective through threads, videos, meetups or tutorials.",
+      "requirements": [
+        "Content creators, organizers, developers and educators",
+        "Write threads, produce videos, host meetups or build tutorials",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Thread Writer",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://injective.com/ambassadors",
+      "verifiedSourceLabel": "Official Injective Ambassador Page",
+      "applyUrl": "https://injective.com/ambassadors",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/injective",
+      "officialPostUrl": null
+    },
+    {
+      "id": "autheo-ambassador",
+      "name": "Autheo Ambassador Program",
+      "project": "Autheo",
+      "projectHandle": "@Autheo_Network",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "Regional ambassador role and ecosystem support",
+      "rewardType": "Perks & Rewards",
+      "summary": "Autheo Foundation ambassador application for regional community leaders who organize events and onboard developers.",
+      "requirements": [
+        "Regional community leaders",
+        "Organize events, host meetups or onboard developers",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Developer / Technical"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://www.autheofoundation.org/pages/ambassador",
+      "verifiedSourceLabel": "Official Autheo Foundation Application Page",
+      "applyUrl": "https://www.autheofoundation.org/pages/ambassador",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/Autheo_Network",
+      "officialPostUrl": null
+    },
+    {
+      "id": "peach-ambassador",
+      "name": "Peach Ambassador Program",
+      "project": "Peach",
+      "projectHandle": "@peachlfg",
+      "niche": "DeFi",
+      "rewardSummary": "Ambassador role for community creators, KOLs and moderators",
+      "rewardType": "Perks & Rewards",
+      "summary": "First stage of the Peach ambassador program looks for community creators, KOLs and moderators. Audience size is not the main filter.",
+      "requirements": [
+        "Community creators, KOLs or moderators",
+        "Experience, voice and regional knowledge matter more than audience size",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "KOL / Influencer",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://forms.gle/oXyC7anDevXKmrso8",
+      "verifiedSourceLabel": "Official Peach Application Form",
+      "applyUrl": "https://forms.gle/oXyC7anDevXKmrso8",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/peachlfg",
+      "officialPostUrl": null
+    },
+    {
+      "id": "hela-ambassador",
+      "name": "HeLa Ambassador Program",
+      "project": "HeLa",
+      "projectHandle": "@Hela_Network",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "Swag, speaker slots, founding ambassador title and AI API credits",
+      "rewardType": "Perks & Rewards",
+      "summary": "HeLa ambassador program for developers, creators, students and community builders. The form describes a 2.5-month journey.",
+      "requirements": [
+        "Developer or community ambassador tracks",
+        "Open to developers, creators, students and professionals",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Developer / Technical",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://ambassador.helalabs.com/",
+      "verifiedSourceLabel": "Official HeLa Ambassador Page",
+      "applyUrl": "https://forms.gle/unhpRDoEZmTun9kg6",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/Hela_Network",
+      "officialPostUrl": null
+    },
+    {
+      "id": "nomis-ambassador",
+      "name": "Nomis Ambassador Program",
+      "project": "Nomis",
+      "projectHandle": "@0xNomis",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "30% of referral minting fees plus 30% off minting",
+      "rewardType": "Commission / RevShare",
+      "summary": "Nomis on-chain reputation ambassador program for creators and community contributors.",
+      "requirements": [
+        "Make posts, videos or articles and promote referrals",
+        "Apply through the official Nomis ambassador form",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://docs.nomis.cc/ambassador-program",
+      "verifiedSourceLabel": "Official Nomis Docs",
+      "applyUrl": "https://forms.gle/4TcTqDmZTwGtVMCN8",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/0xNomis",
+      "officialPostUrl": null
+    },
+    {
+      "id": "mst-blockchain-ambassador",
+      "name": "MST Blockchain Ambassador Program",
+      "project": "MST Blockchain",
+      "projectHandle": "@MSTChain",
+      "niche": "Campus & Student",
+      "rewardSummary": "Campus, city and industry ambassador roles with ecosystem rewards",
+      "rewardType": "Perks & Rewards",
+      "summary": "MST Blockchain ambassador program is listed as now open, with campus, city/regional and industry tracks.",
+      "requirements": [
+        "Students, developers, creators and ecosystem leaders",
+        "Campus, city/regional or industry tracks",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Student / Campus",
+        "Community Builder",
+        "Developer / Technical"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://mstblockchain.com/ambassador/",
+      "verifiedSourceLabel": "Official MST Ambassador Page",
+      "applyUrl": "https://mstblockchain.com/ambassador/",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/MSTChain",
+      "officialPostUrl": null
+    },
+    {
+      "id": "trust-wallet-creators",
+      "name": "Trust Wallet Trust Creators Program",
+      "project": "Trust Wallet",
+      "projectHandle": "@TrustWallet",
+      "niche": "Wallets & Payments",
+      "rewardSummary": "Creator program rewards and official amplification (amount not listed)",
+      "rewardType": "Perks & Rewards",
+      "summary": "Trust Creators program for crypto content creators making threads, news, trading and educational content.",
+      "requirements": [
+        "Crypto content creators",
+        "Apply through the official Trust Creators form",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Thread Writer",
+        "Video Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://short.trustwallet.com/TrustCreators",
+      "verifiedSourceLabel": "Official Trust Wallet Creator Application",
+      "applyUrl": "https://short.trustwallet.com/TrustCreators",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/TrustWallet",
+      "officialPostUrl": null
+    },
+    {
+      "id": "deshichain-ambassador",
+      "name": "DeshiChain Ambassador Program (Cycle 1)",
+      "project": "DeshiChain",
+      "projectHandle": "@DeshiChainOrg",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "USD cash rewards for the top 25 leaderboard winners",
+      "rewardType": "Prize Pool",
+      "summary": "Global DeshiChain ambassador program. Cycle 1 ends December 31, 2026.",
+      "requirements": [
+        "Community builders, content creators and Web3 fans",
+        "Open in every country, 18+",
+        "No registration fee"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": "2026-12-31",
+      "deadlineLabel": "Cycle 1 ends Dec 31, 2026",
+      "featured": true,
+      "verifiedSourceUrl": "https://ambassador.deshichain.org/",
+      "verifiedSourceLabel": "Official DeshiChain Ambassador Site",
+      "applyUrl": "https://ambassador.deshichain.org/",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "projectXUrl": "https://x.com/DeshiChainOrg",
+      "officialPostUrl": null
+    },
+    {
+      "id": "bitdelta-ambassador",
+      "name": "BitDelta Ambassador Program",
+      "project": "BitDelta",
+      "projectHandle": "@bitdelta",
+      "niche": "CEX & Exchanges",
+      "rewardSummary": "Performance rewards after a one-month trial; top performers move to official roles",
+      "rewardType": "Perks & Rewards",
+      "summary": "BitDelta ambassador program for creators, traders and writers. Applicants complete a one-month trial of weekly content tasks.",
+      "requirements": [
+        "Minimum of 1,000 followers or an active trading community",
+        "One-month trial with weekly content tasks",
+        "KYC on BitDelta to unlock reward eligibility"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Trader / DeFi User",
+        "Thread Writer"
+      ],
+      "minFollowers": "1K–5K",
+      "verifiedSourceUrl": "https://campaigns.bitdelta.com/ambassador",
+      "verifiedSourceLabel": "Official BitDelta Ambassador Page",
+      "applyUrl": "https://campaigns.bitdelta.com/ambassador",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/bitdelta",
+      "officialPostUrl": null
+    },
+    {
+      "id": "rootstock-ambassador",
+      "name": "Rootstock Ambassadors Program",
+      "project": "Rootstock",
+      "projectHandle": "@rootstock_io",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "rBTC rewards for supporting the Rootstock ecosystem",
+      "rewardType": "Perks & Rewards",
+      "summary": "Rootstock ambassador program for people who support the Bitcoin sidechain ecosystem and earn exclusive rewards.",
+      "requirements": [
+        "Support the Rootstock ecosystem",
+        "Apply through the official ambassadors page",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Developer / Technical",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://rootstock.io/ambassadors-program/",
+      "verifiedSourceLabel": "Official Rootstock Ambassador Page",
+      "applyUrl": "https://rootstock.io/ambassadors-program/",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/rootstock_io",
+      "officialPostUrl": null
+    },
+    {
+      "id": "arbitrum-ambassador",
+      "name": "Arbitrum Ambassador Program (Phase 2)",
+      "project": "Arbitrum",
+      "projectHandle": "@arbitrum",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "Ambassador role, ecosystem access and community recognition",
+      "rewardType": "Perks & Rewards",
+      "summary": "Phase 2 of the Arbitrum ambassador program is live for content creators and community builders.",
+      "requirements": [
+        "Content creation or community events",
+        "Represent Arbitrum locally",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "featured": true,
+      "verifiedSourceUrl": "https://arbitrum.foundation/ambassador",
+      "verifiedSourceLabel": "Official Arbitrum Foundation Page",
+      "applyUrl": "https://arbitrum.foundation/ambassador",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/arbitrum",
+      "officialPostUrl": null
+    },
+    {
+      "id": "based-ambassador-base",
+      "name": "Based Ambassador Program",
+      "project": "Base",
+      "projectHandle": "@base",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "Reputation and community recognition rather than a listed cash reward",
+      "rewardType": "Perks & Rewards",
+      "summary": "Base community ambassador program with paths for community ambassadors and other contributors.",
+      "requirements": [
+        "Contribute to the Base ecosystem",
+        "Community ambassador path for local community builders",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdzoT_xIb3iRyceucho1VUm0g61L1A216_ecgLXN9qrzyjDIA/viewform",
+      "verifiedSourceLabel": "Official Based Ambassador Application Form",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdzoT_xIb3iRyceucho1VUm0g61L1A216_ecgLXN9qrzyjDIA/viewform",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/base",
+      "officialPostUrl": null
+    },
+    {
+      "id": "shopinx-ambassador",
+      "name": "ShopinX Ambassador Program",
+      "project": "ShopinX",
+      "projectHandle": "@shopinxSHOPINX",
+      "niche": "Wallets & Payments",
+      "rewardSummary": "USDT or $SHOPINX rewards",
+      "rewardType": "Perks & Rewards",
+      "summary": "ShopinX ambassador program for people who help grow the BNB Chain commerce and loyalty community.",
+      "requirements": [
+        "Help grow the ShopinX community worldwide",
+        "Apply through the official form",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSf1W16rSBB3R3LW-C21MLs9RsVqMVcDqCoFmqIaXfnewN9dtw/viewform",
+      "verifiedSourceLabel": "Official ShopinX Application Form",
+      "applyUrl": "https://forms.gle/Js3seu2m29yuiwq6A",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/shopinxSHOPINX",
+      "officialPostUrl": null
+    },
+    {
+      "id": "bybit-africa-campus",
+      "name": "Bybit Africa Campus Ambassadors Program",
+      "project": "Bybit",
+      "projectHandle": "@Bybit_Official",
+      "niche": "Campus & Student",
+      "rewardSummary": "Performance-based rewards, bonuses, merch and campaign access",
+      "rewardType": "Perks & Rewards",
+      "summary": "Campus ambassador program for university students in selected African countries.",
+      "requirements": [
+        "Current university or college students",
+        "Ghana, South Africa, Kenya, Uganda, Ethiopia or Nigeria",
+        "Reviewed on a rolling basis"
+      ],
+      "idealRoles": [
+        "Student / Campus",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://www.bybit.com/en/learn/institutional-services/bybit-africa-campus-ambassadors-program",
+      "verifiedSourceLabel": "Official Bybit Africa Campus Page",
+      "applyUrl": "https://www.bybit.com/en/learn/institutional-services/bybit-africa-campus-ambassadors-program",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/Bybit_Official",
+      "officialPostUrl": null
+    },
+    {
+      "id": "bitunix-ambassador",
+      "name": "Bitunix Global Ambassador Program",
+      "project": "Bitunix",
+      "projectHandle": "@BitunixOfficial",
+      "niche": "CEX & Exchanges",
+      "rewardSummary": "10 USDT per qualified new user",
+      "rewardType": "Commission / RevShare",
+      "summary": "Bitunix ambassador program. Applications are handled through the official ambassador page and Telegram bot. First wave focused on LATAM, Philippines, Thailand and India.",
+      "requirements": [
+        "Apply through the official Bitunix ambassador page",
+        "First wave focused on LATAM, Philippines, Thailand and India",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "KOL / Influencer",
+        "Community Builder",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://www.bitunix.com/ambassador",
+      "verifiedSourceLabel": "Official Bitunix Ambassador Page",
+      "applyUrl": "https://www.bitunix.com/ambassador",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/BitunixOfficial",
+      "officialPostUrl": null
+    },
+    {
+      "id": "starknet-ambassador",
+      "name": "Starknet Ambassadors Program",
+      "project": "Starknet",
+      "projectHandle": "@Starknet",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "Ambassador role and ecosystem support",
+      "rewardType": "Perks & Rewards",
+      "summary": "Starknet ambassadors program for community members who educate and grow the Starknet ecosystem.",
+      "requirements": [
+        "Community builders and educators",
+        "Apply through the official Starknet ambassadors page",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Developer / Technical",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://www.starknet.io/ambassadors-program/",
+      "verifiedSourceLabel": "Official Starknet Ambassadors Page",
+      "applyUrl": "https://www.starknet.io/ambassadors-program/",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/Starknet",
+      "officialPostUrl": null
+    },
+    {
+      "id": "aptos-collective",
+      "name": "Aptos Collective Ambassador Program",
+      "project": "Aptos",
+      "projectHandle": "@Aptos",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "Collective ambassador role and ecosystem opportunities",
+      "rewardType": "Perks & Rewards",
+      "summary": "Aptos Collective is the official community ambassador program for contributors growing Aptos.",
+      "requirements": [
+        "Community contributors",
+        "Official Aptos Collective page",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator",
+        "Developer / Technical"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://aptosnetwork.com/collective",
+      "verifiedSourceLabel": "Official Aptos Collective Page",
+      "applyUrl": "https://aptosnetwork.com/collective",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/Aptos",
+      "officialPostUrl": null
+    },
+    {
+      "id": "ghost-labs-ambassador",
+      "name": "Ghost Labs Ambassador Program",
+      "project": "Ghost Labs",
+      "projectHandle": "@ghostlabshq",
+      "niche": "Wallets & Payments",
+      "rewardSummary": "$10,000 prize pool",
+      "rewardType": "Prize Pool",
+      "summary": "Ambassador program for creators, community builders, regional leads and operators growing Ghost Labs private rails on Solana.",
+      "requirements": [
+        "Organic presence on X, Telegram or Discord",
+        "Roles include content, community, regional growth, events, design and technical education",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder",
+        "Developer / Technical"
+      ],
+      "minFollowers": "Under 1K",
+      "featured": true,
+      "verifiedSourceUrl": "https://x.com/ghostlabshq/status/2126780470373593280",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://forms.gle/6WNNsDzP1eyA3vhf9",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/ghostlabshq",
+      "officialPostUrl": "https://x.com/ghostlabshq/status/2126780470373593280"
+    },
+    {
+      "id": "dibblecoin-ambassador",
+      "name": "Dibblecoin DBB Ambassador Program",
+      "project": "Dibblecoin",
+      "projectHandle": "@TheDibblecoin",
+      "niche": "DePIN & RWA",
+      "rewardSummary": "$50,000 USDT pool for the top 50",
+      "rewardType": "Prize Pool",
+      "summary": "DBB ambassador program that rewards people who promote Dibblecoin and engage on official channels.",
+      "requirements": [
+        "Promote Dibblecoin and engage on official channels",
+        "Register on the official ambassador site",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "featured": true,
+      "verifiedSourceUrl": "https://ambassadors.dibblecoin.com/",
+      "verifiedSourceLabel": "Official Dibblecoin Ambassador Page",
+      "applyUrl": "https://ambassadors.dibblecoin.com/",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/TheDibblecoin",
+      "officialPostUrl": null
+    },
+    {
+      "id": "weex-africa-creator",
+      "name": "WEEX Africa Creator Program",
+      "project": "WEEX Africa",
+      "projectHandle": "@WEEX_Africa",
+      "niche": "CEX & Exchanges",
+      "rewardSummary": "Creator program rewards (amount not listed)",
+      "rewardType": "Perks & Rewards",
+      "summary": "WEEX Africa creator program for content creators, crypto enthusiasts and community voices.",
+      "requirements": [
+        "Content creators, crypto enthusiasts and community voices",
+        "Apply through the official WEEX Africa creator form",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://x.com/WEEX_Africa/status/2131115027356950550",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://forms.gle/9PKSKYmGm3eYKttJ9",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/WEEX_Africa",
+      "officialPostUrl": "https://x.com/WEEX_Africa/status/2131115027356950550"
+    },
+    {
+      "id": "kukdoo-ambassador",
+      "name": "KUKDOO Ambassador Program",
+      "project": "KUKDOO",
+      "projectHandle": "@Kukdooobot",
+      "niche": "Gaming & Metaverse",
+      "rewardSummary": "2% of KUKDOO supply reserved for the first 500 KOLs",
+      "rewardType": "Perks & Rewards",
+      "summary": "KUKDOO ambassador program for community leaders and KOLs growing the tap-to-earn game.",
+      "requirements": [
+        "Community leaders and KOLs",
+        "First 500 KOLs share the reserved allocation",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "KOL / Influencer",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://x.com/Kukdooobot/status/2128157955040203018",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeDuIv1uLbLuBW7aAVXepCLBxvDU1wNLEMftbIEeK4ZN4mnPA/viewform",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/Kukdooobot",
+      "officialPostUrl": "https://x.com/Kukdooobot/status/2128157955040203018"
+    },
+    {
+      "id": "univex-ambassador",
+      "name": "Univex Network Ambassador Program (Season 01)",
+      "project": "Univex Network",
+      "projectHandle": "@Univex_Network",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "UVX and USDT rewards as ambassadors progress",
+      "rewardType": "Perks & Rewards",
+      "summary": "Univex ambassador season 01 is live for people who grow the AI and post-quantum L1 community.",
+      "requirements": [
+        "Complete campaign tasks published by the admin team",
+        "Grow community and create impact",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://ambassador.univexnetwork.org/",
+      "verifiedSourceLabel": "Official Univex Ambassador Page",
+      "applyUrl": "https://ambassador.univexnetwork.org/",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/Univex_Network",
+      "officialPostUrl": null
+    },
+    {
+      "id": "honey-badger-ambassador",
+      "name": "Honey Badger Ambassador Program",
+      "project": "Honey Badger",
+      "projectHandle": "@HoneBadgerX",
+      "niche": "Gaming & Metaverse",
+      "rewardSummary": "1,000,000 $HBDGR pool plus USDT and weekly USDT rewards",
+      "rewardType": "Prize Pool",
+      "summary": "Honey Badger ambassador program for content creation, community engagement and promotion.",
+      "requirements": [
+        "Content creation, community engagement and promotion",
+        "Apply through the official form",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://x.com/HoneBadgerX/status/2122767145247375429",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://forms.gle/yiwsEGpSrHQbXfRa6",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/HoneBadgerX",
+      "officialPostUrl": "https://x.com/HoneBadgerX/status/2122767145247375429"
+    },
+    {
+      "id": "geton-ambassador-affiliate",
+      "name": "GetOn Ambassador & Affiliate Programme",
+      "project": "GetOn",
+      "projectHandle": "@getonpay",
+      "niche": "Wallets & Payments",
+      "rewardSummary": "Monthly pay plus qualified referral commissions",
+      "rewardType": "Commission / RevShare",
+      "summary": "GetOn invites ambassadors or affiliates in fintech, crypto or DeFi niches, with monthly pay and referral commissions.",
+      "requirements": [
+        "Fintech, crypto or DeFi niches",
+        "Request a code and share GetOn",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "KOL / Influencer"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://x.com/getonpay/status/2125250593967226969",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://www.geton.xyz/affiliate",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/getonpay",
+      "officialPostUrl": "https://x.com/getonpay/status/2125250593967226969"
+    },
+    {
+      "id": "interlink-creator-program",
+      "name": "InterLink Content Creator Program",
+      "project": "InterLink Labs",
+      "projectHandle": "@inter_link",
+      "niche": "AI & Web3",
+      "rewardSummary": "Monthly creator rewards, with curator notes citing a 50,000 USDT monthly allocation",
+      "rewardType": "Monthly USDC",
+      "summary": "InterLink content creator program with levels and bonuses for qualified global content creators.",
+      "requirements": [
+        "Content creators",
+        "Join through the official creator program site",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Video Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://contentcreator.interlinklabs.ai/en",
+      "verifiedSourceLabel": "Official InterLink Creator Page",
+      "applyUrl": "https://contentcreator.interlinklabs.ai/en",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/inter_link",
+      "officialPostUrl": null
+    },
+    {
+      "id": "fbyt-elite-creators",
+      "name": "FBYT Elite Creators (Season 2)",
+      "project": "FBYT",
+      "projectHandle": "@FBYTio",
+      "niche": "DeFi",
+      "rewardSummary": "Season 2 creator rewards, with curator notes citing up to $10,000 USDT",
+      "rewardType": "Prize Pool",
+      "summary": "FBYT creator ambassador program for people who use the vault product and explain trading and on-chain portfolio management.",
+      "requirements": [
+        "Selected creators fund their own FBYT vault with at least $20",
+        "Use the platform regularly",
+        "Writers, video creators and analysts"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Video Creator",
+        "Trader / DeFi User"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://fbyt.io/ambassadors",
+      "verifiedSourceLabel": "Official FBYT Ambassadors Page",
+      "applyUrl": "https://forms.gle/jXb8q6Bub41hfQAu9",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/FBYTio",
+      "officialPostUrl": null
+    },
+    {
+      "id": "solcard-creator-program",
+      "name": "SolCard Creator Program",
+      "project": "SolCard",
+      "projectHandle": "@solcard",
+      "niche": "Wallets & Payments",
+      "rewardSummary": "40% of deposit fees for approved founding-cohort creators",
+      "rewardType": "Commission / RevShare",
+      "summary": "SolCard founding cohort creator program. Approved creators earn 40% of deposit fees.",
+      "requirements": [
+        "Creators who can promote SolCard",
+        "Apply through the official creators page",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "KOL / Influencer"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://www.solcard.cc/creators",
+      "verifiedSourceLabel": "Official SolCard Creators Page",
+      "applyUrl": "https://www.solcard.cc/creators",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/solcard",
+      "officialPostUrl": null
+    },
+    {
+      "id": "brickken-twitter-ambassador",
+      "name": "Brickken Twitter Ambassador Program",
+      "project": "Brickken",
+      "projectHandle": "@Brickken",
+      "niche": "DePIN & RWA",
+      "rewardSummary": "Ambassador rewards for selected Twitter voices (amount not listed)",
+      "rewardType": "Perks & Rewards",
+      "summary": "Brickken RWA tokenization ambassador program for creative voices on Twitter/X.",
+      "requirements": [
+        "2,000+ followers on X",
+        "Creative, authentic voices championing Brickken",
+        "Selected applicants move to the next phase"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Thread Writer",
+        "KOL / Influencer"
+      ],
+      "minFollowers": "1K–5K",
+      "verifiedSourceUrl": "https://www.brickken.com/post/brickken-twitter-ambassador-program-applications-now-open",
+      "verifiedSourceLabel": "Official Brickken Blog",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSe6fr88J8_FBI6r2tQ_IXaznEjyI55L7Sg8GI4kUMEgojbIoA/viewform",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/Brickken",
+      "officialPostUrl": null
+    },
+    {
+      "id": "keep-ambassador",
+      "name": "Keep Ambassador Program",
+      "project": "Keep",
+      "projectHandle": "@keepdotcoffee",
+      "niche": "AI & Web3",
+      "rewardSummary": "Monthly USDC tiers of 100, 200 and 300+ plus bonuses for sourced raises",
+      "rewardType": "Monthly USDC",
+      "summary": "Keep ambassador program for community builders who introduce AI builders to Keep fundraising.",
+      "requirements": [
+        "Community builders and creators who can reach AI builders",
+        "Monthly contribution tiers",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://keep.coffee/blog/ambassador-program",
+      "verifiedSourceLabel": "Official Keep Blog",
+      "applyUrl": "https://keep.coffee/blog/ambassador-program",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/keepdotcoffee",
+      "officialPostUrl": null
+    },
+    {
+      "id": "smartx-affiliate-ambassador",
+      "name": "SmartX Affiliate Ambassador Program",
+      "project": "SmartX",
+      "projectHandle": "@SmartXTerminal",
+      "niche": "DeFi",
+      "rewardSummary": "Affiliate ambassador commissions (rate not listed on the application page)",
+      "rewardType": "Commission / RevShare",
+      "summary": "SmartX social trading affiliate ambassador program. The old Google Form is closed and applications moved to apply.smartx.io.",
+      "requirements": [
+        "Apply on the official SmartX application site",
+        "Social trading creators and affiliates",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Trader / DeFi User",
+        "KOL / Influencer"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://apply.smartx.io/",
+      "verifiedSourceLabel": "Official SmartX Application Page",
+      "applyUrl": "https://apply.smartx.io/",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/SmartXTerminal",
+      "officialPostUrl": null
+    },
+    {
+      "id": "pintopay-ambassador",
+      "name": "Pintopay Ambassador Program",
+      "project": "Pintopay",
+      "projectHandle": "@pintopay_me",
+      "niche": "Wallets & Payments",
+      "rewardSummary": "Ambassador rewards for community and content (amount not listed)",
+      "rewardType": "Perks & Rewards",
+      "summary": "Pintopay ambassador applications are open for people who run freelance communities, make travel guides or share how they spend crypto.",
+      "requirements": [
+        "Community leads, travel creators or crypto spenders",
+        "Apply through the official form",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://x.com/pintopay_me/status/2129926369073349073",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLScQO0VNEtRJbFlT4_k7ReFvisIj5LhOp1j_WYlBAZNnusDMxQ/viewform",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/pintopay_me",
+      "officialPostUrl": "https://x.com/pintopay_me/status/2129926369073349073"
+    },
+    {
+      "id": "sovren-ambassador",
+      "name": "Sovren Ambassador Program",
+      "project": "Sovren",
+      "projectHandle": "@sovrentech",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "$3,000 monthly reward pool",
+      "rewardType": "Prize Pool",
+      "summary": "Sovren ambassador program. Ambassadors create one post a week and compete for a share of the monthly pool.",
+      "requirements": [
+        "Create one post a week about what Sovren is building",
+        "Apply through the official ambassador link",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://x.com/sovrentech/status/2121248706829992127",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://node.sovrentech.io/ambassador",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/sovrentech",
+      "officialPostUrl": "https://x.com/sovrentech/status/2121248706829992127"
+    },
+    {
+      "id": "global-mpc-ambassador",
+      "name": "Global MPC Ambassador Program (Phase 2)",
+      "project": "Global MPC",
+      "projectHandle": "@MPC_RWA_Global",
+      "niche": "DePIN & RWA",
+      "rewardSummary": "$1,000 USDT reward pool",
+      "rewardType": "Prize Pool",
+      "summary": "Phase 2 of the Global MPC ambassador program for content and community growth around its mining RWA ecosystem.",
+      "requirements": [
+        "Content creation and community engagement",
+        "Apply through the official fillout form",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://globalmpc.fillout.com/join-ambassador-program",
+      "verifiedSourceLabel": "Official Global MPC Application Form",
+      "applyUrl": "https://globalmpc.fillout.com/join-ambassador-program",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/MPC_RWA_Global",
+      "officialPostUrl": null
+    },
+    {
+      "id": "chicha-ambassador",
+      "name": "ChiCha Ambassador Program",
+      "project": "ChiCha",
+      "projectHandle": "@ChiCha_Global",
+      "niche": "Wallets & Payments",
+      "rewardSummary": "Up to $50 per qualifying merchant",
+      "rewardType": "Commission / RevShare",
+      "summary": "ChiCha ambassador program for people who help merchants connect with its stablecoin payment ecosystem.",
+      "requirements": [
+        "Help merchants connect with ChiCha",
+        "Apply through the official form linked by ChiCha",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://x.com/ChiCha_Global/status/2128611858215055439",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://chicha-inc.sg.larksuite.com/share/base/form/shrlgaPcmdd7aGp39vCwalNT9L3",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/ChiCha_Global",
+      "officialPostUrl": "https://x.com/ChiCha_Global/status/2128611858215055439"
+    },
+    {
+      "id": "opal-chain-ambassador",
+      "name": "Opal Chain Ambassador Program (First Cycle)",
+      "project": "Opal Chain",
+      "projectHandle": "@Opalcoreteam",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "$4,000 USD + 6,000,000 $OPAL reward pool",
+      "rewardType": "Prize Pool",
+      "summary": "First cycle of the Opal Chain ambassador program is live for community members helping grow the ecosystem.",
+      "requirements": [
+        "Genuine Web3 community members",
+        "Apply through the official ambassador page",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "featured": true,
+      "verifiedSourceUrl": "https://x.com/Opalcoreteam/status/2125178868843925812",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://mineopal.org/ambassador",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/Opalcoreteam",
+      "officialPostUrl": "https://x.com/Opalcoreteam/status/2125178868843925812"
+    },
+    {
+      "id": "elyra-ambassador",
+      "name": "Elyra Ambassador Program",
+      "project": "Elyra",
+      "projectHandle": "@ElyraProtocol_",
+      "niche": "AI & Web3",
+      "rewardSummary": "Share of a 40M ELY pool",
+      "rewardType": "Prize Pool",
+      "summary": "Elyra ambassadors publish about four posts a month explaining its on-chain AI agent network. Ranking is by account quality.",
+      "requirements": [
+        "From 1,000 followers on the creator application",
+        "About four posts a month",
+        "Account quality matters more than raw follower count"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Thread Writer"
+      ],
+      "minFollowers": "1K–5K",
+      "verifiedSourceUrl": "https://x.com/ElyraProtocol_/status/2130757272095559699",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://elyraprotocol.com/genesis",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/ElyraProtocol_",
+      "officialPostUrl": "https://x.com/ElyraProtocol_/status/2130757272095559699"
+    },
+    {
+      "id": "octos-ambassador",
+      "name": "Octos Ambassador Program",
+      "project": "Octos",
+      "projectHandle": "@Octos_official",
+      "niche": "Gaming & Metaverse",
+      "rewardSummary": "Ambassador role and future ecosystem rewards",
+      "rewardType": "Perks & Rewards",
+      "summary": "Octos ambassador program for its hybrid GameFi and betting infrastructure.",
+      "requirements": [
+        "Community builders and creators",
+        "Apply through the official form",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLScmFmswEjrEUQrhn8_t_vm0IA26bE-oNwOjQw9Txt9ckwSc_Q/viewform",
+      "verifiedSourceLabel": "Official Octos Application Form",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLScmFmswEjrEUQrhn8_t_vm0IA26bE-oNwOjQw9Txt9ckwSc_Q/viewform",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/Octos_official",
+      "officialPostUrl": null
+    },
+    {
+      "id": "elite-force-ambassador",
+      "name": "Elite Force Ambassador Program (Wave 3)",
+      "project": "Elite Force",
+      "projectHandle": "@EliteForceWeb3",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "Up to $1,000+ in monthly rewards",
+      "rewardType": "Monthly USDC",
+      "summary": "Elite Force international ambassador recruitment for country-based community leaders.",
+      "requirements": [
+        "Country-based leadership and community representation",
+        "Promote the Elite Force ecosystem",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "KOL / Influencer"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://x.com/EliteForceWeb3/status/2134301105362473004",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLScEevImTMrVRMyvGXZ_C153w_szfDeE9zwiLiXlkE6XaKsllw/viewform",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/EliteForceWeb3",
+      "officialPostUrl": "https://x.com/EliteForceWeb3/status/2134301105362473004"
+    },
+    {
+      "id": "orb-global-ambassador",
+      "name": "ORB Global Ambassador Program",
+      "project": "ORB",
+      "projectHandle": "@orb_Exchange",
+      "niche": "CEX & Exchanges",
+      "rewardSummary": "Weekly salary tiers for country ambassadors",
+      "rewardType": "Stipend / Grants",
+      "summary": "ORB is recruiting 20 country ambassadors worldwide. Applications can be sent by email to the address on the official post.",
+      "requirements": [
+        "Active creators and community builders",
+        "20 country ambassador spots",
+        "Apply by email listed on the official announcement"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator",
+        "KOL / Influencer"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://x.com/orb_Exchange/status/2131630014185828720",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://x.com/orb_Exchange/status/2131630014185828720",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/orb_Exchange",
+      "officialPostUrl": "https://x.com/orb_Exchange/status/2131630014185828720"
+    },
+    {
+      "id": "zerion-creators-program",
+      "name": "Zerion Creators Program",
+      "project": "Zerion",
+      "projectHandle": "@zerion",
+      "niche": "Wallets & Payments",
+      "rewardSummary": "Creator program rewards for community builders, creators and developers",
+      "rewardType": "Perks & Rewards",
+      "summary": "The Zerion ambassador program is now part of the Zerion Creators Program.",
+      "requirements": [
+        "Community builders, content creators and developers",
+        "Join through the official Zerion community page",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder",
+        "Developer / Technical"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://zerion.io/community",
+      "verifiedSourceLabel": "Official Zerion Community Page",
+      "applyUrl": "https://zerion.io/community",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/zerion",
+      "officialPostUrl": null
+    },
+    {
+      "id": "hedera-ambassador",
+      "name": "Hedera Ambassador Program",
+      "project": "Hedera",
+      "projectHandle": "@hedera",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "Certificates, swag and badges",
+      "rewardType": "Perks & Rewards",
+      "summary": "Hedera ambassador program for community members who educate, host workshops and grow the ecosystem. Applications stay open and are reviewed on a rolling basis.",
+      "requirements": [
+        "Developers or community professionals",
+        "Education, content, events, workshops and partnerships",
+        "Rolling review"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Developer / Technical",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://hedera.com/ambassador-program/",
+      "verifiedSourceLabel": "Official Hedera Ambassador Page",
+      "applyUrl": "https://forms.gle/Sxp7CvZawygvH2tH6",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/hedera",
+      "officialPostUrl": null
+    },
+    {
+      "id": "polkadot-ambassador",
+      "name": "Polkadot Ambassador Programme",
+      "project": "Polkadot",
+      "projectHandle": "@Polkadot",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "Ambassador role and ecosystem recognition",
+      "rewardType": "Perks & Rewards",
+      "summary": "Polkadot ambassador application form is live for community and education contributors.",
+      "requirements": [
+        "Community work and education",
+        "Apply through the official Polkadot ambassador application form",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://noteforms.com/forms/polkadot-ambassador-application-7ebzwl",
+      "verifiedSourceLabel": "Official Polkadot Ambassador Application",
+      "applyUrl": "https://noteforms.com/forms/polkadot-ambassador-application-7ebzwl",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/Polkadot",
+      "officialPostUrl": null
+    },
+    {
+      "id": "cryptorefills-ambassador",
+      "name": "Cryptorefills Ambassador Program",
+      "project": "Cryptorefills",
+      "projectHandle": "@Cryptorefills",
+      "niche": "Wallets & Payments",
+      "rewardSummary": "Points redeemable for gift cards or USDT",
+      "rewardType": "Perks & Rewards",
+      "summary": "Cryptorefills country ambassador program for content creators and community partners.",
+      "requirements": [
+        "Content creators and community partners",
+        "Apply through the official ambassador page",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://www.cryptorefills.com/en/ambassador-program",
+      "verifiedSourceLabel": "Official Cryptorefills Ambassador Page",
+      "applyUrl": "https://www.cryptorefills.com/en/ambassador-program",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/Cryptorefills",
+      "officialPostUrl": null
+    },
+    {
+      "id": "pivx-ambassador",
+      "name": "PIVX Ambassador Program",
+      "project": "PIVX",
+      "projectHandle": "@_PIVX",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "Ambassador recognition and community roles",
+      "rewardType": "Perks & Rewards",
+      "summary": "PIVX ambassador program for content creators, developers and community members. Applications go through the official Discord.",
+      "requirements": [
+        "Content creators, developers or community members",
+        "Join the official Discord to apply",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder",
+        "Developer / Technical"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://pivx.org/ambassador-program",
+      "verifiedSourceLabel": "Official PIVX Ambassador Page",
+      "applyUrl": "https://pivx.org/ambassador-program",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/_PIVX",
+      "officialPostUrl": null
+    },
+    {
+      "id": "zero-arc-ambassador",
+      "name": "ZERO ARC KOL & Ambassador Program",
+      "project": "ZERO ARC",
+      "projectHandle": "@zeroarctoken",
+      "niche": "DeFi",
+      "rewardSummary": "$500 KOL rewards and $500 ambassador rewards",
+      "rewardType": "Prize Pool",
+      "summary": "ZERO ARC is recruiting creators, influencers and community builders on Solana through one application.",
+      "requirements": [
+        "Web3 creators, influencers and community builders",
+        "Apply through the official form",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "KOL / Influencer",
+        "Content Creator",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfQk2n435bbr8ShObSeRGwmdzIkRrKKwnE9-fMHrmgs3wwA0w/viewform",
+      "verifiedSourceLabel": "Official ZERO ARC Application Form",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfQk2n435bbr8ShObSeRGwmdzIkRrKKwnE9-fMHrmgs3wwA0w/viewform",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/zeroarctoken",
+      "officialPostUrl": null
+    },
+    {
+      "id": "dxsxt-ambassador-02",
+      "name": "DxSxT Network Ambassador Program 02",
+      "project": "DxSxT Network",
+      "projectHandle": "@DxSxT_Network",
+      "niche": "Gaming & Metaverse",
+      "rewardSummary": "Up to 1,600 DST: 200 DST per approved Short and 500 DST per guide video",
+      "rewardType": "Fixed / Per Post",
+      "summary": "Video ambassador program for YouTube videos about the Plafy mini-game app.",
+      "requirements": [
+        "YouTube videos only",
+        "Show real Plafy gameplay",
+        "Submit one form per video"
+      ],
+      "idealRoles": [
+        "Video Creator",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://x.com/DxSxT_Network/status/2121952052771426785",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdEGONkrscm-dj7YtE2_LOVt5HeQBNSuuTUGUYulEr9BH_P9Q/viewform",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/DxSxT_Network",
+      "officialPostUrl": "https://x.com/DxSxT_Network/status/2121952052771426785"
+    },
+    {
+      "id": "zeta-ambassador",
+      "name": "Zeta Ambassador Program",
+      "project": "Zeta Network",
+      "projectHandle": "@zeta__network",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "Ambassador role and community rewards (amount not listed)",
+      "rewardType": "Perks & Rewards",
+      "summary": "Zeta ambassador program opened December 24, 2026 for active community members. Join through the official Telegram.",
+      "requirements": [
+        "Active Zeta community members",
+        "Join through the official Telegram linked by Zeta",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://x.com/zeta__network/status/2136049292699951163",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://t.me/zetaambassador",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/zeta__network",
+      "officialPostUrl": "https://x.com/zeta__network/status/2136049292699951163"
+    },
+    {
+      "id": "motion-ambassador",
+      "name": "Motion Ambassador Program",
+      "project": "Motion",
+      "projectHandle": "@Motiongutx",
+      "niche": "DeFi",
+      "rewardSummary": "$10,000 USDT shared among ambassadors",
+      "rewardType": "Prize Pool",
+      "summary": "Motion ambassador applications opened December 24, 2026. A December 27 community post said applications close today, and the official form was still accepting responses when checked.",
+      "requirements": [
+        "Represent Motion and grow the community",
+        "Apply through the official form",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": "2026-12-27",
+      "deadlineLabel": "Closes Dec 27, 2026",
+      "verifiedSourceUrl": "https://x.com/Motiongutx/status/2136086366534438978",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://forms.gle/UjZPJyaymJXbQtkL7",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "projectXUrl": "https://x.com/Motiongutx",
+      "officialPostUrl": "https://x.com/Motiongutx/status/2136086366534438978"
+    },
+    {
+      "id": "kolo-creator-syndicate",
+      "name": "Kolo Creator Syndicate",
+      "project": "Kolo",
+      "projectHandle": "@KoloHub",
+      "niche": "Wallets & Payments",
+      "rewardSummary": "Up to $50 per referral plus a share of a prize pool up to $100K",
+      "rewardType": "Prize Pool",
+      "summary": "Kolo creator campaign running from November 30, 2026 to March 10, 2027.",
+      "requirements": [
+        "Crypto writers, threaders and video creators",
+        "No big audience required",
+        "Campaign runs Nov 30, 2026 to Mar 10, 2027"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Thread Writer",
+        "Video Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": "2027-03-10",
+      "deadlineLabel": "Ends Mar 10, 2027",
+      "featured": true,
+      "verifiedSourceUrl": "https://ambassadors.kolo.xyz/",
+      "verifiedSourceLabel": "Official Kolo Creator Syndicate Page",
+      "applyUrl": "https://ambassadors.kolo.xyz/",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "projectXUrl": "https://x.com/KoloHub",
+      "officialPostUrl": null
+    },
+    {
+      "id": "mica-alliance-ambassador",
+      "name": "MiCA Crypto Alliance Ambassador Programme",
+      "project": "MiCA Crypto Alliance",
+      "projectHandle": "@MiCA_Alliance",
+      "niche": "Creator Networks",
+      "rewardSummary": "Event support and ambassador recognition; curator notes mention paid approved posts",
+      "rewardType": "Perks & Rewards",
+      "summary": "MCA ambassador programme for people who organize events aligned with the Alliance mission.",
+      "requirements": [
+        "Complete the form with LinkedIn, motivation letter and event proposal",
+        "Organize events aligned with the Alliance mission",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://www.micacryptoalliance.com/mca-ambassadors-program",
+      "verifiedSourceLabel": "Official MCA Ambassadors Page",
+      "applyUrl": "https://www.micacryptoalliance.com/mca-ambassadors-program",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/MiCA_Alliance",
+      "officialPostUrl": null
+    },
+    {
+      "id": "nodelink-ambassador",
+      "name": "NodeLink Ambassador Program",
+      "project": "NodeLink",
+      "projectHandle": "@Nodelinknetwork",
+      "niche": "DePIN & RWA",
+      "rewardSummary": "USDT referral rewards plus monthly rewards for active communities",
+      "rewardType": "Commission / RevShare",
+      "summary": "NodeLink is recruiting influencers, content creators and community builders worldwide.",
+      "requirements": [
+        "Influencers, content creators and community builders",
+        "Apply through the official NodeLink announcement",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "KOL / Influencer",
+        "Community Builder",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://x.com/Nodelinknetwork/status/2129846570518720752",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://x.com/Nodelinknetwork/status/2129846570518720752",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/Nodelinknetwork",
+      "officialPostUrl": "https://x.com/Nodelinknetwork/status/2129846570518720752"
+    },
+    {
+      "id": "predict-ambassador",
+      "name": "Predict Ambassador Program",
+      "project": "Wager Predict",
+      "projectHandle": "@Wager_Predict",
+      "niche": "DeFi",
+      "rewardSummary": "Ambassador role and program rewards (amount not listed)",
+      "rewardType": "Perks & Rewards",
+      "summary": "Wager Predict ambassador program for people who understand permissionless leveraged prediction markets.",
+      "requirements": [
+        "Apply through the official Predict ambassador announcement",
+        "Content and community contributors",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Trader / DeFi User",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://predictprotocol.app/blog/the-predict-ambassador-program-is-live-7c87eab9a455",
+      "verifiedSourceLabel": "Official Wager Predict Blog",
+      "applyUrl": "https://predictprotocol.app/blog/the-predict-ambassador-program-is-live-7c87eab9a455",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/Wager_Predict",
+      "officialPostUrl": null
+    },
+    {
+      "id": "decentraland-creator-fund",
+      "name": "Decentraland Creator Fund",
+      "project": "Decentraland",
+      "projectHandle": "@decentraland",
+      "niche": "Gaming & Metaverse",
+      "rewardSummary": "$30,000 beta season pool, split into $10,000 cycles through Dec 31, 2026",
+      "rewardType": "Prize Pool",
+      "summary": "Rewards program for indie creators and small teams making games in Decentraland. The beta season runs November 15 to December 31, 2026.",
+      "requirements": [
+        "Indie game creators in Decentraland",
+        "Opt in from Creator Hub Earn tab",
+        "Season runs through Dec 31, 2026"
+      ],
+      "idealRoles": [
+        "Developer / Technical",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": "2026-12-31",
+      "deadlineLabel": "Season ends Dec 31, 2026",
+      "verifiedSourceUrl": "https://decentraland.org/blog/announcements/decentraland-creator-fund-rewards-for-indie-game-creators",
+      "verifiedSourceLabel": "Official Decentraland Blog",
+      "applyUrl": "https://decentraland.org/blog/announcements/decentraland-creator-fund-rewards-for-indie-game-creators",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "projectXUrl": "https://x.com/decentraland",
+      "officialPostUrl": null
+    },
+    {
+      "id": "parimatch-contributors",
+      "name": "Parimatch Contributors / Ambassador Program",
+      "project": "Parimatch",
+      "projectHandle": "@parimatch",
+      "niche": "Gaming & Metaverse",
+      "rewardSummary": "Monthly content reward pools",
+      "rewardType": "Prize Pool",
+      "summary": "Parimatch is looking for active creators on X, especially in sports, betting and gaming. The official post says to DM @parimatch.",
+      "requirements": [
+        "Active creators on X, especially sports, betting and gaming",
+        "18+ only",
+        "DM the official Parimatch account"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "KOL / Influencer"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://x.com/parimatch/status/2128448700863111184",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://x.com/parimatch/status/2128448700863111184",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/parimatch",
+      "officialPostUrl": "https://x.com/parimatch/status/2128448700863111184"
+    },
+    {
+      "id": "uorm-ambassador",
+      "name": "UORM Ambassador Program",
+      "project": "UORM",
+      "projectHandle": "@uormapp",
+      "niche": "Wallets & Payments",
+      "rewardSummary": "Ambassador badge, community recognition and possible future collaboration",
+      "rewardType": "Perks & Rewards",
+      "summary": "UORM ambassador program for people who represent the community. Apply through the UORM app.",
+      "requirements": [
+        "Apply through the UORM app",
+        "Represent the UORM community",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://x.com/uormapp/status/2121121713979289799",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://x.com/uormapp/status/2121121713979289799",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/uormapp",
+      "officialPostUrl": "https://x.com/uormapp/status/2121121713979289799"
+    },
+    {
+      "id": "moonroll-ambassador",
+      "name": "Moon Roll Ambassador Program",
+      "project": "Moon Roll",
+      "projectHandle": "@moonroll",
+      "niche": "Gaming & Metaverse",
+      "rewardSummary": "Contribution rewards, with fixed rewards for long-term top ambassadors",
+      "rewardType": "Perks & Rewards",
+      "summary": "Moon Roll ambassador program for creators, community leaders and streamers. No follower-count requirement.",
+      "requirements": [
+        "No follower-count requirements",
+        "Creators, community leaders and streamers",
+        "Application form was posted in the replies of the official announcement"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder",
+        "Video Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://x.com/moonroll/status/2123827116685074497",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://x.com/moonroll/status/2123827116685074497",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/moonroll",
+      "officialPostUrl": "https://x.com/moonroll/status/2123827116685074497"
+    },
+    {
+      "id": "bitworld-ambassador",
+      "name": "Bitworld Ambassador Program (Batch 1)",
+      "project": "Bitworld",
+      "projectHandle": "@bitworld_btw",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "Ambassador role and community rewards (amount not listed)",
+      "rewardType": "Perks & Rewards",
+      "summary": "Bitworld ambassador batch 1 application form is still accepting responses.",
+      "requirements": [
+        "Apply through the official Bitworld form",
+        "Share Bitworld on your chosen platform",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://x.com/bitworld_btw/status/2116140394010578968",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://forms.gle/uteqzkg5WP4BeoNW8",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/bitworld_btw",
+      "officialPostUrl": "https://x.com/bitworld_btw/status/2116140394010578968"
+    },
+    {
+      "id": "ryfinite-ambassador",
+      "name": "Ryfinite Ambassador Program",
+      "project": "Ryfinite",
+      "projectHandle": "@ryfinite",
+      "niche": "DeFi",
+      "rewardSummary": "Up to 200 USDT weekly",
+      "rewardType": "Fixed / Per Post",
+      "summary": "Ryfinite ambassador program with weekly campaigns and up to 200 USDT weekly rewards.",
+      "requirements": [
+        "Builders, creators and community leaders",
+        "Weekly campaigns",
+        "Passport holders noted by curators"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder",
+        "Trader / DeFi User"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://x.com/ryfinite/status/2119053957238821285",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://ryfinite.com/ambassador",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/ryfinite",
+      "officialPostUrl": "https://x.com/ryfinite/status/2119053957238821285"
+    },
+    {
+      "id": "bkc-regional-ambassador",
+      "name": "BKC Network Regional Ambassador Recruitment",
+      "project": "BKC Network",
+      "projectHandle": "@BKC__network",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "Regional ambassador and moderator roles (pay not listed)",
+      "rewardType": "Perks & Rewards",
+      "summary": "BKC Network is recruiting global moderators and regional ambassador leads for Discord and regional communities.",
+      "requirements": [
+        "Experience in blockchain communities, Discord moderation or regional community building",
+        "Join the official Discord, open a support ticket and submit a CV",
+        "No follower minimum listed"
+      ],
+      "idealRoles": [
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "verifiedSourceUrl": "https://x.com/BKC__network/status/2133041642718523862",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://x.com/BKC__network/status/2133041642718523862",
+      "status": "Open",
+      "addedAt": "2026-12-27",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "projectXUrl": "https://x.com/BKC__network",
+      "officialPostUrl": "https://x.com/BKC__network/status/2133041642718523862"
+    }
+  ]
+}
