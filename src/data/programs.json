@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T15:31:04Z",
+  "updatedAt": "2026-12-29T18:20:08Z",
   "curatedBy": "@Senpai_o1",
   "programs": [
     {
@@ -13,9 +13,9 @@
       "niche": "DeFi",
       "rewardSummary": "$200–$500 per month based on completed tasks and results, plus a Zaps multiplier and ambassador badge",
       "rewardType": "Stipend / Grants",
-      "summary": "Regional ambassador program for community leads in China, South Korea and Latin America. Ambassadors lead a local community, host online and offline events, create regional content and bring traders to Zeru, with 2 spots per region.",
+      "summary": "Ambassador program for community leads. Zeru is focusing on China, South Korea and Latin America, but confirmed on Dec 29 that people from other regions are free to apply too. Ambassadors lead a local community, host online and offline events, create regional content and bring traders to Zeru.",
       "requirements": [
-        "Lead Zeru's community in China, South Korea or Latin America",
+        "Lead Zeru's community in your region (China, South Korea and Latin America are the focus, other regions welcome)",
         "Run a local community, host events and create regional content",
         "Sign up on Zaps with X to be considered",
         "Make a post on X about your ambassador application"
@@ -32,11 +32,8 @@
       "verifiedSourceLabel": "Official X Announcement",
       "applyUrl": "https://forms.gle/dodF2GGw8yG5KSqS7",
       "officialPostUrl": "https://x.com/zerufinance/status/2137792474303045947",
-      "regions": [
-        "China",
-        "South Korea",
-        "Latin America"
-      ]
+      "regions": null,
+      "regionNoteUrl": "https://x.com/zerufinance/status/2137875374524760122"
     },
     {
       "status": "Open",
