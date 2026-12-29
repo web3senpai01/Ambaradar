@@ -1,7 +1,135 @@
 {
-  "updatedAt": "2026-12-29T18:20:08Z",
+  "updatedAt": "2026-12-29T19:26:01Z",
   "curatedBy": "@Senpai_o1",
   "programs": [
+    {
+      "status": "Open",
+      "addedAt": "2026-12-29",
+      "id": "ovelo-ambassador-program",
+      "name": "Ovelo Ambassador Program",
+      "project": "Ovelo",
+      "projectHandle": "@ovelofun",
+      "projectXUrl": "https://x.com/ovelofun",
+      "niche": "DePIN & RWA",
+      "rewardSummary": "Share of a $10,000 prize pool, based on contribution, plus ambassador recognition and a Discord role",
+      "rewardType": "Prize Pool",
+      "summary": "Ovelo ambassador program for creators, community moderators, regional leads, designers, developers and technical writers. Ambassadors post original Ovelo content, support Telegram and Discord, and educate people on tokenised stocks and baskets. This is separate from the Ovelo creator contest.",
+      "requirements": [
+        "Follow @ovelofun and join the Ovelo Telegram and Discord",
+        "Like, repost and quote the announcement, and comment that you are interested",
+        "Apply through the official form and include a link to an Ovelo post on X",
+        "Organic engagement; low-effort or fake-engagement applications are rejected"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder",
+        "Regional Lead"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "verifiedSourceUrl": "https://x.com/ovelofun/status/2137972326264426578",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://forms.gle/iDXQ2rTMAMZbroTy6",
+      "officialPostUrl": "https://x.com/ovelofun/status/2137972326264426578",
+      "regions": null
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-29",
+      "id": "opportunity-preseason-ambassador",
+      "name": "Opportunity Preseason Ambassador",
+      "project": "Opportunity",
+      "projectHandle": "@OpportunityDeFi",
+      "projectXUrl": "https://x.com/OpportunityDeFi",
+      "niche": "DeFi",
+      "rewardSummary": "POINTS and NFT Advancements for qualifying contributions, which help determine rewards in the Opportunity airdrop",
+      "rewardType": "Perks & Rewards",
+      "summary": "Preseason ambassador program for Opportunity, an onchain options protocol on Arbitrum and Robinhood. Ambassadors help newcomers understand the product, share original posts or videos, join community raids, and bring feedback to the team. Applying does not guarantee an allocation.",
+      "requirements": [
+        "Apply through the official Preseason Ambassador form",
+        "Help newcomers discover Opportunity and tell your story on X",
+        "Bring community feedback to the Governance Forum",
+        "Contributions are reviewed before POINTS or Advancements are awarded"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder",
+        "Educator"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "verifiedSourceUrl": "https://x.com/OpportunityDeFi/status/2137916503148146939",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://forms.opportunitytrade.com/preseason-ambassador",
+      "officialPostUrl": "https://x.com/OpportunityDeFi/status/2137916503148146939",
+      "regions": null
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-29",
+      "id": "auxite-ambassador-program",
+      "name": "Auxite Ambassador Program",
+      "project": "Auxite",
+      "projectHandle": "@AuxiteGlobal",
+      "projectXUrl": "https://x.com/AuxiteGlobal",
+      "niche": "DePIN & RWA",
+      "rewardSummary": "Volunteer role; the top 3 ambassadors each month earn 0.5, 0.3 and 0.2 AUXR",
+      "rewardType": "Perks & Rewards",
+      "summary": "Ambassador program for people who can run Auxite Telegram communities in Russian, German, French, Arabic, Spanish or Portuguese. Ambassadors welcome members, answer questions in their language and share official Auxite posts. It is a volunteer community role, and it is not open to US or UK residents.",
+      "requirements": [
+        "Native or fluent in Russian, German, French, Arabic, Spanish or Portuguese, and able to read and write English",
+        "Active on Telegram most days",
+        "Welcome members, answer questions and share official Auxite posts",
+        "Not open to US or UK residents"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Moderator",
+        "Community Manager"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": "2027-01-10",
+      "deadlineLabel": "Apply by Jan 10, 2027",
+      "verifiedSourceUrl": "https://x.com/AuxiteGlobal/status/2137949236578877758",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSc3FBfmVS84qD7G_d4_vdulN29sEAUVZMmp5T1UCDd1Bx7QHA/viewform",
+      "officialPostUrl": "https://x.com/AuxiteGlobal/status/2137949236578877758",
+      "regions": null
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-29",
+      "id": "bittap-founding-100-creators",
+      "name": "BitTap Founding 100 Creator Challenge",
+      "project": "BitTap",
+      "projectHandle": "@BitTapGlobal",
+      "projectXUrl": "https://x.com/BitTapGlobal",
+      "niche": "CEX & Exchanges",
+      "rewardSummary": "5 USDT for the first qualified original post, access to 300 USDT in additional cash rewards, plus a 50 USDT trial coupon",
+      "rewardType": "Fixed / Per Post",
+      "summary": "Creator challenge for 100 founding creators. BitTap is looking for crypto creators, traders, educators and community builders to make original posts. No deposit or trading is required to apply or take part. The official post says to apply by Dec 30, and the challenge runs through Jan 6.",
+      "requirements": [
+        "Crypto creators, traders, educators or community builders",
+        "Share 1–3 links to original content",
+        "A BitTap UID is required for reward distribution",
+        "Must be at least 18"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Crypto Educator",
+        "Community Builder"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": "2026-12-30",
+      "deadlineLabel": "Apply by Dec 30, 2026",
+      "verifiedSourceUrl": "https://x.com/BitTapGlobal/status/2137458544010207512",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://forms.gle/GM3U3vgHBEHSzPbs5",
+      "officialPostUrl": "https://x.com/BitTapGlobal/status/2137458544010207512",
+      "regions": null
+    },
     {
       "status": "Open",
       "addedAt": "2026-12-29",
