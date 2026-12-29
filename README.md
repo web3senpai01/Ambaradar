@@ -16,6 +16,7 @@ AmbaRadar is a source-verified directory of open Web3 ambassador and creator pro
 - **Quick view tabs** — `All Open`, `New in 24h`, `Closing Soon`, `Paid / USDC`, `Saved`, and `Applied`.
 - **Deep-link sharing** — open or share a listing with `/?program=<id>`.
 - **Automatic expired-listing cleanup** — programs past their deadline drop off the live directory.
+- **X Profile & Bio Audit** — a free client-side audit at [`/profile-audit`](https://ambaradar.apps.grok.bot/profile-audit).
 
 ## Tech stack
 
@@ -59,10 +60,10 @@ The verified catalog lives in `src/data/programs.json`. Refresh that file to upd
 ## Project layout
 
 ```
-src/app/            Next.js routes and API handlers
-src/components/     Directory UI, match flow, and radar visuals
-src/data/           Program catalog and niche metadata
-src/lib/            Matching, deadlines, bookmarks, and persistence
+src/app/            Next.js routes, Profile Audit page, and API handlers
+src/components/     Directory UI, match flow, Profile Audit, and radar visuals
+src/data/           Program catalog, niche metadata, and audit sources
+src/lib/            Matching, deadlines, bookmarks, profile audit, and persistence
 migrations/         SQL for program submissions
 public/             Favicon and social preview image
 ```

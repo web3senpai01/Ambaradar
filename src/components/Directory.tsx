@@ -211,6 +211,7 @@ export function Directory({ catalog }: { catalog: Catalog }) {
   const [appliedIds, setAppliedIds] = useState<string[]>([]);
   const [spotlightId, setSpotlightId] = useState<string | null>(null);
   const [copiedId, setCopiedId] = useState<string | null>(null);
+  const [under1kOnly, setUnder1kOnly] = useState(false);
 
   useEffect(() => {
     setToday(localTodayISO());
@@ -221,14 +222,16 @@ export function Directory({ catalog }: { catalog: Catalog }) {
     }
     setSavedIds(loadSavedIds());
     setAppliedIds(loadAppliedIds());
-    const requested = new URLSearchParams(window.location.search).get("program");
+    const params = new URLSearchParams(window.location.search);
+    const requested = params.get("program");
     if (requested) setSpotlightId(requested);
+    if (params.get("followers") === "under1k") setUnder1kOnly(true);
     setHydrated(true);
   }, []);
 
   useEffect(() => {
     setShown(PAGE_SIZE);
-  }, [niche, reward, query, sort, profile, view, radarSignal]);
+  }, [niche, reward, query, sort, profile, view, radarSignal, under1kOnly]);
 
   const scores = useMemo(() => {
     if (!profile) return null;
@@ -297,6 +300,7 @@ export function Directory({ catalog }: { catalog: Catalog }) {
     const filtered = scopedPrograms.filter((program) => {
       if (niche !== "All" && program.niche !== niche) return false;
       if (reward !== "All" && program.rewardType !== reward) return false;
+      if (under1kOnly && program.minFollowers !== "Under 1K") return false;
       if (!q) return true;
       const haystack = [
         program.name,
@@ -330,7 +334,7 @@ export function Directory({ catalog }: { catalog: Catalog }) {
       return aTime - bTime || a.name.localeCompare(b.name);
     });
     return ranked;
-  }, [scopedPrograms, niche, reward, query, sort, scores, view]);
+  }, [scopedPrograms, niche, reward, query, sort, scores, view, under1kOnly]);
 
   const featured = useMemo(
     () => openPrograms.filter((program) => program.featured),
@@ -425,6 +429,12 @@ export function Directory({ catalog }: { catalog: Catalog }) {
             </div>
           </a>
           <div className="flex flex-wrap items-center gap-2">
+            <a
+              href="/profile-audit"
+              className="rounded-full border border-[#243038] px-4 py-2 text-sm text-[#e8eef2] hover:border-[#10E86B]/60"
+            >
+              Profile Audit
+            </a>
             <button
               type="button"
               onClick={() => setMatcherOpen(true)}
@@ -460,6 +470,13 @@ export function Directory({ catalog }: { catalog: Catalog }) {
               Expired listings drop off automatically. Filter, search, or run a 10-second match.
             </p>
             <div className="mt-5 flex flex-wrap gap-2">
+              <a
+                href="/profile-audit"
+                className="stat-pill"
+                style={{ borderColor: "rgba(16,232,107,0.35)", background: "rgba(16,232,107,0.1)", color: "#d9ffe9" }}
+              >
+                X Profile & Bio Audit
+              </a>
               <span className="stat-pill">{programs.length} Verified Open</span>
               <span className="stat-pill" style={{ borderColor: "rgba(34,211,238,0.28)", background: "rgba(34,211,238,0.08)", color: "#d7f7ff" }}>
                 {NICHES.length} Niches
@@ -655,6 +672,24 @@ export function Directory({ catalog }: { catalog: Catalog }) {
             <button
               type="button"
               onClick={() => setRadarSignal(null)}
+              className="text-sm text-[#10E86B]"
+            >
+              Clear
+            </button>
+          </div>
+        ) : null}
+
+        {under1kOnly ? (
+          <div className="mb-3 flex items-center justify-between gap-3 rounded-2xl border border-[#243038] bg-[#10151a]/80 px-4 py-2.5">
+            <div className="text-sm text-[#c5d0d8]">Under 1K programs</div>
+            <button
+              type="button"
+              onClick={() => {
+                setUnder1kOnly(false);
+                const url = new URL(window.location.href);
+                url.searchParams.delete("followers");
+                window.history.replaceState({}, "", `${url.pathname}${url.search}${url.hash}`);
+              }}
               className="text-sm text-[#10E86B]"
             >
               Clear

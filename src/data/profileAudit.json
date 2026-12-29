@@ -1,0 +1,1165 @@
+{
+  "researchedAt": "2026-12-29",
+  "timezoneNote": "Dates are in Africa/Lagos time (UTC+1).",
+  "sourceCount": 39,
+  "disclaimer": "This audit is based on what hiring managers, ambassador leads and founders say on X. It may not be 100% accurate, but it's a solid place to start, especially if you're new.",
+  "sections": [
+    "Name & Handle",
+    "PFP & Banner",
+    "Bio",
+    "Link",
+    "Pinned Post",
+    "Content",
+    "Proof of Work",
+    "Engagement",
+    "Red Flags"
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "author": "@0xdeferl",
+      "role": "Head of Community @sndcapp; also describes himself in the post as an Ambassador Lead who ran 20+ ambassador seasons",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/0xdeferl/status/2067196374563643684",
+      "date": "2026-06-17",
+      "tip": "Ambassador reviewers scan avatar, header, bio and username first; avoid generic bios and handles, and pin strong visual work."
+    },
+    {
+      "id": "S02",
+      "author": "@David__deee",
+      "role": "Web3 community and growth marketer who helps founders and says he has reviewed profiles while hiring contributors",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/David__deee/status/2080961338419863564",
+      "date": "2026-07-25",
+      "tip": "Write a bio stating who you help, what you help them achieve and one proof point, then make the pinned post back it up."
+    },
+    {
+      "id": "S03",
+      "author": "@David__deee",
+      "role": "Web3 community and growth marketer who helps founders",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/David__deee/status/1910243796064915861",
+      "date": "2025-04-10",
+      "tip": "Make each profile field useful: a keyword-rich display name, clear bio, informative header and a link to your work."
+    },
+    {
+      "id": "S04",
+      "author": "@David__deee",
+      "role": "Web3 community and growth marketer who helps founders",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/David__deee/status/2080674790034014331",
+      "date": "2026-07-24",
+      "tip": "Show who you help, what problem you solve and why to trust you within 30 seconds; pin a post or case study."
+    },
+    {
+      "id": "S05",
+      "author": "@David__deee",
+      "role": "Web3 community and growth marketer who helps founders",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/David__deee/status/1914229309662728481",
+      "date": "2025-04-21",
+      "tip": "Social media managers should show measurable results in their banner, pinned post and portfolio."
+    },
+    {
+      "id": "S06",
+      "author": "@David__deee",
+      "role": "Web3 community and growth marketer who helps founders",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/David__deee/status/1914226652990627915",
+      "date": "2025-04-21",
+      "tip": "Moderators should pin a short thread showing how they helped a community and share concrete examples of that work."
+    },
+    {
+      "id": "S07",
+      "author": "@AlexOnchain",
+      "role": "Runs socials @coinbase; previously hired social media managers",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/AlexOnchain/status/1870823928739803296",
+      "date": "2024-12-22",
+      "tip": "Crypto social media hiring happens on X and Discord, including talented creators with fewer than 1,000 followers."
+    },
+    {
+      "id": "S08",
+      "author": "@AlexOnchain",
+      "role": "Runs socials @coinbase; previously hired social media managers",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/AlexOnchain/status/1870823925975777375",
+      "date": "2024-12-22",
+      "tip": "Social media candidates should demonstrate real crypto product knowledge, strong writing and an understanding of marketing."
+    },
+    {
+      "id": "S09",
+      "author": "@CryptoJobsList",
+      "role": "Web3 jobs platform",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/CryptoJobsList/status/1882036742053573108",
+      "date": "2025-01-22",
+      "tip": "A stranger reads your bio first and loses interest if they cannot tell who you are or what you do."
+    },
+    {
+      "id": "S10",
+      "author": "@CryptoJobsList",
+      "role": "Web3 jobs platform",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/CryptoJobsList/status/2059808121531609231",
+      "date": "2026-05-28",
+      "tip": "Recruiters often check X before a resume and treat projects, threads, contributions and consistency as proof of work."
+    },
+    {
+      "id": "S11",
+      "author": "@CryptoJobsList",
+      "role": "Web3 jobs platform",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/CryptoJobsList/status/2075335667257639046",
+      "date": "2026-07-09",
+      "tip": "Keep your online profiles current and showcase your best work before applying."
+    },
+    {
+      "id": "S12",
+      "author": "@TechChainTalent",
+      "role": "Crypto recruitment company",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/TechChainTalent/status/2133164126503358623",
+      "date": "2026-12-16",
+      "tip": "Tidy your X profile because crypto employers check it as often as LinkedIn, and quantify your impact on your CV."
+    },
+    {
+      "id": "S13",
+      "author": "@TechChainTalent",
+      "role": "Crypto recruitment company",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/TechChainTalent/status/2125612518202556762",
+      "date": "2026-11-25",
+      "tip": "Post about what you are building and reply to people in your space so recruiters can find you."
+    },
+    {
+      "id": "S14",
+      "author": "@JELabs2024",
+      "role": "Growth agency partner for AI and frontier tech companies",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/JELabs2024/status/1872114435650945100",
+      "date": "2024-12-26",
+      "tip": "When selecting KOLs, weigh niche audience fit, real followers, content consistency and past collaboration results over follower count."
+    },
+    {
+      "id": "S15",
+      "author": "@KolsKlub",
+      "role": "Web3 growth and KOL campaign platform",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/KolsKlub/status/2134155284193087561",
+      "date": "2026-12-19",
+      "tip": "Check KOLs for genuine replies, reasonable views, past promotion quality and original content rather than follower count."
+    },
+    {
+      "id": "S16",
+      "author": "@Crypto_arshil",
+      "role": "Founder; works on KOL collaborations",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/Crypto_arshil/status/2042552887700787343",
+      "date": "2026-04-10",
+      "tip": "KOL vetting looks at reply quality, posting frequency and audience behavior; inflated bot engagement is a warning sign."
+    },
+    {
+      "id": "S17",
+      "author": "@youfadedwealth",
+      "role": "Co-founder @clipur and @joinbingbong",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/youfadedwealth/status/1941606222412808553",
+      "date": "2025-07-05",
+      "tip": "Match the banner to your profile picture, avoid generic names that look like engagement farming, and tag only a few projects in your bio."
+    },
+    {
+      "id": "S18",
+      "author": "@youfadedwealth",
+      "role": "Co-founder @clipur and @joinbingbong",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/youfadedwealth/status/1942123609327317017",
+      "date": "2025-07-07",
+      "tip": "Use clean, matching visual branding and a readable display name that people can search for."
+    },
+    {
+      "id": "S19",
+      "author": "@youfadedwealth",
+      "role": "Co-founder @clipur and @joinbingbong",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/youfadedwealth/status/1941340615666503756",
+      "date": "2025-07-05",
+      "tip": "Avoid generic names and bios, and add a personal detail that makes you memorable."
+    },
+    {
+      "id": "S20",
+      "author": "@josephbuilds",
+      "role": "Marketing Lead @OpenGradient; previously @animoca",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/josephbuilds/status/1805544004102304074",
+      "date": "2024-06-25",
+      "tip": "You do not need an expensive NFT as a profile picture; create your own or use an inexpensive one, but do not copy someone else's."
+    },
+    {
+      "id": "S21",
+      "author": "@josephbuilds",
+      "role": "Marketing Lead @OpenGradient; previously @animoca",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/josephbuilds/status/1840287434652954982",
+      "date": "2024-09-29",
+      "tip": "Do not make the banner a repeat of the bio, and show that you actually try web3 products."
+    },
+    {
+      "id": "S22",
+      "author": "@0x3b33",
+      "role": "Founder @PhageSec",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/0x3b33/status/2104815241330598108",
+      "date": "2026-09-29",
+      "tip": "Pin your best work, put proof in your bio, use Highlights for results and write replies that add something new."
+    },
+    {
+      "id": "S23",
+      "author": "@aliy_almustapha",
+      "role": "Co-founder & COO @TrustChain0; Lead Marketer @Bitkovahub",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/aliy_almustapha/status/1980935713135665404",
+      "date": "2025-10-22",
+      "tip": "Beginners can build proof through small public contributions, then show a clear role and pin their story or a tutorial."
+    },
+    {
+      "id": "S24",
+      "author": "@aliy_almustapha",
+      "role": "Co-founder & COO @TrustChain0; Lead Marketer @Bitkovahub",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/aliy_almustapha/status/1950173209585697064",
+      "date": "2025-07-29",
+      "tip": "Pin a thread introducing yourself and leave thoughtful replies, since meaningful replies matter more than random likes."
+    },
+    {
+      "id": "S25",
+      "author": "@NiloyXBT_",
+      "role": "Founder @KOL_Pact; web3 growth and partnerships",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/NiloyXBT_/status/2132004173122068493",
+      "date": "2026-12-13",
+      "tip": "Use a bio in the format role, niche and proof, pin your best work and post a mix of lessons, explainers and opinions."
+    },
+    {
+      "id": "S26",
+      "author": "@justprotocol",
+      "role": "Community lead @quantarcai; marketer and founder",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/justprotocol/status/2006300923337810401",
+      "date": "2025-12-31",
+      "tip": "Make the banner relevant to your work, put a tangible achievement in your bio and pin a case study that can point to your Highlights."
+    },
+    {
+      "id": "S27",
+      "author": "@onlyone_zino",
+      "role": "Founder @privacyafrica; web3 content creator",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/onlyone_zino/status/1954071424538141141",
+      "date": "2025-08-09",
+      "tip": "Even beginners should use a recognizable picture and memorable name; pin an introduction thread or your most valuable post."
+    },
+    {
+      "id": "S28",
+      "author": "@web3Giants",
+      "role": "Web3 talent hub",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/web3Giants/status/2054981913031450693",
+      "date": "2026-05-14",
+      "tip": "Build in public, write a bio that says what you do, pin your best work and reply consistently to larger accounts."
+    },
+    {
+      "id": "S29",
+      "author": "@JadoonTech",
+      "role": "Crypto storyteller; socials @dinariglobal",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/JadoonTech/status/1956757915781509505",
+      "date": "2025-08-16",
+      "tip": "People with no experience can contribute to communities and build a portfolio from unpaid work without pretending to be experts."
+    },
+    {
+      "id": "S30",
+      "author": "@I_am_Endurance",
+      "role": "Creates strategies and content for web3 projects",
+      "category": "senior web3 practitioner",
+      "url": "https://x.com/I_am_Endurance/status/1938250942211625079",
+      "date": "2025-06-26",
+      "tip": "Start from skills you already have, pin proof and post work that shows those skills; you do not need 10,000 followers."
+    },
+    {
+      "id": "S31",
+      "author": "@beebrain123",
+      "role": "Web3 growth practitioner; says he onboarded over 50,000 people",
+      "category": "senior web3 practitioner",
+      "url": "https://x.com/beebrain123/status/2020606916410384530",
+      "date": "2026-02-08",
+      "tip": "Pin proof of work, state your skills and the roles you are open to, and engage where founders spend time."
+    },
+    {
+      "id": "S32",
+      "author": "@iamveektoria_",
+      "role": "AI, crypto and tech KOL helping creators and brands",
+      "category": "supporting practitioner",
+      "url": "https://x.com/iamveektoria_/status/2038998782889594895",
+      "date": "2026-03-31",
+      "tip": "Use a simple name and handle, add a contact call to action and portfolio link, and pin case studies, client wins or a portfolio."
+    },
+    {
+      "id": "S33",
+      "author": "@TeaonaX",
+      "role": "Web3 marketer and researcher",
+      "category": "senior web3 practitioner",
+      "url": "https://x.com/TeaonaX/status/2012948897304383890",
+      "date": "2026-01-18",
+      "tip": "Ambassadors need one consistent niche across their profile, real audience engagement and saved receipts of past work."
+    },
+    {
+      "id": "S34",
+      "author": "@ShabbirWeb3",
+      "role": "Crypto, NFT and AI creator",
+      "category": "supporting practitioner",
+      "url": "https://x.com/ShabbirWeb3/status/2026884501016817911",
+      "date": "2026-02-26",
+      "tip": "Show your niche on your banner and bio, and link achievements to dashboards or a portfolio."
+    },
+    {
+      "id": "S35",
+      "author": "@XammieCrypt",
+      "role": "Founder/builder @foresightdao; web3 creator",
+      "category": "senior web3 practitioner",
+      "url": "https://x.com/XammieCrypt/status/2064258349638557837",
+      "date": "2026-06-09",
+      "tip": "Pin recent, strong work rather than an old thread, and publish case studies directly on X instead of relying only on a portfolio link."
+    },
+    {
+      "id": "S36",
+      "author": "@simplyrohana",
+      "role": "Builder of @RohanzHQ (connections between founders and workers); KOL and community builder",
+      "category": "hiring-side or senior hiring-adjacent",
+      "url": "https://x.com/simplyrohana/status/2132763846427484609",
+      "date": "2026-12-15",
+      "tip": "Publish role-specific samples before anyone asks for a CV, then pin your best work."
+    },
+    {
+      "id": "S37",
+      "author": "@TheWeb3Academyy",
+      "role": "Web3 education account for beginners",
+      "category": "supporting practitioner",
+      "url": "https://x.com/TheWeb3Academyy/status/1925870110654259330",
+      "date": "2025-05-23",
+      "tip": "Structure a job-hunting pinned post as an introduction, target role, one or two work links, availability and contact method."
+    },
+    {
+      "id": "S38",
+      "author": "@Markponit",
+      "role": "Marketer",
+      "category": "supporting practitioner",
+      "url": "https://x.com/Markponit/status/1895936932091498747",
+      "date": "2025-03-01",
+      "tip": "Avoid timelines made only of reposts and make your portfolio reachable through one simple link."
+    },
+    {
+      "id": "S39",
+      "author": "@0xdesmondweb3",
+      "role": "Web3 community architect and bilingual community manager",
+      "category": "supporting practitioner",
+      "url": "https://x.com/0xdesmondweb3/status/2059681284327112710",
+      "date": "2026-05-27",
+      "tip": "Ambassador teams check profiles; avoid an inactive, messy or unclear page with no pinned post."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "display-name",
+      "section": "Name & Handle",
+      "title": "Readable, distinctive display name",
+      "good": "A memorable name or consistent alias, optionally followed by a searchable role, such as “David | Web3 Community Manager”.",
+      "mistakes": [
+        "Generic crypto-style names",
+        "Excessive decorative symbols or emoji lettering",
+        "Names that hide who the person is"
+      ],
+      "sourceIds": [
+        "S01",
+        "S03",
+        "S32",
+        "S27",
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "scored": true,
+      "optional": false,
+      "weight": 5,
+      "note": "@0xdeferl refers broadly to 'username'; the audit can apply this to both the display name and handle."
+    },
+    {
+      "id": "handle",
+      "section": "Name & Handle",
+      "title": "Simple, recognizable handle",
+      "good": "A short, memorable handle that matches or relates to the display name.",
+      "mistakes": [
+        "Long strings of random numbers or symbols",
+        "Generic names like Crypto builder + numbers",
+        "Changing identity across platforms"
+      ],
+      "sourceIds": [
+        "S01",
+        "S32",
+        "S27",
+        "S17"
+      ],
+      "scored": true,
+      "optional": false,
+      "weight": 5
+    },
+    {
+      "id": "pfp",
+      "section": "PFP & Banner",
+      "title": "Clear, recognizable profile picture",
+      "good": "A clear headshot, or a consistent original avatar that fits the person's niche.",
+      "mistakes": [
+        "Default, blurry or random image",
+        "Copying another person's NFT",
+        "Generic AI art"
+      ],
+      "sourceIds": [
+        "S01",
+        "S03",
+        "S06",
+        "S25",
+        "S23",
+        "S27",
+        "S32",
+        "S20"
+      ],
+      "scored": true,
+      "optional": false,
+      "weight": 5,
+      "note": "Advice differs: @NiloyXBT_ and @iamveektoria_ prefer a real photo; @David__deee, @onlyone_zino and @josephbuilds accept original avatars or NFTs. Do not require a face photo."
+    },
+    {
+      "id": "banner",
+      "section": "PFP & Banner",
+      "title": "Banner communicates niche, work or results",
+      "good": "A clean banner showing skills, niche, a current project, past clients or a result.",
+      "mistakes": [
+        "Missing or default banner",
+        "Random art unrelated to the person's work",
+        "Copying the bio word for word"
+      ],
+      "sourceIds": [
+        "S01",
+        "S03",
+        "S05",
+        "S26",
+        "S27",
+        "S34",
+        "S21",
+        "S33"
+      ],
+      "scored": true,
+      "optional": false,
+      "weight": 4
+    },
+    {
+      "id": "visual-match",
+      "section": "PFP & Banner",
+      "title": "Banner and profile picture form one visual set",
+      "good": "Banner and profile picture share colors, style or theme while each adds something.",
+      "mistakes": [
+        "Completely mismatched visuals",
+        "Duplicating the same elements in both images"
+      ],
+      "sourceIds": [
+        "S17",
+        "S18",
+        "S19",
+        "S01",
+        "S03",
+        "S33"
+      ],
+      "scored": true,
+      "optional": false,
+      "weight": 3
+    },
+    {
+      "id": "bio-role",
+      "section": "Bio",
+      "title": "Bio clearly states role, audience and niche",
+      "good": "In one or two lines, a visitor understands what the person does, who they help and which niche they focus on.",
+      "mistakes": [
+        "Vague labels like “Web3 enthusiast” or “degen”",
+        "Only generic crypto slogans and emoji",
+        "Listing many unrelated skills"
+      ],
+      "sourceIds": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S09",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S22",
+        "S32",
+        "S34",
+        "S33",
+        "S35",
+        "S30",
+        "S36",
+        "S39",
+        "S19",
+        "S23"
+      ],
+      "scored": true,
+      "optional": false,
+      "weight": 8
+    },
+    {
+      "id": "bio-proof",
+      "section": "Bio",
+      "title": "Bio includes concrete proof",
+      "good": "One specific, honest achievement, client, community or project the person contributed to.",
+      "mistakes": [
+        "Claims without evidence",
+        "Exaggerated results",
+        "Tagging too many projects"
+      ],
+      "sourceIds": [
+        "S02",
+        "S25",
+        "S26",
+        "S22",
+        "S23",
+        "S04",
+        "S17"
+      ],
+      "scored": true,
+      "optional": false,
+      "weight": 5
+    },
+    {
+      "id": "bio-contact",
+      "section": "Bio",
+      "title": "Bio shows availability or how to get in touch",
+      "good": "A short call to action naming the roles wanted, or inviting relevant DMs or collaborations.",
+      "mistakes": [
+        "No indication the person is open to work",
+        "Promotional “DM for promo” wording as the main message"
+      ],
+      "sourceIds": [
+        "S31",
+        "S32",
+        "S03",
+        "S05"
+      ],
+      "scored": true,
+      "optional": false,
+      "weight": 4
+    },
+    {
+      "id": "bio-personality",
+      "section": "Bio",
+      "title": "Bio includes a touch of personality",
+      "good": "One brief personal interest or human detail alongside the professional information.",
+      "mistakes": [
+        "A bio that reads like an anonymous advertisement"
+      ],
+      "sourceIds": [
+        "S19",
+        "S03",
+        "S27"
+      ],
+      "scored": true,
+      "optional": true,
+      "weight": 1,
+      "note": "Optional; treat as a minor bonus rather than a required check."
+    },
+    {
+      "id": "link",
+      "section": "Link",
+      "title": "One easy link to portfolio or contact",
+      "good": "A working link straight to a portfolio, Notion or Google Doc, sample work, or booking/contact page.",
+      "mistakes": [
+        "No link",
+        "A maze of links",
+        "Relying on the link instead of showing work on the timeline"
+      ],
+      "sourceIds": [
+        "S03",
+        "S05",
+        "S32",
+        "S34",
+        "S38"
+      ],
+      "scored": true,
+      "optional": false,
+      "weight": 8
+    },
+    {
+      "id": "pinned-exists",
+      "section": "Pinned Post",
+      "title": "Has a pinned post showing best work",
+      "good": "A pinned post or thread that immediately demonstrates the skill the person wants to be hired for.",
+      "mistakes": [
+        "No pinned post",
+        "A weak post unrelated to the target role",
+        "An old giveaway"
+      ],
+      "sourceIds": [
+        "S01",
+        "S04",
+        "S25",
+        "S31",
+        "S28",
+        "S22",
+        "S32",
+        "S37",
+        "S38",
+        "S39",
+        "S36",
+        "S30",
+        "S35",
+        "S34",
+        "S05",
+        "S33",
+        "S26",
+        "S27"
+      ],
+      "scored": true,
+      "optional": false,
+      "weight": 6
+    },
+    {
+      "id": "pinned-story",
+      "section": "Pinned Post",
+      "title": "Pinned post supports the bio as a single story",
+      "good": "The pinned work proves the exact claim made in the bio and matches the content attracting visitors.",
+      "mistakes": [
+        "Bio and pinned post point to different roles",
+        "Profile does not match the post that brought the visitor"
+      ],
+      "sourceIds": [
+        "S02",
+        "S33",
+        "S37"
+      ],
+      "scored": true,
+      "optional": false,
+      "weight": 3
+    },
+    {
+      "id": "pinned-case",
+      "section": "Pinned Post",
+      "title": "Pinned post is a case study with results",
+      "good": "A breakdown of a project: what the person did, how they did it and the outcome, ideally with numbers, screenshots or a strong visual.",
+      "mistakes": [
+        "General claims with no example",
+        "Results without context",
+        "Text-only post when a useful visual is available"
+      ],
+      "sourceIds": [
+        "S04",
+        "S05",
+        "S06",
+        "S26",
+        "S22",
+        "S32",
+        "S01"
+      ],
+      "scored": true,
+      "optional": false,
+      "weight": 4
+    },
+    {
+      "id": "pinned-intro",
+      "section": "Pinned Post",
+      "title": "Alternative: introduction thread for job seekers",
+      "good": "A short introduction to who the person is, what they do or are learning, and optionally the role they want, availability, work links and contact details.",
+      "mistakes": [
+        "Waiting for paid client work before pinning anything",
+        "Introduction with no sample or link"
+      ],
+      "sourceIds": [
+        "S23",
+        "S24",
+        "S27",
+        "S37"
+      ],
+      "scored": true,
+      "optional": false,
+      "weight": 3
+    },
+    {
+      "id": "pinned-current",
+      "section": "Pinned Post",
+      "title": "Pinned post is current",
+      "good": "Replace outdated pins when the person publishes stronger work or changes target roles.",
+      "mistakes": [
+        "Leaving an old thread pinned for years",
+        "Pinning an expired giveaway or stale announcement"
+      ],
+      "sourceIds": [
+        "S35",
+        "S11"
+      ],
+      "scored": true,
+      "optional": false,
+      "weight": 2
+    },
+    {
+      "id": "location-contact",
+      "section": "Link",
+      "title": "Easy to assess availability and contact",
+      "good": "Optional location or timezone information, stated where useful, plus a clear way to make contact.",
+      "mistakes": [
+        "No contact method anywhere",
+        "Unclear availability for remote work"
+      ],
+      "sourceIds": [
+        "S37",
+        "S32",
+        "S05"
+      ],
+      "scored": false,
+      "optional": true,
+      "weight": 0,
+      "note": "None of the collected hiring-side posts specifically discuss the X location field. The academy post mentions timezone and availability inside a pinned post. Treat location as optional."
+    },
+    {
+      "id": "highlights",
+      "section": "Proof of Work",
+      "title": "Highlights collect additional results",
+      "good": "Highlights contain launches, results or collections of past work.",
+      "mistakes": [
+        "Empty Highlights",
+        "Highlights that are outdated or unrelated"
+      ],
+      "sourceIds": [
+        "S22",
+        "S26"
+      ],
+      "scored": false,
+      "optional": true,
+      "weight": 0,
+      "note": "Optional paid feature; do not penalize users who cannot use it."
+    },
+    {
+      "id": "following",
+      "section": "Engagement",
+      "title": "Tidy following list and follower ratio",
+      "good": "Following active, relevant people and projects, with a reasonable balance between followers and following.",
+      "mistakes": [
+        "Following many inactive or dead projects",
+        "Strictly auto-scoring a fixed ratio for new accounts"
+      ],
+      "sourceIds": [
+        "S01",
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "scored": false,
+      "optional": true,
+      "weight": 0,
+      "note": "One ambassador lead recommends a 2:1 follower-to-following ratio. This is a personal opinion and can unfairly penalize new users; use at most a soft suggestion."
+    },
+    {
+      "id": "verification",
+      "section": "Red Flags",
+      "title": "Paid verification",
+      "good": "Optional; one ambassador lead views the blue check as a sign of investment in the profile.",
+      "mistakes": [
+        "Treating a paid subscription as necessary to get hired"
+      ],
+      "sourceIds": [
+        "S01",
+        "S24"
+      ],
+      "scored": false,
+      "optional": true,
+      "weight": 0,
+      "note": "@aliy_almustapha also lists verification as a minor boost for reach. Do not penalize users, especially newbies, for not paying."
+    },
+    {
+      "id": "activity",
+      "section": "Content",
+      "title": "Regular, recent activity",
+      "good": "A sustainable posting rhythm, with recent original posts showing the account is active.",
+      "mistakes": [
+        "Long inactive periods",
+        "Bursts of activity followed by disappearance"
+      ],
+      "sourceIds": [
+        "S10",
+        "S25",
+        "S23",
+        "S27",
+        "S28",
+        "S14",
+        "S33",
+        "S39",
+        "S35",
+        "S22",
+        "S13"
+      ],
+      "scored": true,
+      "optional": false,
+      "weight": 4,
+      "note": "Recommended frequency varies widely, from a weekly thread to several posts a day. Score for steady activity rather than a single required quota."
+    },
+    {
+      "id": "niche-original",
+      "section": "Content",
+      "title": "Focused niche and original content",
+      "good": "Most original posts cover one main niche and show the person's own writing, opinions or expertise.",
+      "mistakes": [
+        "Jumping between unrelated topics",
+        "Mostly reposts, generic greetings or paid promotions"
+      ],
+      "sourceIds": [
+        "S33",
+        "S01",
+        "S05",
+        "S06",
+        "S27",
+        "S14",
+        "S15",
+        "S34",
+        "S08",
+        "S38",
+        "S22",
+        "S23"
+      ],
+      "scored": true,
+      "optional": false,
+      "weight": 8
+    },
+    {
+      "id": "proof-visible",
+      "section": "Proof of Work",
+      "title": "Visible examples of relevant work",
+      "good": "Recent posts and links show specific threads, campaigns, community work, samples or contributions.",
+      "mistakes": [
+        "Only saying “looking for work”",
+        "Proof hidden in a CV or hard-to-find place"
+      ],
+      "sourceIds": [
+        "S10",
+        "S11",
+        "S02",
+        "S04",
+        "S05",
+        "S06",
+        "S31",
+        "S28",
+        "S33",
+        "S36",
+        "S30",
+        "S29",
+        "S13",
+        "S35",
+        "S34",
+        "S25",
+        "S23",
+        "S38"
+      ],
+      "scored": true,
+      "optional": false,
+      "weight": 7
+    },
+    {
+      "id": "proof-results",
+      "section": "Proof of Work",
+      "title": "Measurable results and social proof",
+      "good": "Show before-and-after numbers, concrete outcomes, screenshots, links or testimonials where available.",
+      "mistakes": [
+        "Vague descriptions such as “helped the community”",
+        "Invented or unsupported metrics"
+      ],
+      "sourceIds": [
+        "S02",
+        "S05",
+        "S25",
+        "S12",
+        "S32",
+        "S33",
+        "S14",
+        "S22"
+      ],
+      "scored": true,
+      "optional": false,
+      "weight": 5
+    },
+    {
+      "id": "replies",
+      "section": "Engagement",
+      "title": "Thoughtful replies in the target niche",
+      "good": "Replies add insight, examples, data or useful questions to conversations with founders, builders and communities.",
+      "mistakes": [
+        "Repeating “great post” or “gm”",
+        "Pitching services in replies",
+        "Only engaging when looking for a job"
+      ],
+      "sourceIds": [
+        "S22",
+        "S33",
+        "S23",
+        "S24",
+        "S28",
+        "S31",
+        "S13",
+        "S36",
+        "S32",
+        "S35",
+        "S38",
+        "S29"
+      ],
+      "scored": true,
+      "optional": false,
+      "weight": 6
+    },
+    {
+      "id": "audience",
+      "section": "Engagement",
+      "title": "Genuine, relevant audience",
+      "good": "Real people relevant to the niche reply and interact; quality matters more than follower count.",
+      "mistakes": [
+        "Buying followers or using bots",
+        "Lots of followers but very few views or only generic replies",
+        "Using follower thresholds to reject small accounts"
+      ],
+      "sourceIds": [
+        "S14",
+        "S15",
+        "S16",
+        "S33",
+        "S07",
+        "S30"
+      ],
+      "scored": false,
+      "optional": true,
+      "weight": 0,
+      "note": "Do not penalize small accounts. Follower count is not scored."
+    },
+    {
+      "id": "trust",
+      "section": "Red Flags",
+      "title": "Untrustworthy or unsafe public history",
+      "good": "Professional, honest profile where claims match visible work.",
+      "mistakes": [
+        "Fake engagement",
+        "Copied profile pictures",
+        "Constant drama or aggressive negativity",
+        "Shady promotions",
+        "Promoting projects without researching them",
+        "Claiming experience the person does not have"
+      ],
+      "sourceIds": [
+        "S33",
+        "S15",
+        "S16",
+        "S20",
+        "S25"
+      ],
+      "scored": true,
+      "optional": false,
+      "weight": 2
+    },
+    {
+      "id": "complete",
+      "section": "Red Flags",
+      "title": "Cluttered or incomplete profile",
+      "good": "A tidy profile whose fields and recent timeline tell a coherent story.",
+      "mistakes": [
+        "Missing basic fields",
+        "Random reposts crowding out original work",
+        "Outdated profile information"
+      ],
+      "sourceIds": [
+        "S01",
+        "S12",
+        "S11",
+        "S39",
+        "S38",
+        "S33"
+      ],
+      "scored": true,
+      "optional": false,
+      "weight": 2
+    }
+  ],
+  "newbieTips": [
+    {
+      "text": "Don't judge a small account by follower count: hiring people say they find good social media candidates below 1,000 followers, and real engagement matters more than size.",
+      "sourceIds": [
+        "S07",
+        "S14",
+        "S33",
+        "S30"
+      ]
+    },
+    {
+      "text": "Create samples without waiting for clients: write sample posts, propose a community plan, draft a campaign idea or publish a project breakdown.",
+      "sourceIds": [
+        "S36",
+        "S29",
+        "S23",
+        "S25"
+      ]
+    },
+    {
+      "text": "Join communities and contribute before applying; volunteer work, hosting a Space, writing tutorials and helping members can become proof of work.",
+      "sourceIds": [
+        "S29",
+        "S23",
+        "S02",
+        "S06",
+        "S25"
+      ]
+    },
+    {
+      "text": "Pin an introduction thread, a tutorial or your best available work. Newbies can describe what they are learning or want to do.",
+      "sourceIds": [
+        "S23",
+        "S24",
+        "S27",
+        "S37"
+      ]
+    },
+    {
+      "text": "A clear, original free or inexpensive avatar is fine; no need to buy an expensive NFT or show your face.",
+      "sourceIds": [
+        "S20",
+        "S03",
+        "S27"
+      ]
+    },
+    {
+      "text": "Pick one role or skill and focus the profile around it.",
+      "sourceIds": [
+        "S25",
+        "S23",
+        "S28",
+        "S30"
+      ]
+    },
+    {
+      "text": "Start with the skills you already have if you don't know which role to choose.",
+      "sourceIds": [
+        "S30"
+      ]
+    },
+    {
+      "text": "Begin by posting what you are learning, then turn that learning into useful tips and breakdowns. Be honest and don't pretend to be an expert.",
+      "sourceIds": [
+        "S23",
+        "S29",
+        "S28"
+      ]
+    }
+  ],
+  "templates": {
+    "caseStudy": {
+      "id": "caseStudy",
+      "title": "Case study",
+      "bestFor": "People with paid work, volunteer work or a completed project.",
+      "body": "I [did what] for [project/community].\n\nStarting point: [problem or situation]\nWhat I did: [2–3 concrete actions]\nResult: [honest number or outcome]\n\n[Attach a screenshot or relevant visual]\nMore of my work: [portfolio link]",
+      "sourceIds": [
+        "S05",
+        "S04",
+        "S26",
+        "S22",
+        "S01",
+        "S37"
+      ]
+    },
+    "introduction": {
+      "id": "introduction",
+      "title": "Introduction thread",
+      "bestFor": "Job seekers applying for ambassador, community or marketing roles.",
+      "body": "Hi, I'm [name]. I'm a [role] focused on [niche].\n\nI've worked on:\n• [example 1 + link]\n• [example 2 + link]\n\nI'm open to [specific roles].\n[Optional timezone and availability]\n[DMs open or another contact method]",
+      "sourceIds": [
+        "S37",
+        "S24",
+        "S27",
+        "S31"
+      ]
+    },
+    "newbieSample": {
+      "id": "newbieSample",
+      "title": "Newbie sample",
+      "bestFor": "People with no clients yet.",
+      "body": "I wrote this [thread/campaign idea/community plan] for [project], because [interest or problem].\n\n[Share the sample itself or link to it]\n\nI'm [role] and I'm looking for my first [target role]. Here's more of my work: [link]",
+      "sourceIds": [
+        "S36",
+        "S29",
+        "S23",
+        "S27"
+      ]
+    },
+    "workShowcase": {
+      "id": "workShowcase",
+      "title": "Work showcase",
+      "bestFor": "Creators, social media managers and designers with several good pieces.",
+      "body": "A few recent things I've made as a [role]:\n\n1. [Sample + what it achieved]\n2. [Sample + what it achieved]\n\n[Attach strong visuals]\nSee my full portfolio or Highlights: [link]",
+      "sourceIds": [
+        "S22",
+        "S26",
+        "S32",
+        "S01"
+      ]
+    }
+  },
+  "softTips": [
+    {
+      "id": "following",
+      "text": "A tidy following list of active, relevant people is a soft tip only. Do not treat a fixed follower ratio as a hiring rule, especially for new accounts.",
+      "sourceIds": [
+        "S01",
+        "S17",
+        "S18",
+        "S19"
+      ]
+    },
+    {
+      "id": "highlights",
+      "text": "Highlights are optional. Use them for launches or results if you have them; skipping a paid feature should not hurt the score.",
+      "sourceIds": [
+        "S22",
+        "S26"
+      ]
+    },
+    {
+      "id": "verification",
+      "text": "Paid verification is optional and is not required to get hired.",
+      "sourceIds": [
+        "S01",
+        "S24"
+      ]
+    },
+    {
+      "id": "location",
+      "text": "The X location field is optional. A contact method or availability note matters more.",
+      "sourceIds": [
+        "S37",
+        "S32",
+        "S05"
+      ]
+    },
+    {
+      "id": "audience",
+      "text": "Hiring posts care more about a genuine, relevant audience than follower count. Small accounts are not penalized here.",
+      "sourceIds": [
+        "S14",
+        "S15",
+        "S16",
+        "S33",
+        "S07",
+        "S30"
+      ]
+    }
+  ]
+}
