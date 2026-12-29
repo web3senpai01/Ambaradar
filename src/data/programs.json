@@ -1,7 +1,170 @@
 {
-  "updatedAt": "2026-12-27T07:16:14Z",
+  "updatedAt": "2026-12-29T15:31:04Z",
   "curatedBy": "@Senpai_o1",
   "programs": [
+    {
+      "status": "Open",
+      "addedAt": "2026-12-29",
+      "id": "zeru-ambassador-program",
+      "name": "Zeru Ambassador Program",
+      "project": "Zeru",
+      "projectHandle": "@zerufinance",
+      "projectXUrl": "https://x.com/zerufinance",
+      "niche": "DeFi",
+      "rewardSummary": "$200–$500 per month based on completed tasks and results, plus a Zaps multiplier and ambassador badge",
+      "rewardType": "Stipend / Grants",
+      "summary": "Regional ambassador program for community leads in China, South Korea and Latin America. Ambassadors lead a local community, host online and offline events, create regional content and bring traders to Zeru, with 2 spots per region.",
+      "requirements": [
+        "Lead Zeru's community in China, South Korea or Latin America",
+        "Run a local community, host events and create regional content",
+        "Sign up on Zaps with X to be considered",
+        "Make a post on X about your ambassador application"
+      ],
+      "idealRoles": [
+        "Community Builder",
+        "Content Creator",
+        "Event Host"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "verifiedSourceUrl": "https://x.com/zerufinance/status/2137792474303045947",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://forms.gle/dodF2GGw8yG5KSqS7",
+      "officialPostUrl": "https://x.com/zerufinance/status/2137792474303045947",
+      "regions": [
+        "China",
+        "South Korea",
+        "Latin America"
+      ]
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-29",
+      "id": "ovelo-creator-contest",
+      "name": "Ovelo Creator Contest",
+      "project": "Ovelo",
+      "projectHandle": "@ovelofun",
+      "projectXUrl": "https://x.com/ovelofun",
+      "niche": "DePIN & RWA",
+      "rewardSummary": "$1,000 USDC prize pool across 8 creator prizes",
+      "rewardType": "Prize Pool",
+      "summary": "Ovelo creator contest for original threads, short videos, memes, art and research about Ovelo, the on-chain app for self-custody tokenised stocks and baskets. Winners are paid in USDC on Solana. The contest is separate from Ovelo's ambassador program.",
+      "requirements": [
+        "Follow @ovelofun, and like and repost the announcement",
+        "Join the Ovelo Telegram and Discord",
+        "Post original content tagging @ovelofun and #Ovelofun",
+        "Drop your X link and Solana address in the comments, and share the same link in Discord or Telegram"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Thread Writer",
+        "Video Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": "2027-01-05",
+      "deadlineLabel": "Ends Jan 5, 2027",
+      "verifiedSourceUrl": "https://x.com/ovelofun/status/2137619729540096198",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://x.com/ovelofun/status/2137619729540096198",
+      "officialPostUrl": "https://x.com/ovelofun/status/2137619729540096198",
+      "regions": null
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-29",
+      "id": "tokenpocket-holiday-creator-challenge",
+      "name": "TokenPocket Holiday Creator Challenge",
+      "project": "TokenPocket",
+      "projectHandle": "@TokenPocket_TP",
+      "projectXUrl": "https://x.com/TokenPocket_TP",
+      "niche": "Wallets & Payments",
+      "rewardSummary": "1,000 USDC prize pool shared by 30 winners",
+      "rewardType": "Prize Pool",
+      "summary": "Holiday creator challenge on Superteam Earn. Publish an original post, thread or video explaining TokenPocket transfer features, including Solana fees, EVM and TRON fee options, and free transfers or subsidies.",
+      "requirements": [
+        "Publish original content on X, YouTube or TikTok",
+        "Cover Solana fee payments, alternative EVM and TRON fee payments, and free transfers or subsidies",
+        "Follow @TokenPocket_TP and tag the account on X posts",
+        "Submit the entry on the Superteam Earn listing"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Thread Writer",
+        "Video Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": "2027-01-04",
+      "deadlineLabel": "Ends Jan 4, 2027",
+      "verifiedSourceUrl": "https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge",
+      "verifiedSourceLabel": "Official Superteam Earn Listing",
+      "applyUrl": "https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge",
+      "officialPostUrl": "https://x.com/TokenPocket_TP/status/2133756102772973568",
+      "regions": null
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-29",
+      "id": "stalkchain-creator-program",
+      "name": "StalkChain Creator Program",
+      "project": "StalkChain",
+      "projectHandle": "@StalkHQ",
+      "projectXUrl": "https://x.com/StalkHQ",
+      "niche": "AI & Web3",
+      "rewardSummary": "Flat fee per video, at a rate you propose and agree before you start",
+      "rewardType": "Fixed / Per Post",
+      "summary": "Ongoing creator program for people who make videos about finance, crypto, investing, trading or AI tools. Creators propose a flat rate per video, agree it with the team, and get free StalkChain data access while in the program.",
+      "requirements": [
+        "Make content about finance, crypto, investing, trading or AI tools",
+        "Post on YouTube, X, TikTok, Instagram, a blog or a newsletter",
+        "Propose your rate per video in the application",
+        "Small channels with a real audience can apply"
+      ],
+      "idealRoles": [
+        "Video Creator",
+        "Content Creator",
+        "Thread Writer"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Always open",
+      "verifiedSourceUrl": "https://stalkchain.com/creators",
+      "verifiedSourceLabel": "Official StalkChain Creator Page",
+      "applyUrl": "https://stalkchain.com/creators",
+      "officialPostUrl": null,
+      "regions": null
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-28",
+      "id": "gate-square-creator-growth",
+      "name": "Gate Square Creator Growth Program",
+      "project": "Gate",
+      "projectHandle": "@Gate",
+      "projectXUrl": "https://x.com/Gate",
+      "niche": "CEX & Exchanges",
+      "rewardSummary": "Share of $10,000 in rewards, including up to $200 in Position Vouchers, merch and exposure boosts",
+      "rewardType": "Perks & Rewards",
+      "summary": "Gate Square creator campaign running Dec 28, 2026 to Jan 28, 2027. New, active and returning creators earn Position Vouchers, exposure boosts and exclusive merch by posting on Gate Square. No separate sign-up is needed.",
+      "requirements": [
+        "Post on Gate Square during the campaign period",
+        "Open to new, active and returning creators",
+        "No sign-up needed; posting on Gate Square joins automatically"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Thread Writer",
+        "Video Creator"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": "2027-01-28",
+      "deadlineLabel": "Ends Jan 28, 2027",
+      "verifiedSourceUrl": "https://x.com/Gate_Launch/status/2137466150929797148",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://www.gate.com/post",
+      "officialPostUrl": "https://x.com/Gate_Launch/status/2137466150929797148",
+      "regions": null
+    },
     {
       "status": "Open",
       "addedAt": "2026-12-27",
@@ -31,7 +194,8 @@
       "verifiedSourceLabel": "Official X Announcement",
       "applyUrl": "https://popdex.org/ambassador",
       "featured": true,
-      "officialPostUrl": "https://x.com/popdex_/status/2135615069761475033"
+      "officialPostUrl": "https://x.com/popdex_/status/2135615069761475033",
+      "regions": null
     },
     {
       "status": "Open",
@@ -61,7 +225,8 @@
       "verifiedSourceUrl": "https://x.com/coffer_so/status/2130320367839261072",
       "verifiedSourceLabel": "Official X Announcement",
       "applyUrl": "https://apply.coffer.so/ambassadors",
-      "officialPostUrl": "https://x.com/coffer_so/status/2130320367839261072"
+      "officialPostUrl": "https://x.com/coffer_so/status/2130320367839261072",
+      "regions": null
     },
     {
       "status": "Open",
@@ -91,7 +256,8 @@
       "verifiedSourceUrl": "https://x.com/Vanta_exchange/status/2133397202546639149",
       "verifiedSourceLabel": "Official X Announcement",
       "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfj2535qA8CO8UDqWMpYe394sT89cea3o7qfeiTI3r5mp3qqw/viewform",
-      "officialPostUrl": "https://x.com/Vanta_exchange/status/2133397202546639149"
+      "officialPostUrl": "https://x.com/Vanta_exchange/status/2133397202546639149",
+      "regions": null
     },
     {
       "status": "Open",
@@ -121,7 +287,8 @@
       "verifiedSourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdYtqV0LMqv_DgxDeHal57BRj618ztYcSvoP6vmO6XPcENe-w/viewform",
       "verifiedSourceLabel": "Official Application Form (listed in @shelleymaeph roundup)",
       "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdYtqV0LMqv_DgxDeHal57BRj618ztYcSvoP6vmO6XPcENe-w/viewform",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "status": "Open",
@@ -152,7 +319,8 @@
       "verifiedSourceUrl": "https://x.com/quantarcai/status/2135379420202385661",
       "verifiedSourceLabel": "Official X Announcement",
       "applyUrl": "https://forms.gle/xA892m93c3AFmCr16",
-      "officialPostUrl": "https://x.com/quantarcai/status/2135379420202385661"
+      "officialPostUrl": "https://x.com/quantarcai/status/2135379420202385661",
+      "regions": null
     },
     {
       "status": "Open",
@@ -181,7 +349,8 @@
       "verifiedSourceUrl": "https://x.com/SwipeTheMarket/status/2135808214658699302",
       "verifiedSourceLabel": "Official X Announcement",
       "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfj9JQ5EDsJZloNRMJBkbArbForzfpeTfxl53mUFJNmfAuLQA/viewform",
-      "officialPostUrl": "https://x.com/SwipeTheMarket/status/2135808214658699302"
+      "officialPostUrl": "https://x.com/SwipeTheMarket/status/2135808214658699302",
+      "regions": null
     },
     {
       "status": "Open",
@@ -212,7 +381,8 @@
       "verifiedSourceLabel": "Official Bybit Announcement (Dec 21, 2026)",
       "applyUrl": "https://announcements.bybit.com/article/ambassador-program-become-the-voice-of-bybit--art8ae981087ce6/",
       "featured": true,
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "status": "Open",
@@ -242,7 +412,8 @@
       "verifiedSourceUrl": "https://www.binance.com/en/learn/creatornetwork",
       "verifiedSourceLabel": "Official Binance Page",
       "applyUrl": "https://www.binance.com/en/learn/creatornetwork",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "status": "Open",
@@ -271,9 +442,10 @@
       "deadlineLabel": "Always open (monthly review)",
       "verifiedSourceUrl": "https://www.okx.com/campaigns/create-grow-earn-with-okx",
       "verifiedSourceLabel": "Official OKX Campaign Page",
-      "applyUrl": "https://www.okx.com/campaigns/create-grow-earn-with-okx",
+      "applyUrl": "https://okx-events.typeform.com/to/QYbKuc2Q",
       "featured": true,
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "status": "Open",
@@ -304,7 +476,8 @@
       "verifiedSourceUrl": "https://oceanambassadors.notion.site/Ocean-Network-Ambassador-Program-350f237ffa36807b9ef9dbf8ba28e6fa",
       "verifiedSourceLabel": "Official Program Page (Notion, Status: Open)",
       "applyUrl": "https://forms.gle/9buWtn8JetNWHVhFA",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "status": "Open",
@@ -333,7 +506,8 @@
       "verifiedSourceUrl": "https://x.com/botanika_sol/status/2132824468703596938",
       "verifiedSourceLabel": "Official X Announcement",
       "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSf37k3-kFkbJN3UVGlqMeRajU7kWGRBpDD8-02RdQkUo9LQuQ/viewform",
-      "officialPostUrl": "https://x.com/botanika_sol/status/2132824468703596938"
+      "officialPostUrl": "https://x.com/botanika_sol/status/2132824468703596938",
+      "regions": null
     },
     {
       "status": "Open",
@@ -363,7 +537,8 @@
       "verifiedSourceUrl": "https://x.com/alpheanetwork/status/2133520370640572632",
       "verifiedSourceLabel": "Official X Announcement",
       "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLScM_PLZ9A6FglzHTHIST7-Q27Iifze5ynOxeVOv-Yil8hBexA/viewform",
-      "officialPostUrl": "https://x.com/alpheanetwork/status/2133520370640572632"
+      "officialPostUrl": "https://x.com/alpheanetwork/status/2133520370640572632",
+      "regions": null
     },
     {
       "status": "Open",
@@ -393,7 +568,8 @@
       "verifiedSourceUrl": "https://x.com/LebrelAI/status/2133940363400471003",
       "verifiedSourceLabel": "Official X Announcement",
       "applyUrl": "https://forms.gle/o7LFqrrQ6iMPawD79",
-      "officialPostUrl": "https://x.com/LebrelAI/status/2133940363400471003"
+      "officialPostUrl": "https://x.com/LebrelAI/status/2133940363400471003",
+      "regions": null
     },
     {
       "status": "Open",
@@ -422,7 +598,8 @@
       "verifiedSourceUrl": "https://x.com/ActionModelAI/status/2133569060738891856",
       "verifiedSourceLabel": "Official X Announcement",
       "applyUrl": "https://actionmodel.com/ambassadors",
-      "officialPostUrl": "https://x.com/ActionModelAI/status/2133569060738891856"
+      "officialPostUrl": "https://x.com/ActionModelAI/status/2133569060738891856",
+      "regions": null
     },
     {
       "status": "Open",
@@ -452,7 +629,8 @@
       "verifiedSourceUrl": "https://x.com/De1_ai/status/2133192924472942791",
       "verifiedSourceLabel": "Official X Announcement",
       "applyUrl": "https://forms.gle/64hymQaaSAKLpipT8",
-      "officialPostUrl": "https://x.com/De1_ai/status/2133192924472942791"
+      "officialPostUrl": "https://x.com/De1_ai/status/2133192924472942791",
+      "regions": null
     },
     {
       "status": "Open",
@@ -482,7 +660,12 @@
       "verifiedSourceUrl": "https://x.com/RocX_official/status/2136001298956984574",
       "verifiedSourceLabel": "Official X Announcement",
       "applyUrl": "https://forms.gle/r2JPsdmGqk79MQPk7",
-      "officialPostUrl": "https://x.com/RocX_official/status/2136001298956984574"
+      "officialPostUrl": "https://x.com/RocX_official/status/2136001298956984574",
+      "regions": [
+        "United States",
+        "Europe",
+        "Latin America"
+      ]
     },
     {
       "status": "Open",
@@ -511,7 +694,8 @@
       "verifiedSourceUrl": "https://instabox.sh/blog/ambassador-program",
       "verifiedSourceLabel": "Official InstaBox Blog",
       "applyUrl": "https://partners.dub.co/instabox/apply",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "status": "Open",
@@ -540,7 +724,8 @@
       "verifiedSourceUrl": "https://x.com/boatdotdev/status/2134682149202661842",
       "verifiedSourceLabel": "Official X Announcement",
       "applyUrl": "https://partners.dub.co/boat",
-      "officialPostUrl": "https://x.com/boatdotdev/status/2134682149202661842"
+      "officialPostUrl": "https://x.com/boatdotdev/status/2134682149202661842",
+      "regions": null
     },
     {
       "status": "Open",
@@ -569,36 +754,8 @@
       "verifiedSourceUrl": "https://tangem.typeform.com/Ambassador",
       "verifiedSourceLabel": "Official Tangem Application Form",
       "applyUrl": "https://tangem.typeform.com/Ambassador",
-      "officialPostUrl": null
-    },
-    {
-      "status": "Open",
-      "addedAt": "2026-12-27",
-      "id": "tria-ambassador",
-      "name": "Tria Ambassador Program",
-      "project": "Tria",
-      "projectHandle": "@useTria",
-      "projectXUrl": "https://x.com/useTria",
-      "niche": "Wallets & Payments",
-      "rewardSummary": "USDC commissions on card sales, card spend and futures fees",
-      "rewardType": "Commission / RevShare",
-      "summary": "Earn recurring USDC across three streams: every Tria card your referrals activate, their card spend, and futures fees on Tria-connected venues.",
-      "requirements": [
-        "Best for people who run a community or move volume",
-        "Existing ambassadors sponsor new ones; others can request an invite",
-        "Team personally reviews each application"
-      ],
-      "idealRoles": [
-        "KOL / Influencer",
-        "Community Builder"
-      ],
-      "minFollowers": "Under 1K",
-      "deadline": null,
-      "deadlineLabel": "Rolling",
-      "verifiedSourceUrl": "https://ambassador.tria.so",
-      "verifiedSourceLabel": "Official Tria Ambassador Site",
-      "applyUrl": "https://ambassador.tria.so",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "status": "Open",
@@ -627,36 +784,8 @@
       "verifiedSourceUrl": "https://x.com/zoi_network/status/2133977678633959806",
       "verifiedSourceLabel": "Official X Announcement",
       "applyUrl": "https://ambassador.zoi.network/apply",
-      "officialPostUrl": "https://x.com/zoi_network/status/2133977678633959806"
-    },
-    {
-      "status": "Open",
-      "addedAt": "2026-12-27",
-      "id": "utorg-ambassador",
-      "name": "Utorg Ambassador Program",
-      "project": "Utorg",
-      "projectHandle": "@utorgcom",
-      "projectXUrl": "https://x.com/utorgcom",
-      "niche": "Wallets & Payments",
-      "rewardSummary": "€20–€40 per new card user, or €60 per first-time depositor, paid monthly in USDC",
-      "rewardType": "Commission / RevShare",
-      "summary": "Get paid for every new user who downloads Utapp, passes KYC and gets a free Utorg crypto card, with higher rates for higher volume.",
-      "requirements": [
-        "Contact the Utorg team by email or Telegram to agree terms",
-        "Choose a CPA model",
-        "No bots or incentivized installs"
-      ],
-      "idealRoles": [
-        "KOL / Influencer",
-        "Content Creator"
-      ],
-      "minFollowers": "Under 1K",
-      "deadline": null,
-      "deadlineLabel": "Rolling",
-      "verifiedSourceUrl": "https://utorg.com/blog/become-a-utorg-ambassador-and-get-paid-for-every-new-card-user-you-bring-to-utapp",
-      "verifiedSourceLabel": "Official Utorg Blog",
-      "applyUrl": "https://utorg.com/blog/become-a-utorg-ambassador-and-get-paid-for-every-new-card-user-you-bring-to-utapp",
-      "officialPostUrl": null
+      "officialPostUrl": "https://x.com/zoi_network/status/2133977678633959806",
+      "regions": null
     },
     {
       "status": "Open",
@@ -686,7 +815,8 @@
       "verifiedSourceUrl": "https://mecone.trade/creators",
       "verifiedSourceLabel": "Official Mecone Creator Page",
       "applyUrl": "https://mecone.trade/creators",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "status": "Open",
@@ -716,7 +846,8 @@
       "verifiedSourceUrl": "https://www.rally.fun",
       "verifiedSourceLabel": "Official Rally Site",
       "applyUrl": "https://app.rally.fun/profile/",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "status": "Open",
@@ -747,7 +878,8 @@
       "verifiedSourceLabel": "Official X Announcement",
       "applyUrl": "https://solana.com/university",
       "featured": true,
-      "officialPostUrl": "https://x.com/solana_devs/status/2135831265500606572"
+      "officialPostUrl": "https://x.com/solana_devs/status/2135831265500606572",
+      "regions": null
     },
     {
       "id": "vara-network-ambassador",
@@ -777,7 +909,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/VaraNetwork",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "soneium-ambassador",
@@ -806,7 +939,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/soneium",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "etc-ambassador-program",
@@ -836,7 +970,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/ETCGrantsDao",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "guardis-ambassador",
@@ -866,37 +1001,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/guardis_io",
-      "officialPostUrl": null
-    },
-    {
-      "id": "zentra-fi-ambassador",
-      "name": "Zentra Fi Ambassador Program",
-      "project": "Zentra Fi",
-      "projectHandle": "@ZENTRA_Hq",
-      "niche": "DeFi",
-      "rewardSummary": "Ambassador role after a two-week trial (amount not listed)",
-      "rewardType": "Perks & Rewards",
-      "summary": "Join Zentra Fi, a lending and yield protocol on Canton Network, as a creator, builder or community contributor.",
-      "requirements": [
-        "Creators, builders and contributors",
-        "Selected applicants start with a two-week trial",
-        "No follower minimum listed"
-      ],
-      "idealRoles": [
-        "Content Creator",
-        "Community Builder",
-        "Trader / DeFi User"
-      ],
-      "minFollowers": "Under 1K",
-      "verifiedSourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdsx4OOQAqZgsNSXzsrzMMQIsxkeZ3KxuFP4zVoL0TB9P5M-A/viewform",
-      "verifiedSourceLabel": "Official Zentra Fi Application Form",
-      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdsx4OOQAqZgsNSXzsrzMMQIsxkeZ3KxuFP4zVoL0TB9P5M-A/viewform",
-      "status": "Open",
-      "addedAt": "2026-12-27",
-      "deadline": null,
-      "deadlineLabel": "Rolling",
-      "projectXUrl": "https://x.com/ZENTRA_Hq",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "decentrawood-ambassador",
@@ -926,36 +1032,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/decentrawood",
-      "officialPostUrl": null
-    },
-    {
-      "id": "stepup-giwa-ambassador",
-      "name": "StepUp by GIWA Ambassador Program",
-      "project": "StepUp by GIWA",
-      "projectHandle": "@GiwaStepUp",
-      "niche": "DePIN & RWA",
-      "rewardSummary": "USDC / $SUP for high contributors, ambassador gear and monthly rewards",
-      "rewardType": "Monthly USDC",
-      "summary": "StepUp ambassador program for runners and creators active on X, Instagram, Threads or Telegram.",
-      "requirements": [
-        "Active on X or other creator platforms; runners especially welcome",
-        "Anyone can apply",
-        "No follower minimum listed"
-      ],
-      "idealRoles": [
-        "Content Creator",
-        "Community Builder"
-      ],
-      "minFollowers": "Under 1K",
-      "verifiedSourceUrl": "https://x.com/GiwaStepUp/status/2134952014014808534",
-      "verifiedSourceLabel": "Official X Announcement",
-      "applyUrl": "https://forms.gle/2xiM4vPq4RgoV8jJ8",
-      "status": "Open",
-      "addedAt": "2026-12-27",
-      "deadline": null,
-      "deadlineLabel": "Rolling",
-      "projectXUrl": "https://x.com/GiwaStepUp",
-      "officialPostUrl": "https://x.com/GiwaStepUp/status/2134952014014808534"
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "anystock-ambassador",
@@ -984,7 +1062,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/anystock_xyz",
-      "officialPostUrl": "https://x.com/anystock_xyz/status/2134711562191475089"
+      "officialPostUrl": "https://x.com/anystock_xyz/status/2134711562191475089",
+      "regions": null
     },
     {
       "id": "heft-press-ambassador",
@@ -1014,7 +1093,8 @@
       "status": "Open",
       "addedAt": "2026-12-27",
       "projectXUrl": "https://x.com/Heft_official",
-      "officialPostUrl": "https://x.com/Heft_official/status/2135044239268499798"
+      "officialPostUrl": "https://x.com/Heft_official/status/2135044239268499798",
+      "regions": null
     },
     {
       "id": "computesdk-ambassador",
@@ -1043,7 +1123,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/computesdk",
-      "officialPostUrl": "https://x.com/computesdk/status/2136086589725917627"
+      "officialPostUrl": "https://x.com/computesdk/status/2136086589725917627",
+      "regions": null
     },
     {
       "id": "slothcoin-ambassador",
@@ -1072,7 +1153,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/SlothCoinSLOC",
-      "officialPostUrl": "https://x.com/SlothCoinSLOC/status/2133535056681415024"
+      "officialPostUrl": "https://x.com/SlothCoinSLOC/status/2133535056681415024",
+      "regions": null
     },
     {
       "id": "quantum-shield-ambassador",
@@ -1101,7 +1183,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/quantums_shield",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "lbank-mutuals-creator",
@@ -1132,37 +1215,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/LBank_Exchange",
-      "officialPostUrl": null
-    },
-    {
-      "id": "startale-campus-ambassador",
-      "name": "Startale Campus Ambassador Program",
-      "project": "Startale",
-      "projectHandle": "@StartaleApp",
-      "niche": "Campus & Student",
-      "rewardSummary": "$3 USDSC for every friend who makes a first purchase, no cap",
-      "rewardType": "Commission / RevShare",
-      "summary": "Campus ambassador program for university students. Share your code and earn when invited friends make their first purchase.",
-      "requirements": [
-        "University students 18+",
-        "Applications open Dec 1 to Dec 31, 2026 UTC",
-        "No follower minimum listed"
-      ],
-      "idealRoles": [
-        "Student / Campus",
-        "Community Builder"
-      ],
-      "minFollowers": "Under 1K",
-      "deadline": "2026-12-31",
-      "deadlineLabel": "Apply by Dec 31, 2026",
-      "featured": true,
-      "verifiedSourceUrl": "https://startale.com/en/app/ambassador",
-      "verifiedSourceLabel": "Official Startale Campus Ambassador Page",
-      "applyUrl": "https://startaleapp.typeform.com/ambassador",
-      "status": "Open",
-      "addedAt": "2026-12-27",
-      "projectXUrl": "https://x.com/StartaleApp",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "orbinum-ambassador",
@@ -1192,7 +1246,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/orbinumnetwork",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "midnight-nightforce",
@@ -1221,7 +1276,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/MidnightNtwrk",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "stellar-ambassador",
@@ -1251,7 +1307,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/StellarOrg",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "cyfrin-ambassador",
@@ -1281,7 +1338,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/cyfrin",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "elk-ambassador",
@@ -1311,7 +1369,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/elk_finance",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "nexo-ambassador",
@@ -1340,7 +1399,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/Nexo",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "oasis-sentinels",
@@ -1369,7 +1429,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/OasisProtocol",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "injective-ambassador",
@@ -1399,7 +1460,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/injective",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "autheo-ambassador",
@@ -1428,7 +1490,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/Autheo_Network",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "peach-ambassador",
@@ -1458,7 +1521,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/peachlfg",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "hela-ambassador",
@@ -1488,36 +1552,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/Hela_Network",
-      "officialPostUrl": null
-    },
-    {
-      "id": "nomis-ambassador",
-      "name": "Nomis Ambassador Program",
-      "project": "Nomis",
-      "projectHandle": "@0xNomis",
-      "niche": "L1 & Infrastructure",
-      "rewardSummary": "30% of referral minting fees plus 30% off minting",
-      "rewardType": "Commission / RevShare",
-      "summary": "Nomis on-chain reputation ambassador program for creators and community contributors.",
-      "requirements": [
-        "Make posts, videos or articles and promote referrals",
-        "Apply through the official Nomis ambassador form",
-        "No follower minimum listed"
-      ],
-      "idealRoles": [
-        "Content Creator",
-        "Community Builder"
-      ],
-      "minFollowers": "Under 1K",
-      "verifiedSourceUrl": "https://docs.nomis.cc/ambassador-program",
-      "verifiedSourceLabel": "Official Nomis Docs",
-      "applyUrl": "https://forms.gle/4TcTqDmZTwGtVMCN8",
-      "status": "Open",
-      "addedAt": "2026-12-27",
-      "deadline": null,
-      "deadlineLabel": "Rolling",
-      "projectXUrl": "https://x.com/0xNomis",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "mst-blockchain-ambassador",
@@ -1547,7 +1583,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/MSTChain",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "trust-wallet-creators",
@@ -1577,7 +1614,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/TrustWallet",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "deshichain-ambassador",
@@ -1607,7 +1645,8 @@
       "status": "Open",
       "addedAt": "2026-12-27",
       "projectXUrl": "https://x.com/DeshiChainOrg",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "bitdelta-ambassador",
@@ -1637,7 +1676,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/bitdelta",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "rootstock-ambassador",
@@ -1667,7 +1707,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/rootstock_io",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "arbitrum-ambassador",
@@ -1697,7 +1738,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/arbitrum",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "based-ambassador-base",
@@ -1726,7 +1768,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/base",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "shopinx-ambassador",
@@ -1755,7 +1798,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/shopinxSHOPINX",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "bybit-africa-campus",
@@ -1784,37 +1828,15 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/Bybit_Official",
-      "officialPostUrl": null
-    },
-    {
-      "id": "bitunix-ambassador",
-      "name": "Bitunix Global Ambassador Program",
-      "project": "Bitunix",
-      "projectHandle": "@BitunixOfficial",
-      "niche": "CEX & Exchanges",
-      "rewardSummary": "10 USDT per qualified new user",
-      "rewardType": "Commission / RevShare",
-      "summary": "Bitunix ambassador program. Applications are handled through the official ambassador page and Telegram bot. First wave focused on LATAM, Philippines, Thailand and India.",
-      "requirements": [
-        "Apply through the official Bitunix ambassador page",
-        "First wave focused on LATAM, Philippines, Thailand and India",
-        "No follower minimum listed"
-      ],
-      "idealRoles": [
-        "KOL / Influencer",
-        "Community Builder",
-        "Content Creator"
-      ],
-      "minFollowers": "Under 1K",
-      "verifiedSourceUrl": "https://www.bitunix.com/ambassador",
-      "verifiedSourceLabel": "Official Bitunix Ambassador Page",
-      "applyUrl": "https://www.bitunix.com/ambassador",
-      "status": "Open",
-      "addedAt": "2026-12-27",
-      "deadline": null,
-      "deadlineLabel": "Rolling",
-      "projectXUrl": "https://x.com/BitunixOfficial",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": [
+        "Ghana",
+        "South Africa",
+        "Kenya",
+        "Uganda",
+        "Ethiopia",
+        "Nigeria"
+      ]
     },
     {
       "id": "starknet-ambassador",
@@ -1844,7 +1866,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/Starknet",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "aptos-collective",
@@ -1874,7 +1897,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/Aptos",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "ghost-labs-ambassador",
@@ -1905,7 +1929,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/ghostlabshq",
-      "officialPostUrl": "https://x.com/ghostlabshq/status/2126780470373593280"
+      "officialPostUrl": "https://x.com/ghostlabshq/status/2126780470373593280",
+      "regions": null
     },
     {
       "id": "dibblecoin-ambassador",
@@ -1935,7 +1960,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/TheDibblecoin",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "weex-africa-creator",
@@ -1964,7 +1990,10 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/WEEX_Africa",
-      "officialPostUrl": "https://x.com/WEEX_Africa/status/2131115027356950550"
+      "officialPostUrl": "https://x.com/WEEX_Africa/status/2131115027356950550",
+      "regions": [
+        "Africa"
+      ]
     },
     {
       "id": "kukdoo-ambassador",
@@ -1993,7 +2022,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/Kukdooobot",
-      "officialPostUrl": "https://x.com/Kukdooobot/status/2128157955040203018"
+      "officialPostUrl": "https://x.com/Kukdooobot/status/2128157955040203018",
+      "regions": null
     },
     {
       "id": "univex-ambassador",
@@ -2022,7 +2052,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/Univex_Network",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "honey-badger-ambassador",
@@ -2051,7 +2082,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/HoneBadgerX",
-      "officialPostUrl": "https://x.com/HoneBadgerX/status/2122767145247375429"
+      "officialPostUrl": "https://x.com/HoneBadgerX/status/2122767145247375429",
+      "regions": null
     },
     {
       "id": "geton-ambassador-affiliate",
@@ -2080,7 +2112,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/getonpay",
-      "officialPostUrl": "https://x.com/getonpay/status/2125250593967226969"
+      "officialPostUrl": "https://x.com/getonpay/status/2125250593967226969",
+      "regions": null
     },
     {
       "id": "interlink-creator-program",
@@ -2109,7 +2142,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/inter_link",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "fbyt-elite-creators",
@@ -2139,36 +2173,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/FBYTio",
-      "officialPostUrl": null
-    },
-    {
-      "id": "solcard-creator-program",
-      "name": "SolCard Creator Program",
-      "project": "SolCard",
-      "projectHandle": "@solcard",
-      "niche": "Wallets & Payments",
-      "rewardSummary": "40% of deposit fees for approved founding-cohort creators",
-      "rewardType": "Commission / RevShare",
-      "summary": "SolCard founding cohort creator program. Approved creators earn 40% of deposit fees.",
-      "requirements": [
-        "Creators who can promote SolCard",
-        "Apply through the official creators page",
-        "No follower minimum listed"
-      ],
-      "idealRoles": [
-        "Content Creator",
-        "KOL / Influencer"
-      ],
-      "minFollowers": "Under 1K",
-      "verifiedSourceUrl": "https://www.solcard.cc/creators",
-      "verifiedSourceLabel": "Official SolCard Creators Page",
-      "applyUrl": "https://www.solcard.cc/creators",
-      "status": "Open",
-      "addedAt": "2026-12-27",
-      "deadline": null,
-      "deadlineLabel": "Rolling",
-      "projectXUrl": "https://x.com/solcard",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "brickken-twitter-ambassador",
@@ -2198,7 +2204,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/Brickken",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "keep-ambassador",
@@ -2227,37 +2234,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/keepdotcoffee",
-      "officialPostUrl": null
-    },
-    {
-      "id": "smartx-affiliate-ambassador",
-      "name": "SmartX Affiliate Ambassador Program",
-      "project": "SmartX",
-      "projectHandle": "@SmartXTerminal",
-      "niche": "DeFi",
-      "rewardSummary": "Affiliate ambassador commissions (rate not listed on the application page)",
-      "rewardType": "Commission / RevShare",
-      "summary": "SmartX social trading affiliate ambassador program. The old Google Form is closed and applications moved to apply.smartx.io.",
-      "requirements": [
-        "Apply on the official SmartX application site",
-        "Social trading creators and affiliates",
-        "No follower minimum listed"
-      ],
-      "idealRoles": [
-        "Content Creator",
-        "Trader / DeFi User",
-        "KOL / Influencer"
-      ],
-      "minFollowers": "Under 1K",
-      "verifiedSourceUrl": "https://apply.smartx.io/",
-      "verifiedSourceLabel": "Official SmartX Application Page",
-      "applyUrl": "https://apply.smartx.io/",
-      "status": "Open",
-      "addedAt": "2026-12-27",
-      "deadline": null,
-      "deadlineLabel": "Rolling",
-      "projectXUrl": "https://x.com/SmartXTerminal",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "pintopay-ambassador",
@@ -2286,7 +2264,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/pintopay_me",
-      "officialPostUrl": "https://x.com/pintopay_me/status/2129926369073349073"
+      "officialPostUrl": "https://x.com/pintopay_me/status/2129926369073349073",
+      "regions": null
     },
     {
       "id": "sovren-ambassador",
@@ -2315,7 +2294,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/sovrentech",
-      "officialPostUrl": "https://x.com/sovrentech/status/2121248706829992127"
+      "officialPostUrl": "https://x.com/sovrentech/status/2121248706829992127",
+      "regions": null
     },
     {
       "id": "global-mpc-ambassador",
@@ -2344,36 +2324,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/MPC_RWA_Global",
-      "officialPostUrl": null
-    },
-    {
-      "id": "chicha-ambassador",
-      "name": "ChiCha Ambassador Program",
-      "project": "ChiCha",
-      "projectHandle": "@ChiCha_Global",
-      "niche": "Wallets & Payments",
-      "rewardSummary": "Up to $50 per qualifying merchant",
-      "rewardType": "Commission / RevShare",
-      "summary": "ChiCha ambassador program for people who help merchants connect with its stablecoin payment ecosystem.",
-      "requirements": [
-        "Help merchants connect with ChiCha",
-        "Apply through the official form linked by ChiCha",
-        "No follower minimum listed"
-      ],
-      "idealRoles": [
-        "Community Builder",
-        "Content Creator"
-      ],
-      "minFollowers": "Under 1K",
-      "verifiedSourceUrl": "https://x.com/ChiCha_Global/status/2128611858215055439",
-      "verifiedSourceLabel": "Official X Announcement",
-      "applyUrl": "https://chicha-inc.sg.larksuite.com/share/base/form/shrlgaPcmdd7aGp39vCwalNT9L3",
-      "status": "Open",
-      "addedAt": "2026-12-27",
-      "deadline": null,
-      "deadlineLabel": "Rolling",
-      "projectXUrl": "https://x.com/ChiCha_Global",
-      "officialPostUrl": "https://x.com/ChiCha_Global/status/2128611858215055439"
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "opal-chain-ambassador",
@@ -2403,7 +2355,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/Opalcoreteam",
-      "officialPostUrl": "https://x.com/Opalcoreteam/status/2125178868843925812"
+      "officialPostUrl": "https://x.com/Opalcoreteam/status/2125178868843925812",
+      "regions": null
     },
     {
       "id": "elyra-ambassador",
@@ -2432,7 +2385,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/ElyraProtocol_",
-      "officialPostUrl": "https://x.com/ElyraProtocol_/status/2130757272095559699"
+      "officialPostUrl": "https://x.com/ElyraProtocol_/status/2130757272095559699",
+      "regions": null
     },
     {
       "id": "octos-ambassador",
@@ -2461,7 +2415,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/Octos_official",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "elite-force-ambassador",
@@ -2490,7 +2445,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/EliteForceWeb3",
-      "officialPostUrl": "https://x.com/EliteForceWeb3/status/2134301105362473004"
+      "officialPostUrl": "https://x.com/EliteForceWeb3/status/2134301105362473004",
+      "regions": null
     },
     {
       "id": "orb-global-ambassador",
@@ -2520,7 +2476,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/orb_Exchange",
-      "officialPostUrl": "https://x.com/orb_Exchange/status/2131630014185828720"
+      "officialPostUrl": "https://x.com/orb_Exchange/status/2131630014185828720",
+      "regions": null
     },
     {
       "id": "zerion-creators-program",
@@ -2550,7 +2507,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/zerion",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "hedera-ambassador",
@@ -2580,7 +2538,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/hedera",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "polkadot-ambassador",
@@ -2609,7 +2568,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/Polkadot",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "cryptorefills-ambassador",
@@ -2638,7 +2598,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/Cryptorefills",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "pivx-ambassador",
@@ -2668,7 +2629,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/_PIVX",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "zero-arc-ambassador",
@@ -2698,7 +2660,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/zeroarctoken",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "dxsxt-ambassador-02",
@@ -2727,7 +2690,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/DxSxT_Network",
-      "officialPostUrl": "https://x.com/DxSxT_Network/status/2121952052771426785"
+      "officialPostUrl": "https://x.com/DxSxT_Network/status/2121952052771426785",
+      "regions": null
     },
     {
       "id": "zeta-ambassador",
@@ -2756,36 +2720,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/zeta__network",
-      "officialPostUrl": "https://x.com/zeta__network/status/2136049292699951163"
-    },
-    {
-      "id": "motion-ambassador",
-      "name": "Motion Ambassador Program",
-      "project": "Motion",
-      "projectHandle": "@Motiongutx",
-      "niche": "DeFi",
-      "rewardSummary": "$10,000 USDT shared among ambassadors",
-      "rewardType": "Prize Pool",
-      "summary": "Motion ambassador applications opened December 24, 2026. A December 27 community post said applications close today, and the official form was still accepting responses when checked.",
-      "requirements": [
-        "Represent Motion and grow the community",
-        "Apply through the official form",
-        "No follower minimum listed"
-      ],
-      "idealRoles": [
-        "Content Creator",
-        "Community Builder"
-      ],
-      "minFollowers": "Under 1K",
-      "deadline": "2026-12-27",
-      "deadlineLabel": "Closes Dec 27, 2026",
-      "verifiedSourceUrl": "https://x.com/Motiongutx/status/2136086366534438978",
-      "verifiedSourceLabel": "Official X Announcement",
-      "applyUrl": "https://forms.gle/UjZPJyaymJXbQtkL7",
-      "status": "Open",
-      "addedAt": "2026-12-27",
-      "projectXUrl": "https://x.com/Motiongutx",
-      "officialPostUrl": "https://x.com/Motiongutx/status/2136086366534438978"
+      "officialPostUrl": "https://x.com/zeta__network/status/2136049292699951163",
+      "regions": null
     },
     {
       "id": "kolo-creator-syndicate",
@@ -2816,7 +2752,8 @@
       "status": "Open",
       "addedAt": "2026-12-27",
       "projectXUrl": "https://x.com/KoloHub",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "mica-alliance-ambassador",
@@ -2845,7 +2782,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/MiCA_Alliance",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "nodelink-ambassador",
@@ -2875,7 +2813,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/Nodelinknetwork",
-      "officialPostUrl": "https://x.com/Nodelinknetwork/status/2129846570518720752"
+      "officialPostUrl": "https://x.com/Nodelinknetwork/status/2129846570518720752",
+      "regions": null
     },
     {
       "id": "predict-ambassador",
@@ -2905,7 +2844,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/Wager_Predict",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "decentraland-creator-fund",
@@ -2934,7 +2874,8 @@
       "status": "Open",
       "addedAt": "2026-12-27",
       "projectXUrl": "https://x.com/decentraland",
-      "officialPostUrl": null
+      "officialPostUrl": null,
+      "regions": null
     },
     {
       "id": "parimatch-contributors",
@@ -2963,7 +2904,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/parimatch",
-      "officialPostUrl": "https://x.com/parimatch/status/2128448700863111184"
+      "officialPostUrl": "https://x.com/parimatch/status/2128448700863111184",
+      "regions": null
     },
     {
       "id": "uorm-ambassador",
@@ -2992,7 +2934,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/uormapp",
-      "officialPostUrl": "https://x.com/uormapp/status/2121121713979289799"
+      "officialPostUrl": "https://x.com/uormapp/status/2121121713979289799",
+      "regions": null
     },
     {
       "id": "moonroll-ambassador",
@@ -3022,7 +2965,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/moonroll",
-      "officialPostUrl": "https://x.com/moonroll/status/2123827116685074497"
+      "officialPostUrl": "https://x.com/moonroll/status/2123827116685074497",
+      "regions": null
     },
     {
       "id": "bitworld-ambassador",
@@ -3051,7 +2995,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/bitworld_btw",
-      "officialPostUrl": "https://x.com/bitworld_btw/status/2116140394010578968"
+      "officialPostUrl": "https://x.com/bitworld_btw/status/2116140394010578968",
+      "regions": null
     },
     {
       "id": "ryfinite-ambassador",
@@ -3081,7 +3026,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/ryfinite",
-      "officialPostUrl": "https://x.com/ryfinite/status/2119053957238821285"
+      "officialPostUrl": "https://x.com/ryfinite/status/2119053957238821285",
+      "regions": null
     },
     {
       "id": "bkc-regional-ambassador",
@@ -3109,7 +3055,8 @@
       "deadline": null,
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/BKC__network",
-      "officialPostUrl": "https://x.com/BKC__network/status/2133041642718523862"
+      "officialPostUrl": "https://x.com/BKC__network/status/2133041642718523862",
+      "regions": null
     }
   ]
 }

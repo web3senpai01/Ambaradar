@@ -68,6 +68,7 @@ export type Program = {
   applyUrl: string;
   featured?: boolean;
   officialPostUrl?: string | null;
+  regions: string[] | null;
 };
 
 export const PAID_REWARD_TYPES: RewardType[] = [

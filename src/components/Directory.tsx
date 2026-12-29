@@ -136,6 +136,40 @@ function officialPostUrl(program: Program) {
   return isHttpUrl(url) ? url : null;
 }
 
+function programRegions(program: Program) {
+  return Array.isArray(program.regions) ? program.regions.filter((region) => region.trim()) : [];
+}
+
+function PinIcon() {
+  return (
+    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path
+        d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10Z"
+        stroke="currentColor"
+        strokeWidth="1.7"
+      />
+      <circle cx="12" cy="11" r="2.1" stroke="currentColor" strokeWidth="1.7" />
+    </svg>
+  );
+}
+
+function RegionTag({ program, compact = false }: { program: Program; compact?: boolean }) {
+  const regions = programRegions(program);
+  if (regions.length === 0) return null;
+  const visible = compact && regions.length > 3 ? regions.slice(0, 3) : regions;
+  const extra = compact && regions.length > 3 ? regions.length - 3 : 0;
+  const label = `Region: ${visible.join(", ")}${extra ? ` +${extra}` : ""}`;
+  return (
+    <span
+      className="inline-flex max-w-full items-center gap-1 rounded-full border border-[#243038] px-2.5 py-1 text-[11px] leading-4 text-[#c5d0d8]"
+      title={`Region: ${regions.join(", ")}`}
+    >
+      <PinIcon />
+      <span className="min-w-0 break-words">{label}</span>
+    </span>
+  );
+}
+
 function ShieldIcon() {
   return (
     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -780,7 +814,10 @@ function FeaturedCard({ program, today }: { program: Program; today: string }) {
         </a>
       ) : null}
       <p className="mt-2 text-sm text-[#c5d0d8]">{program.rewardSummary}</p>
-      <div className="mt-3 flex flex-wrap gap-2">{deadlinePill(program, today)}</div>
+      <div className="mt-3 flex flex-wrap gap-2">
+        {deadlinePill(program, today)}
+        <RegionTag program={program} compact />
+      </div>
       <div className="mt-4 flex flex-wrap items-center gap-2">
         {postUrl ? (
           <a
@@ -908,6 +945,7 @@ function ProgramCard({
         <span className="rounded-full border border-[#243038] px-2.5 py-1 text-[11px] text-[#c5d0d8]">
           {program.minFollowers}
         </span>
+        <RegionTag program={program} compact />
       </div>
 
       <div className="mt-4 rounded-xl border border-[#243038] bg-[#0b1014] p-3">
@@ -1066,6 +1104,7 @@ function ProgramSpotlight({
             {program.niche}
           </span>
           {deadlinePill(program, today)}
+          <RegionTag program={program} />
         </div>
         <div className="mt-4 rounded-xl border border-[#243038] bg-[#0b1014] p-3">
           <div className="text-[11px] uppercase tracking-[0.14em] text-[#8b98a5]">{program.rewardType}</div>
