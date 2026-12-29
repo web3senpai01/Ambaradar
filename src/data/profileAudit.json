@@ -387,10 +387,10 @@
         "S18",
         "S19"
       ],
-      "scored": true,
-      "optional": false,
-      "weight": 5,
-      "note": "@0xdeferl refers broadly to 'username'; the audit can apply this to both the display name and handle."
+      "scored": false,
+      "optional": true,
+      "weight": 0,
+      "note": "@0xdeferl refers broadly to 'username'; the audit can apply this to both the display name and handle. Not scored in the short form; shown as a general tip."
     },
     {
       "id": "handle",
@@ -408,9 +408,10 @@
         "S27",
         "S17"
       ],
-      "scored": true,
-      "optional": false,
-      "weight": 5
+      "scored": false,
+      "optional": true,
+      "weight": 0,
+      "note": "Not scored. The audit score covers the bio and pinned post."
     },
     {
       "id": "pfp",
@@ -432,10 +433,10 @@
         "S32",
         "S20"
       ],
-      "scored": true,
-      "optional": false,
-      "weight": 5,
-      "note": "Advice differs: @NiloyXBT_ and @iamveektoria_ prefer a real photo; @David__deee, @onlyone_zino and @josephbuilds accept original avatars or NFTs. Do not require a face photo."
+      "scored": false,
+      "optional": true,
+      "weight": 0,
+      "note": "Advice differs: @NiloyXBT_ and @iamveektoria_ prefer a real photo; @David__deee, @onlyone_zino and @josephbuilds accept original avatars or NFTs. Do not require a face photo. Not scored; shown in Profile tips."
     },
     {
       "id": "banner",
@@ -457,9 +458,10 @@
         "S21",
         "S33"
       ],
-      "scored": true,
-      "optional": false,
-      "weight": 4
+      "scored": false,
+      "optional": true,
+      "weight": 0,
+      "note": "Not scored; shown in Profile tips."
     },
     {
       "id": "visual-match",
@@ -478,9 +480,10 @@
         "S03",
         "S33"
       ],
-      "scored": true,
-      "optional": false,
-      "weight": 3
+      "scored": false,
+      "optional": true,
+      "weight": 0,
+      "note": "Not scored; shown in Profile tips."
     },
     {
       "id": "bio-role",
@@ -805,10 +808,10 @@
         "S22",
         "S13"
       ],
-      "scored": true,
-      "optional": false,
-      "weight": 4,
-      "note": "Recommended frequency varies widely, from a weekly thread to several posts a day. Score for steady activity rather than a single required quota."
+      "scored": false,
+      "optional": true,
+      "weight": 0,
+      "note": "Recommended frequency varies widely, from a weekly thread to several posts a day. Not scored; shown in Profile tips."
     },
     {
       "id": "niche-original",
@@ -833,9 +836,10 @@
         "S22",
         "S23"
       ],
-      "scored": true,
-      "optional": false,
-      "weight": 8
+      "scored": false,
+      "optional": true,
+      "weight": 0,
+      "note": "Not scored; shown in Profile tips."
     },
     {
       "id": "proof-visible",
@@ -917,9 +921,10 @@
         "S38",
         "S29"
       ],
-      "scored": true,
-      "optional": false,
-      "weight": 6
+      "scored": false,
+      "optional": true,
+      "weight": 0,
+      "note": "Not scored; shown in Profile tips."
     },
     {
       "id": "audience",
@@ -964,9 +969,10 @@
         "S20",
         "S25"
       ],
-      "scored": true,
-      "optional": false,
-      "weight": 2
+      "scored": false,
+      "optional": true,
+      "weight": 0,
+      "note": "Not scored. The form does not collect profile-picture or history details."
     },
     {
       "id": "complete",
@@ -986,9 +992,10 @@
         "S38",
         "S33"
       ],
-      "scored": true,
-      "optional": false,
-      "weight": 2
+      "scored": false,
+      "optional": true,
+      "weight": 0,
+      "note": "Not scored in the short form; shown as a general tip."
     }
   ],
   "newbieTips": [

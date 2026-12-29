@@ -42,6 +42,7 @@ import {
   type MatchResult,
 } from "@/lib/match";
 import { HeroRadar } from "@/components/HeroRadar";
+import { SiteMenu } from "@/components/SiteMenu";
 
 type SortKey = "best" | "closing" | "newest" | "az";
 type ViewTab = "open" | "new" | "closing" | "paid" | "saved" | "applied";
@@ -416,7 +417,7 @@ export function Directory({ catalog }: { catalog: Catalog }) {
   return (
     <div className="relative z-10 min-h-screen">
       <header className="sticky top-0 z-30 border-b border-[#243038]/80 bg-[#06080b]/82 backdrop-blur-md">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
+        <div className="mx-auto grid max-w-7xl grid-cols-[minmax(0,1fr)_auto] items-center gap-x-3 gap-y-2 px-4 py-3 sm:flex sm:justify-between sm:px-6">
           <a href="#top" className="flex items-center gap-3">
             <RadarMark />
             <div>
@@ -428,13 +429,10 @@ export function Directory({ catalog }: { catalog: Catalog }) {
               </div>
             </div>
           </a>
-          <div className="flex flex-wrap items-center gap-2">
-            <a
-              href="/profile-audit"
-              className="rounded-full border border-[#243038] px-4 py-2 text-sm text-[#e8eef2] hover:border-[#10E86B]/60"
-            >
-              Profile Audit
-            </a>
+          <div className="justify-self-end sm:order-3">
+            <SiteMenu />
+          </div>
+          <div className="col-span-2 flex flex-wrap items-center gap-2 sm:order-2 sm:ml-auto">
             <button
               type="button"
               onClick={() => setMatcherOpen(true)}

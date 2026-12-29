@@ -15,38 +15,24 @@ import {
   type AuditInput,
   type AuditNiche,
   type AuditRole,
-  type BannerType,
-  type ContentMix,
   type CriterionResult,
   type ExperienceLevel,
-  type PfpType,
-  type PostingFrequency,
 } from "@/lib/profileAudit";
 import { CURATOR_HANDLE, CURATOR_URL } from "@/data/catalog";
+import { SiteMenu } from "@/components/SiteMenu";
+import { parsePinnedPostUrl } from "@/lib/pinnedPost";
 
 const EMPTY: AuditInput = {
   handle: "",
-  displayName: "",
   role: "Ambassador",
   customRole: "",
   niche: "DeFi",
   experience: "Newbie",
-  audience: "",
-  proof: "",
   bio: "",
-  link: "",
   pinned: "",
-  pfp: "avatar",
-  banner: "generic",
-  visualsMatch: false,
-  frequency: "few",
-  contentMix: "mix",
-  oneNiche: true,
-  thoughtfulReplies: false,
-  visibleProof: false,
-  hasHighlights: false,
-  completeClean: false,
 };
+
+const PROFILE_TIP_IDS = ["pfp", "banner", "visual-match", "activity", "niche-original", "replies"];
 
 function RadarMark() {
   return (
@@ -145,26 +131,6 @@ function Chip({
   );
 }
 
-function YesNo({
-  label,
-  value,
-  onChange,
-}: {
-  label: string;
-  value: boolean;
-  onChange: (value: boolean) => void;
-}) {
-  return (
-    <div className="rounded-2xl border border-[#243038] bg-[#0b1014] p-3">
-      <div className="mb-2 text-sm text-[#c5d0d8]">{label}</div>
-      <div className="flex gap-2">
-        <Chip active={value} label="Yes" onClick={() => onChange(true)} />
-        <Chip active={!value} label="No" onClick={() => onChange(false)} />
-      </div>
-    </div>
-  );
-}
-
 function Field({
   label,
   value,
@@ -211,6 +177,10 @@ function statusColor(status: CriterionResult["status"]) {
 
 export function ProfileAudit() {
   const [input, setInput] = useState<AuditInput>(EMPTY);
+  const [pinnedUrl, setPinnedUrl] = useState("");
+  const [pinnedFallback, setPinnedFallback] = useState(false);
+  const [pinnedError, setPinnedError] = useState("");
+  const [loadingPin, setLoadingPin] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const result = useMemo(() => (submitted ? scoreProfile(input) : null), [submitted, input]);
 
@@ -235,20 +205,7 @@ export function ProfileAudit() {
               </div>
             </div>
           </Link>
-          <nav className="flex flex-wrap items-center gap-2" aria-label="Main">
-            <Link
-              href="/"
-              className="rounded-full border border-[#243038] px-4 py-2 text-sm text-[#e8eef2] hover:border-[#10E86B]/60"
-            >
-              Directory
-            </Link>
-            <Link
-              href="/profile-audit"
-              className="rounded-full border border-[#10E86B]/50 bg-[#10E86B]/10 px-4 py-2 text-sm text-[#10E86B]"
-            >
-              Profile Audit
-            </Link>
-          </nav>
+          <SiteMenu />
         </div>
       </header>
 
@@ -260,8 +217,7 @@ export function ProfileAudit() {
           X Profile & Bio Audit
         </h1>
         <p className="mt-3 text-[#c5d0d8]">
-          Paste what is on the profile and answer a few questions we cannot read from the text.
-          The score is rule-based and runs on this device.
+          Paste the bio and a pinned post link. The score looks at the bio and pinned post, and runs on this device.
         </p>
         <p className="mt-4 rounded-2xl border border-[#243038] bg-[#10151a]/80 px-4 py-3 text-sm leading-6 text-[#c5d0d8]">
           {profileAudit.disclaimer}
@@ -269,18 +225,66 @@ export function ProfileAudit() {
 
         <form
           className="mt-6 space-y-5"
-          onSubmit={(event) => {
+          onSubmit={async (event) => {
             event.preventDefault();
+            setPinnedError("");
+            const url = pinnedUrl.trim();
+            if (url && !parsePinnedPostUrl(url)) {
+              setPinnedError("Use an x.com or twitter.com post link.");
+              return;
+            }
+            let pinnedText = input.pinned;
+            if (url && !pinnedFallback) {
+              setLoadingPin(true);
+              try {
+                const response = await fetch(`/api/pinned-post?url=${encodeURIComponent(url)}`);
+                const payload = (await response.json()) as { text?: string; error?: string };
+                if (!response.ok || !payload.text) {
+                  setPinnedFallback(true);
+                  setPinnedError("Could not read that post. Paste the pinned post text instead.");
+                  setLoadingPin(false);
+                  return;
+                }
+                pinnedText = payload.text;
+                update("pinned", payload.text);
+              } catch {
+                setPinnedFallback(true);
+                setPinnedError("Could not read that post. Paste the pinned post text instead.");
+                setLoadingPin(false);
+                return;
+              }
+              setLoadingPin(false);
+            }
+            setInput((current) => ({ ...current, pinned: pinnedText }));
             setSubmitted(true);
             window.scrollTo({ top: 0, behavior: "smooth" });
           }}
         >
           <section className="card space-y-4 p-4 sm:p-5">
             <h2 className="font-[family-name:var(--font-syne)] text-xl">Profile basics</h2>
-            <div className="grid gap-4 sm:grid-cols-2">
-              <Field label="X handle" value={input.handle} onChange={(value) => update("handle", value)} placeholder="@yourhandle" />
-              <Field label="Display name" value={input.displayName} onChange={(value) => update("displayName", value)} placeholder="David | Web3 Community Manager" />
-            </div>
+            <Field label="X handle" value={input.handle} onChange={(value) => update("handle", value)} placeholder="@yourhandle" />
+            <Field label="Bio" value={input.bio} onChange={(value) => update("bio", value)} placeholder="Paste the bio, including any link" multiline />
+            <Field
+              label="Pinned post link"
+              value={pinnedUrl}
+              onChange={(value) => {
+                setPinnedUrl(value);
+                setPinnedFallback(false);
+                setPinnedError("");
+                update("pinned", "");
+              }}
+              placeholder="https://x.com/you/status/…"
+            />
+            {pinnedError ? <p className="text-sm text-[#ff7a59]">{pinnedError}</p> : null}
+            {pinnedFallback ? (
+              <Field
+                label="Pinned post text"
+                value={input.pinned}
+                onChange={(value) => update("pinned", value)}
+                placeholder="Paste the pinned post or thread"
+                multiline
+              />
+            ) : null}
             <div>
               <div className="mb-2 text-sm text-[#c5d0d8]">Role you are going for</div>
               <div className="flex flex-wrap gap-2">
@@ -313,109 +317,13 @@ export function ProfileAudit() {
                 ))}
               </div>
             </div>
-            <Field
-              label="Who you help (optional)"
-              value={input.audience}
-              onChange={(value) => update("audience", value)}
-              placeholder="DeFi founders, NFT communities…"
-            />
-            <Field
-              label="One proof point or number (optional)"
-              value={input.proof}
-              onChange={(value) => update("proof", value)}
-              placeholder="Grew a Discord from 400 to 2,100 members"
-            />
-          </section>
-
-          <section className="card space-y-4 p-4 sm:p-5">
-            <h2 className="font-[family-name:var(--font-syne)] text-xl">Paste the profile text</h2>
-            <Field label="Bio" value={input.bio} onChange={(value) => update("bio", value)} placeholder="Paste the bio" multiline />
-            <Field label="Link in bio" value={input.link} onChange={(value) => update("link", value)} placeholder="https://" />
-            <Field label="Pinned post text" value={input.pinned} onChange={(value) => update("pinned", value)} placeholder="Paste the pinned post or thread" multiline />
-          </section>
-
-          <section className="card space-y-4 p-4 sm:p-5">
-            <h2 className="font-[family-name:var(--font-syne)] text-xl">What we cannot read</h2>
-            <div>
-              <div className="mb-2 text-sm text-[#c5d0d8]">Profile picture</div>
-              <div className="flex flex-wrap gap-2">
-                {(
-                  [
-                    ["face", "Clear face photo"],
-                    ["avatar", "Original recognizable avatar"],
-                    ["generic", "Generic or default"],
-                    ["nft", "NFT that is not mine"],
-                  ] as const
-                ).map(([value, label]) => (
-                  <Chip key={value} active={input.pfp === value} label={label} onClick={() => update("pfp", value as PfpType)} />
-                ))}
-              </div>
-            </div>
-            <div>
-              <div className="mb-2 text-sm text-[#c5d0d8]">Banner</div>
-              <div className="flex flex-wrap gap-2">
-                {(
-                  [
-                    ["work", "Shows niche, project, or results"],
-                    ["generic", "Generic"],
-                    ["none", "None"],
-                  ] as const
-                ).map(([value, label]) => (
-                  <Chip key={value} active={input.banner === value} label={label} onClick={() => update("banner", value as BannerType)} />
-                ))}
-              </div>
-            </div>
-            <YesNo label="Do the profile picture and banner match?" value={input.visualsMatch} onChange={(value) => update("visualsMatch", value)} />
-            <div>
-              <div className="mb-2 text-sm text-[#c5d0d8]">Posting frequency</div>
-              <div className="flex flex-wrap gap-2">
-                {(
-                  [
-                    ["daily", "Daily"],
-                    ["few", "A few times a week"],
-                    ["rarely", "Rarely"],
-                  ] as const
-                ).map(([value, label]) => (
-                  <Chip
-                    key={value}
-                    active={input.frequency === value}
-                    label={label}
-                    onClick={() => update("frequency", value as PostingFrequency)}
-                  />
-                ))}
-              </div>
-            </div>
-            <div>
-              <div className="mb-2 text-sm text-[#c5d0d8]">Content mix</div>
-              <div className="flex flex-wrap gap-2">
-                {(
-                  [
-                    ["original", "Mostly original posts"],
-                    ["mix", "A mix"],
-                    ["reposts", "Mostly reposts"],
-                  ] as const
-                ).map(([value, label]) => (
-                  <Chip
-                    key={value}
-                    active={input.contentMix === value}
-                    label={label}
-                    onClick={() => update("contentMix", value as ContentMix)}
-                  />
-                ))}
-              </div>
-            </div>
-            <YesNo label="Do most posts stay in one main niche?" value={input.oneNiche} onChange={(value) => update("oneNiche", value)} />
-            <YesNo label="Do you reply thoughtfully in that niche?" value={input.thoughtfulReplies} onChange={(value) => update("thoughtfulReplies", value)} />
-            <YesNo label="Is proof of work or results visible on the profile?" value={input.visibleProof} onChange={(value) => update("visibleProof", value)} />
-            <YesNo label="Do you have Highlights?" value={input.hasHighlights} onChange={(value) => update("hasHighlights", value)} />
-            <YesNo label="Does the profile look complete and clean?" value={input.completeClean} onChange={(value) => update("completeClean", value)} />
           </section>
 
           <button
             type="submit"
             className="w-full rounded-full bg-[#10E86B] px-4 py-3 text-sm font-semibold text-[#04110a] shadow-[0_0_24px_rgba(16,232,107,0.28)] hover:bg-[#00E57A]"
           >
-            Run the audit
+            {loadingPin ? "Reading the pinned post…" : "Run the audit"}
           </button>
         </form>
 
@@ -427,11 +335,11 @@ export function ProfileAudit() {
             <div className="card p-5">
               <div className="text-[11px] uppercase tracking-[0.14em] text-[#8b98a5]">Overall score</div>
               <div className="mt-1 font-[family-name:var(--font-syne)] text-5xl text-[#10E86B]">{result.overall}</div>
-              <div className="text-sm text-[#8b98a5]">out of 100 · follower count is not scored</div>
+              <div className="text-sm text-[#8b98a5]">out of 100 · scored from the bio and pinned post</div>
             </div>
 
             <div className="grid gap-3 sm:grid-cols-2">
-              {result.sections.map((section) => (
+              {result.sections.filter((section) => section.max > 0).map((section) => (
                 <div key={section.name} className="rounded-2xl border border-[#243038] bg-[#10151a]/80 p-4">
                   <div className="flex items-center justify-between gap-3 text-sm">
                     <span>{section.name}</span>
@@ -447,6 +355,22 @@ export function ProfileAudit() {
                   </div>
                 </div>
               ))}
+            </div>
+
+            <div className="card p-5">
+              <h2 className="font-[family-name:var(--font-syne)] text-2xl">Profile tips</h2>
+              <p className="mt-2 text-sm leading-6 text-[#8b98a5]">These are not scored. They cover the picture, banner, and posting habits the form does not read.</p>
+              <ul className="mt-4 space-y-4">
+                {result.items
+                  .filter((item) => PROFILE_TIP_IDS.includes(item.id))
+                  .map((item) => (
+                    <li key={item.id}>
+                      <h3 className="font-medium">{item.title}</h3>
+                      <p className="mt-1 text-sm leading-6 text-[#c5d0d8]">{item.finding}</p>
+                      <Sources ids={item.criterion.sourceIds} />
+                    </li>
+                  ))}
+              </ul>
             </div>
 
             {result.startHere ? (
@@ -520,12 +444,18 @@ export function ProfileAudit() {
 
             <div className="space-y-3">
               <h2 className="font-[family-name:var(--font-syne)] text-2xl">Soft tips</h2>
-              {profileAudit.softTips.map((tip) => (
-                <article key={tip.id} className="rounded-2xl border border-[#243038] bg-[#10151a]/80 p-4">
-                  <p className="text-sm leading-6 text-[#c5d0d8]">{tip.text}</p>
-                  <Sources ids={tip.sourceIds} />
-                </article>
-              ))}
+              {result.items
+                .filter((item) => item.status === "tip" && !PROFILE_TIP_IDS.includes(item.id))
+                .map((item) => (
+                  <article key={item.id} className="rounded-2xl border border-[#243038] bg-[#10151a]/80 p-4">
+                    <h3 className="font-medium">{item.title}</h3>
+                    <p className="mt-2 text-sm leading-6 text-[#c5d0d8]">{item.finding}</p>
+                    <p className="mt-1 text-sm leading-6 text-[#e8eef2]">
+                      <span className="text-[#8b98a5]">Good:</span> {item.criterion.good}
+                    </p>
+                    <Sources ids={item.criterion.sourceIds} />
+                  </article>
+                ))}
             </div>
           </section>
         ) : null}

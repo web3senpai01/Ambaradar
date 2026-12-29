@@ -32,33 +32,15 @@ export const EXPERIENCE_LEVELS = ["Newbie", "Some experience", "Experienced"] as
 export type AuditRole = (typeof AUDIT_ROLES)[number];
 export type AuditNiche = (typeof AUDIT_NICHES)[number];
 export type ExperienceLevel = (typeof EXPERIENCE_LEVELS)[number];
-export type PfpType = "face" | "avatar" | "generic" | "nft";
-export type BannerType = "work" | "generic" | "none";
-export type PostingFrequency = "daily" | "few" | "rarely";
-export type ContentMix = "original" | "mix" | "reposts";
 
 export type AuditInput = {
   handle: string;
-  displayName: string;
   role: AuditRole;
   customRole: string;
   niche: AuditNiche;
   experience: ExperienceLevel;
-  audience: string;
-  proof: string;
   bio: string;
-  link: string;
   pinned: string;
-  pfp: PfpType;
-  banner: BannerType;
-  visualsMatch: boolean;
-  frequency: PostingFrequency;
-  contentMix: ContentMix;
-  oneNiche: boolean;
-  thoughtfulReplies: boolean;
-  visibleProof: boolean;
-  hasHighlights: boolean;
-  completeClean: boolean;
 };
 
 export type CriterionResult = {
@@ -164,22 +146,25 @@ function roleLabel(input: AuditInput) {
 }
 
 function audienceLabel(input: AuditInput) {
-  return input.audience.trim() || `${input.niche} teams and communities`;
+  return `${input.niche} teams and communities`;
+}
+
+function findLink(text: string) {
+  const match = text.match(/https?:\/\/[^\s]+/i) ?? text.match(/\b(?:[a-z0-9-]+\.)+[a-z]{2,}(?:\/[^\s]*)?/i);
+  return match?.[0]?.replace(/[),.;]+$/, "") ?? "";
+}
+
+function proofSnippet(text: string) {
+  const sentence = text
+    .split(/(?<=[.!?])\s+|\n+/)
+    .map((part) => part.trim())
+    .find((part) => /\d/.test(part) || /grew|built|led|managed|wrote|hosted|launched|result/i.test(part));
+  return sentence ?? "";
 }
 
 function hasAny(text: string, words: string[]) {
   const hay = text.toLowerCase();
   return words.some((word) => hay.includes(word));
-}
-
-function letterCount(text: string) {
-  return (text.match(/[A-Za-z]/g) ?? []).length;
-}
-
-function emojiOrSymbolHeavy(text: string) {
-  const letters = letterCount(text);
-  const symbols = (text.match(/[^\w\s|./'-]/g) ?? []).length;
-  return letters < 2 || symbols > letters;
 }
 
 function digitRun(handle: string) {
@@ -237,95 +222,66 @@ function result(
 }
 
 function tip(id: string, finding: string): CriterionResult {
-  return result(id, 0, finding, auditCriteriaById[id].good);
+  const item = result(id, 0, finding, auditCriteriaById[id].good);
+  return { ...item, status: "tip", earned: 0, max: 0 };
 }
 
 export function scoreProfile(input: AuditInput): AuditResult {
   const handle = cleanHandle(input.handle);
-  const name = input.displayName.trim();
   const bio = input.bio.trim();
   const pinned = input.pinned.trim();
-  const link = input.link.trim();
+  const link = findLink(bio);
   const role = roleLabel(input);
   const nicheWords = NICHE_WORDS[input.niche];
   const roleWords = input.role === "Other"
     ? [input.customRole.trim().toLowerCase()].filter(Boolean)
     : ROLE_WORDS[input.role];
   const newbie = input.experience === "Newbie";
-  const bioAndPin = `${bio}\n${pinned}\n${input.proof}`;
+  const bioAndPin = `${bio}\n${pinned}`;
 
   const items: CriterionResult[] = [];
 
-  const nameOk = name.length >= 2 && !emojiOrSymbolHeavy(name);
-  const nameHasRole = hasAny(name, roleWords) || hasAny(name, ["|", "web3"]);
   items.push(
-    result(
+    tip(
       "display-name",
-      nameOk ? (nameHasRole ? 5 : 4) : name ? 2 : 0,
-      nameOk
-        ? nameHasRole
-          ? "The display name is readable and searchable."
-          : "The display name is readable. Adding the role can make it easier to search."
-        : "The display name is hard to read or too generic.",
-      "Use a memorable name or alias, optionally followed by the role, such as “David | Web3 Community Manager”.",
+      "Display name is not collected in this shorter form. Use a readable name or alias, optionally followed by the role.",
     ),
   );
 
   const handleOk = handle.length >= 2 && handle.length <= 15 && !digitRun(handle) && !/[^A-Za-z0-9_]/.test(handle);
   items.push(
-    result(
+    tip(
       "handle",
-      handleOk ? 5 : handle && !digitRun(handle) ? 3 : handle ? 1 : 0,
       handleOk
-        ? "The handle is short and recognizable."
-        : "The handle is missing, long, or padded with random numbers.",
-      "Use a short handle that matches the display name, without long strings of random digits.",
+        ? "The handle is short and recognizable. Handle is not scored; the score covers the bio and pinned post."
+        : "Handle is not scored. A short, recognizable handle still helps people remember the profile.",
     ),
   );
 
-  const pfpScore = input.pfp === "face" || input.pfp === "avatar" ? 5 : input.pfp === "generic" ? 1 : 0;
   items.push(
-    result(
+    tip(
       "pfp",
-      pfpScore,
-      input.pfp === "face" || input.pfp === "avatar"
-        ? "The profile picture is a clear face photo or an original recognizable avatar. A face photo is not required."
-        : input.pfp === "nft"
-          ? "The profile picture is an NFT that is not yours."
-          : "The profile picture looks generic or default.",
-      "Use a clear headshot or a consistent original avatar. Do not copy someone else's NFT.",
+      "Use a clear face photo or an original recognizable avatar. A face photo is not required, and someone else's NFT should not be copied.",
     ),
   );
 
   items.push(
-    result(
+    tip(
       "banner",
-      input.banner === "work" ? 4 : input.banner === "generic" ? 2 : 0,
-      input.banner === "work"
-        ? "The banner shows niche, a project, or results."
-        : input.banner === "generic"
-          ? "The banner is generic and does not show the work."
-          : "There is no banner.",
-      "Use a clean banner that shows skills, niche, a current project, past clients, or a result. Do not paste the bio onto it.",
+      "Make the banner show your niche, current project, or results. Do not paste the bio onto it.",
     ),
   );
 
   items.push(
-    result(
+    tip(
       "visual-match",
-      input.visualsMatch ? 3 : 1,
-      input.visualsMatch
-        ? "The profile picture and banner read as one visual set."
-        : "The profile picture and banner do not match.",
-      "Keep shared colors or style across the picture and banner, while each image still adds something.",
+      "Keep the profile picture and banner visually consistent, with shared colors or style.",
     ),
   );
 
   const bioHasRole = hasAny(bio, roleWords) || hasAny(bio, [role.toLowerCase()]);
   const bioHasNiche = hasAny(bio, nicheWords) || hasAny(bio, [input.niche.toLowerCase()]);
-  const bioHasAudience = input.audience.trim()
-    ? hasAny(bio, input.audience.toLowerCase().split(/\s+/).filter((word) => word.length > 3))
-    : /help|for |founder|community|builder|trader|project/.test(bio.toLowerCase());
+  const bioHasAudience = /help|for |founder|community|builder|trader|project/.test(bio.toLowerCase());
   const bioVague = hasAny(bio, VAGUE_BIO);
   const bioLenOk = bio.length >= 40 && bio.length <= 160;
   let bioRoleScore = 0;
@@ -345,7 +301,7 @@ export function scoreProfile(input: AuditInput): AuditResult {
     ),
   );
 
-  const bioProof = hasNumber(bio) || hasAny(bio, ["grew", "built", "led", "managed", "wrote", "hosted", "launched"]) || Boolean(input.proof.trim() && bio.toLowerCase().includes(input.proof.trim().toLowerCase().slice(0, 12)));
+  const bioProof = hasNumber(bio) || hasAny(bio, ["grew", "built", "led", "managed", "wrote", "hosted", "launched"]);
   const newbieProofSoft = newbie && !bioProof;
   items.push(
     result(
@@ -392,10 +348,8 @@ export function scoreProfile(input: AuditInput): AuditResult {
       "link",
       looksLikeUrl(link) ? 8 : link ? 3 : 0,
       looksLikeUrl(link)
-        ? "There is one clear link to a portfolio or contact page."
-        : link
-          ? "The link field is filled, but it does not look like a direct URL."
-          : "There is no link in bio.",
+        ? "The bio includes a link to a portfolio or contact page."
+        : "No link was found in the bio text.",
       "Add one working link to a portfolio, Notion or Google Doc, sample work, or contact page.",
     ),
   );
@@ -473,71 +427,57 @@ export function scoreProfile(input: AuditInput): AuditResult {
   );
 
   items.push(
-    result(
+    tip(
       "activity",
-      input.frequency === "daily" ? 4 : input.frequency === "few" ? 4 : 1,
-      input.frequency === "rarely"
-        ? "Posting is rare. Steady activity matters more than a daily quota."
-        : "The posting rhythm looks steady.",
-      "Keep a sustainable rhythm with recent original posts. A few times a week is enough.",
+      "Post regularly. A steady rhythm matters more than a daily quota, and a few original posts a week is enough.",
     ),
   );
 
-  let contentScore = 0;
-  if (input.contentMix === "original") contentScore += 4;
-  else if (input.contentMix === "mix") contentScore += 2;
-  if (input.oneNiche) contentScore += 4;
   items.push(
-    result(
+    tip(
       "niche-original",
-      contentScore,
-      contentScore >= 7
-        ? "Most posts are original and stay in one main niche."
-        : "The timeline looks mixed, off-niche, or heavy on reposts.",
-      "Keep most original posts in one niche. Cut back on timelines that are mostly reposts.",
+      "Keep most posts original and focused on one niche.",
     ),
   );
 
-  const proofVisible = input.visibleProof || looksLikeUrl(link) || /https?:\/\//i.test(pinned);
+  const proofVisible =
+    looksLikeUrl(link) ||
+    /https?:\/\//i.test(pinned) ||
+    /@\w+/.test(bioAndPin) ||
+    hasAny(bioAndPin, ["thread", "campaign", "community", "sample", "portfolio", "case study"]);
   items.push(
     result(
       "proof-visible",
       proofVisible ? 7 : newbie ? 3 : 1,
       proofVisible
-        ? "There is a visible example of work, a sample, or a portfolio link."
+        ? "The bio or pinned post mentions work, a project, a sample, or a link."
         : newbie
           ? "No public sample yet. Newbies can publish a sample without waiting for a client."
-          : "Proof of work is hard to find.",
+          : "Proof of work is hard to find in the bio or pinned post.",
       "Show specific threads, campaigns, community work, or samples on the profile. Do not hide the work in a CV.",
     ),
   );
 
-  const measurable = hasNumber(bioAndPin) || Boolean(input.proof.trim());
+  const measurable = hasNumber(bioAndPin) || hasAny(bioAndPin, ["result", "grew", "from ", "members", "%"]);
   items.push(
     result(
       "proof-results",
       measurable ? 5 : newbie ? 3 : 1,
       measurable
-        ? "There is a number or concrete result in the bio, pin, or proof note."
+        ? "There is a number or concrete result in the bio or pinned post."
         : newbie
           ? "No metric yet. Newbies can show a sample outcome or what they are learning."
-          : "Results are vague or missing.",
+          : "Results are vague or missing from the bio and pinned post.",
       "Add an honest number, screenshot, link, or outcome where you have one. Do not invent metrics.",
     ),
   );
 
-  items.push(tip("highlights", input.hasHighlights
-    ? "Highlights are present. Keep them current. They are optional and not scored."
-    : "Highlights are optional and not scored."));
+  items.push(tip("highlights", "Highlights are optional and not scored."));
 
   items.push(
-    result(
+    tip(
       "replies",
-      input.thoughtfulReplies ? 6 : 2,
-      input.thoughtfulReplies
-        ? "Replies in the niche add something useful."
-        : "Replies are not yet a clear part of the profile.",
-      "Reply in the niche with insight, examples, or useful questions. Skip “gm” and “great post” as the whole reply.",
+      "Leave thoughtful replies in your niche. Replies that add an example, a question, or a useful detail help people find the profile.",
     ),
   );
 
@@ -545,24 +485,18 @@ export function scoreProfile(input: AuditInput): AuditResult {
   items.push(tip("following", "Following-list tidiness is a soft tip only and does not change the score."));
 
   items.push(
-    result(
+    tip(
       "trust",
-      input.pfp === "nft" ? 0 : 2,
-      input.pfp === "nft"
-        ? "Using someone else's NFT as a profile picture is a trust problem."
-        : "No copied profile picture was reported.",
-      "Keep claims matched to visible work, and do not copy another person's picture.",
+      "Trust is not scored from this form. Keep claims matched to visible work, and do not copy another person's picture.",
     ),
   );
 
   items.push(
-    result(
+    tip(
       "complete",
-      input.completeClean && name && handle && bio ? 2 : input.completeClean ? 1 : 0,
-      input.completeClean
-        ? "The profile looks complete and clean."
-        : "The profile looks incomplete or cluttered.",
-      "Fill the basic fields and keep recent posts telling one coherent story.",
+      handle && bio && pinned
+        ? "Handle, bio, and pinned post are filled. A tidy profile still helps the fields tell one story."
+        : "A complete profile fills the handle, bio, and pinned post, and keeps recent posts coherent.",
     ),
   );
 
@@ -600,8 +534,8 @@ export function scoreProfile(input: AuditInput): AuditResult {
 function buildBios(input: AuditInput) {
   const role = roleLabel(input);
   const audience = audienceLabel(input);
-  const proof = input.proof.trim();
-  const name = input.displayName.trim() || cleanHandle(input.handle) || "I";
+  const proof = proofSnippet(`${input.bio}\n${input.pinned}`);
+  const name = cleanHandle(input.handle) || "I";
   const bios = [
     `${role} in ${input.niche}. I help ${audience} with clear posts and community work.${proof ? ` ${proof}.` : ""} DMs open.`,
     `${name} · ${role} focused on ${input.niche}. Here for ${audience}.${proof ? ` ${proof}.` : " Building in public."} Open to ${role} work.`,
@@ -612,9 +546,9 @@ function buildBios(input: AuditInput) {
 
 function buildPinned(input: AuditInput) {
   const role = roleLabel(input);
-  const name = input.displayName.trim() || cleanHandle(input.handle) || "[name]";
-  const link = input.link.trim() || "[portfolio link]";
-  const proof = input.proof.trim() || "[honest number or outcome]";
+  const name = cleanHandle(input.handle) || "[name]";
+  const link = findLink(input.bio) || findLink(input.pinned) || "[portfolio link]";
+  const proof = proofSnippet(`${input.bio}\n${input.pinned}`) || "[honest number or outcome]";
   const audience = audienceLabel(input);
 
   if (input.experience === "Newbie") {
