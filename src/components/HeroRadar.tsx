@@ -109,8 +109,19 @@ export function HeroRadar({
 
     let frame = 0;
     const started = performance.now();
+    let pausedAt = 0;
+    let pausedTotal = 0;
     const tick = (now: number) => {
-      const sweep = ((now - started) / SWEEP_MS) * 360 % 360;
+      if (document.documentElement.dataset.menuOpen === "true") {
+        if (!pausedAt) pausedAt = now;
+        frame = 0;
+        return;
+      }
+      if (pausedAt) {
+        pausedTotal += now - pausedAt;
+        pausedAt = 0;
+      }
+      const sweep = ((now - started - pausedTotal) / SWEEP_MS) * 360 % 360;
       const prev = sweepRef.current;
       sweepRef.current = sweep;
       if (beamRef.current) {
@@ -140,8 +151,21 @@ export function HeroRadar({
       frame = window.requestAnimationFrame(tick);
     };
 
+    const resume = () => {
+      if (document.documentElement.dataset.menuOpen === "true" || frame) return;
+      frame = window.requestAnimationFrame(tick);
+    };
+    const observer = new MutationObserver(resume);
+    observer.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ["data-menu-open"],
+    });
+
     frame = window.requestAnimationFrame(tick);
-    return () => window.cancelAnimationFrame(frame);
+    return () => {
+      observer.disconnect();
+      window.cancelAnimationFrame(frame);
+    };
   }, [reduced, targets]);
 
   const readoutId = hoveredId ?? activeId;

@@ -34,6 +34,10 @@ body {
   min-height: 100%;
 }
 
+html {
+  scrollbar-gutter: stable;
+}
+
 body {
   margin: 0;
   background:
@@ -536,6 +540,28 @@ textarea {
   outline: none;
 }
 
+@media (max-width: 768px) {
+  header {
+    background: #06080b;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}
+
+html[data-menu-open] header {
+  backdrop-filter: blur(0px);
+  -webkit-backdrop-filter: blur(0px);
+}
+
+html[data-menu-open] .radar-sweep,
+html[data-menu-open] .radar-ring,
+html[data-menu-open] .radar-pulse,
+html[data-menu-open] .hero-radar-hub,
+html[data-menu-open] .ticker-track,
+html[data-menu-open] .scan-bar {
+  animation-play-state: paused;
+}
+
 .site-menu-root {
   position: fixed;
   inset: 0;
@@ -548,13 +574,19 @@ textarea {
   pointer-events: auto;
 }
 
+.site-menu-root[data-warming="true"] {
+  opacity: 0;
+  pointer-events: none;
+}
+
 .site-menu-backdrop {
   position: absolute;
   inset: 0;
   border: 0;
   background: rgba(4, 8, 10, 0.62);
   opacity: 0;
-  transition: opacity 0.18s ease;
+  transition: opacity 220ms ease-out;
+  will-change: opacity;
 }
 
 .site-menu-drawer {
@@ -568,9 +600,15 @@ textarea {
   border-left: 1px solid var(--line);
   background: #0b1114;
   padding: 1.1rem 1rem 1.5rem;
-  box-shadow: -18px 0 40px rgba(0, 0, 0, 0.28);
   transform: translateX(100%);
-  transition: transform 0.2s ease;
+  transition: transform 220ms ease-out;
+  will-change: transform;
+  contain: layout paint;
+}
+
+.site-menu-root[data-warming="true"] .site-menu-backdrop,
+.site-menu-root[data-warming="true"] .site-menu-drawer {
+  transition: none;
 }
 
 .site-menu-root[data-open="true"] .site-menu-backdrop {

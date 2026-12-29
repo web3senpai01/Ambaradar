@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState, type CSSProperties } from "react";
+import { memo, useCallback, useEffect, useMemo, useState, type CSSProperties } from "react";
 import {
   CURATOR_HANDLE,
   CURATOR_URL,
@@ -355,23 +355,25 @@ export function Directory({ catalog }: { catalog: Catalog }) {
     ? catalog.programs.find((program) => program.id === spotlightId) ?? null
     : null;
 
-  function toggleSaved(id: string) {
+  const toggleSaved = useCallback((id: string) => {
     setSavedIds((current) => {
       const next = toggleId(current, id);
       saveSavedIds(next);
       return next;
     });
-  }
+  }, []);
 
-  function toggleApplied(id: string) {
+  const toggleApplied = useCallback((id: string) => {
     setAppliedIds((current) => {
       const next = toggleId(current, id);
       saveAppliedIds(next);
       return next;
     });
-  }
+  }, []);
 
-  async function copyProgramLink(id: string) {
+  const openMatcher = useCallback(() => setMatcherOpen(true), []);
+
+  const copyProgramLink = useCallback(async (id: string) => {
     const url = programShareUrl(id);
     try {
       await navigator.clipboard.writeText(url);
@@ -387,7 +389,7 @@ export function Directory({ catalog }: { catalog: Catalog }) {
     window.setTimeout(() => {
       setCopiedId((current) => (current === id ? null : current));
     }, 1600);
-  }
+  }, []);
 
   function closeSpotlight() {
     setSpotlightId(null);
@@ -416,7 +418,7 @@ export function Directory({ catalog }: { catalog: Catalog }) {
 
   return (
     <div className="relative z-10 min-h-screen">
-      <header className="sticky top-0 z-30 border-b border-[#243038]/80 bg-[#06080b]/82 backdrop-blur-md">
+      <header className="sticky top-0 z-30 border-b border-[#243038]/80 bg-[#06080b] md:bg-[#06080b]/82 md:backdrop-blur-md">
         <div className="mx-auto grid max-w-7xl grid-cols-[minmax(0,1fr)_auto] items-center gap-x-3 gap-y-2 px-4 py-3 sm:flex sm:justify-between sm:px-6">
           <a href="#top" className="flex items-center gap-3">
             <RadarMark />
@@ -715,10 +717,10 @@ export function Directory({ catalog }: { catalog: Catalog }) {
                   saved={savedSet.has(program.id)}
                   applied={appliedSet.has(program.id)}
                   copied={copiedId === program.id}
-                  onUnlock={() => setMatcherOpen(true)}
-                  onToggleSaved={() => toggleSaved(program.id)}
-                  onToggleApplied={() => toggleApplied(program.id)}
-                  onCopy={() => copyProgramLink(program.id)}
+                  onUnlock={openMatcher}
+                  onToggleSaved={toggleSaved}
+                  onToggleApplied={toggleApplied}
+                  onCopy={copyProgramLink}
                 />
               ))}
             </div>
@@ -908,7 +910,7 @@ function CardActions({
   );
 }
 
-function ProgramCard({
+const ProgramCard = memo(function ProgramCard({
   program,
   today,
   match,
@@ -927,9 +929,9 @@ function ProgramCard({
   applied: boolean;
   copied: boolean;
   onUnlock: () => void;
-  onToggleSaved: () => void;
-  onToggleApplied: () => void;
-  onCopy: () => void;
+  onToggleSaved: (id: string) => void;
+  onToggleApplied: (id: string) => void;
+  onCopy: (id: string) => void;
 }) {
   const applyOk = isHttpUrl(program.applyUrl);
   const sourceOk = isHttpUrl(program.verifiedSourceUrl);
@@ -1039,9 +1041,9 @@ function ProgramCard({
         saved={saved}
         applied={applied}
         copied={copied}
-        onToggleSaved={onToggleSaved}
-        onToggleApplied={onToggleApplied}
-        onCopy={onCopy}
+        onToggleSaved={() => onToggleSaved(program.id)}
+        onToggleApplied={() => onToggleApplied(program.id)}
+        onCopy={() => onCopy(program.id)}
       />
 
       <div className="mt-4 flex items-end justify-between gap-3 border-t border-[#243038] pt-3">
@@ -1076,7 +1078,7 @@ function ProgramCard({
       </div>
     </article>
   );
-}
+});
 
 function ProgramSpotlight({
   program,

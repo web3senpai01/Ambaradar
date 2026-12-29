@@ -192,7 +192,7 @@ export function ProfileAudit() {
 
   return (
     <div className="relative z-10 min-h-screen">
-      <header className="sticky top-0 z-30 border-b border-[#243038]/80 bg-[#06080b]/82 backdrop-blur-md">
+      <header className="sticky top-0 z-30 border-b border-[#243038]/80 bg-[#06080b] md:bg-[#06080b]/82 md:backdrop-blur-md">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
           <Link href="/" className="flex items-center gap-3">
             <RadarMark />
