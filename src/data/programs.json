@@ -1,7 +1,71 @@
 {
-  "updatedAt": "2026-12-29T19:26:01Z",
+  "updatedAt": "2026-12-30T08:13:45Z",
   "curatedBy": "@Senpai_o1",
   "programs": [
+    {
+      "status": "Open",
+      "addedAt": "2026-12-30",
+      "id": "bit2me-ambassador",
+      "name": "Bit2Me Ambassador Program",
+      "project": "Bit2Me",
+      "projectHandle": "@bit2me",
+      "projectXUrl": "https://x.com/bit2me",
+      "niche": "CEX & Exchanges",
+      "rewardSummary": "Monthly USDT compensation for verified contributions such as published content, community moderation and events, plus merch and early access",
+      "rewardType": "Stipend / Grants",
+      "summary": "Global ambassador program for creators, community moderators, event organizers and educators representing Bit2Me, a MiCA-authorized crypto platform. Ambassadors publish content, moderate communities, organize events and help people understand regulated crypto. The program is global, with a special focus on Europe and Spanish-speaking markets.",
+      "requirements": [
+        "Be over 18 and apply through the official Bit2Me ambassador form",
+        "Have a verified Bit2Me account to participate",
+        "Create content, moderate communities, organize events or educate others about Bit2Me",
+        "No thousands of followers required; the form includes a fewer-than-1,000 option"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Moderator",
+        "Event Organizer"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "verifiedSourceUrl": "https://bit2me.com/ambassadors",
+      "verifiedSourceLabel": "Official Bit2Me Ambassadors Page",
+      "applyUrl": "https://form.typeform.com/to/nQ2Y7lGZ",
+      "officialPostUrl": null,
+      "regions": null
+    },
+    {
+      "status": "Open",
+      "addedAt": "2026-12-30",
+      "id": "coindepo-ambassador",
+      "name": "CoinDepo Ambassador Program",
+      "project": "CoinDepo",
+      "projectHandle": "@DepoCoin",
+      "projectXUrl": "https://x.com/DepoCoin",
+      "niche": "CEX & Exchanges",
+      "rewardSummary": "Regular monthly ambassador rewards plus additional performance bonuses, paid in USDC",
+      "rewardType": "Monthly USDC",
+      "summary": "Country ambassador program for CoinDepo, a crypto earn platform. Ambassadors represent CoinDepo in their country, create content in their language, build the local community and support partner outreach. Approved ambassadors receive regular monthly rewards and additional performance bonuses in USDC.",
+      "requirements": [
+        "Be a CoinDepo customer with a registered CoinDepo account",
+        "Have a LinkedIn profile",
+        "Apply through the official ambassador form and describe how you can promote CoinDepo",
+        "Represent and promote CoinDepo in your country and language"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder",
+        "Regional Lead"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": null,
+      "deadlineLabel": "Rolling",
+      "verifiedSourceUrl": "https://coindepo.com/affiliate/ambassadors",
+      "verifiedSourceLabel": "Official CoinDepo Ambassadors Page",
+      "applyUrl": "https://coindepo.com/affiliate/ambassadors#formAmbassador",
+      "officialPostUrl": null,
+      "regions": null
+    },
     {
       "status": "Open",
       "addedAt": "2026-12-29",
@@ -2178,36 +2242,6 @@
       "deadlineLabel": "Rolling",
       "projectXUrl": "https://x.com/Univex_Network",
       "officialPostUrl": null,
-      "regions": null
-    },
-    {
-      "id": "honey-badger-ambassador",
-      "name": "Honey Badger Ambassador Program",
-      "project": "Honey Badger",
-      "projectHandle": "@HoneBadgerX",
-      "niche": "Gaming & Metaverse",
-      "rewardSummary": "1,000,000 $HBDGR pool plus USDT and weekly USDT rewards",
-      "rewardType": "Prize Pool",
-      "summary": "Honey Badger ambassador program for content creation, community engagement and promotion.",
-      "requirements": [
-        "Content creation, community engagement and promotion",
-        "Apply through the official form",
-        "No follower minimum listed"
-      ],
-      "idealRoles": [
-        "Content Creator",
-        "Community Builder"
-      ],
-      "minFollowers": "Under 1K",
-      "verifiedSourceUrl": "https://x.com/HoneBadgerX/status/2122767145247375429",
-      "verifiedSourceLabel": "Official X Announcement",
-      "applyUrl": "https://forms.gle/yiwsEGpSrHQbXfRa6",
-      "status": "Open",
-      "addedAt": "2026-12-27",
-      "deadline": null,
-      "deadlineLabel": "Rolling",
-      "projectXUrl": "https://x.com/HoneBadgerX",
-      "officialPostUrl": "https://x.com/HoneBadgerX/status/2122767145247375429",
       "regions": null
     },
     {

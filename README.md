@@ -8,7 +8,7 @@ AmbaRadar is a source-verified directory of open Web3 ambassador and creator pro
 
 ## Features
 
-- **103 verified programs across 9 niches** — L1 & Infrastructure, DeFi, Wallets & Payments, AI & Web3, CEX & Exchanges, Gaming & Metaverse, DePIN & RWA, Campus & Student, and Creator Networks.
+- **104 verified programs across 9 niches** — L1 & Infrastructure, DeFi, Wallets & Payments, AI & Web3, CEX & Exchanges, Gaming & Metaverse, DePIN & RWA, Campus & Student, and Creator Networks.
 - **Official verification links** — clickable project X profiles plus the original X announcement used to verify each listing.
 - **Region tags** — listings limited to specific regions show those regions on the card.
 - **Find My Match %** — compatibility scoring based on role, niche, and follower range.
