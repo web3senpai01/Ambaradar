@@ -1,7 +1,39 @@
 {
-  "updatedAt": "2026-12-30T08:13:45Z",
+  "updatedAt": "2026-12-31T08:20:27Z",
   "curatedBy": "@Senpai_o1",
   "programs": [
+    {
+      "status": "Open",
+      "addedAt": "2026-12-31",
+      "id": "aivon-ambassador-program",
+      "name": "AIVON Network Ambassador Program",
+      "project": "AIVON Network",
+      "projectHandle": "@Aivon_Network",
+      "projectXUrl": "https://x.com/Aivon_Network",
+      "niche": "L1 & Infrastructure",
+      "rewardSummary": "USDT and VON rewards based on contributions such as post views, video views, promotional activity and community engagement",
+      "rewardType": "Perks & Rewards",
+      "summary": "Ambassador program for AIVON Network, a community-powered Layer 1 network. Community members, content creators and influencers can apply in the AIVON app. Rewards in USDT and VON are based on contributions, including post views, video views, promotional activities and community engagement. Applications stay open until Jan 15, 2027.",
+      "requirements": [
+        "Update the AIVON Network app to the latest version",
+        "Submit the ambassador application from the Ambassador Program section inside the app",
+        "Apply by Jan 15, 2027",
+        "Contribute through content, promotion and community engagement"
+      ],
+      "idealRoles": [
+        "Content Creator",
+        "Community Builder",
+        "Influencer"
+      ],
+      "minFollowers": "Under 1K",
+      "deadline": "2027-01-15",
+      "deadlineLabel": "Apply by Jan 15, 2027",
+      "verifiedSourceUrl": "https://x.com/Aivon_Network/status/2138213082484576329",
+      "verifiedSourceLabel": "Official X Announcement",
+      "applyUrl": "https://x.com/Aivon_Network/status/2138213082484576329",
+      "officialPostUrl": "https://x.com/Aivon_Network/status/2138213082484576329",
+      "regions": null
+    },
     {
       "status": "Open",
       "addedAt": "2026-12-30",
@@ -160,38 +192,6 @@
       "verifiedSourceLabel": "Official X Announcement",
       "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSc3FBfmVS84qD7G_d4_vdulN29sEAUVZMmp5T1UCDd1Bx7QHA/viewform",
       "officialPostUrl": "https://x.com/AuxiteGlobal/status/2137949236578877758",
-      "regions": null
-    },
-    {
-      "status": "Open",
-      "addedAt": "2026-12-29",
-      "id": "bittap-founding-100-creators",
-      "name": "BitTap Founding 100 Creator Challenge",
-      "project": "BitTap",
-      "projectHandle": "@BitTapGlobal",
-      "projectXUrl": "https://x.com/BitTapGlobal",
-      "niche": "CEX & Exchanges",
-      "rewardSummary": "5 USDT for the first qualified original post, access to 300 USDT in additional cash rewards, plus a 50 USDT trial coupon",
-      "rewardType": "Fixed / Per Post",
-      "summary": "Creator challenge for 100 founding creators. BitTap is looking for crypto creators, traders, educators and community builders to make original posts. No deposit or trading is required to apply or take part. The official post says to apply by Dec 30, and the challenge runs through Jan 6.",
-      "requirements": [
-        "Crypto creators, traders, educators or community builders",
-        "Share 1–3 links to original content",
-        "A BitTap UID is required for reward distribution",
-        "Must be at least 18"
-      ],
-      "idealRoles": [
-        "Content Creator",
-        "Crypto Educator",
-        "Community Builder"
-      ],
-      "minFollowers": "Under 1K",
-      "deadline": "2026-12-30",
-      "deadlineLabel": "Apply by Dec 30, 2026",
-      "verifiedSourceUrl": "https://x.com/BitTapGlobal/status/2137458544010207512",
-      "verifiedSourceLabel": "Official X Announcement",
-      "applyUrl": "https://forms.gle/GM3U3vgHBEHSzPbs5",
-      "officialPostUrl": "https://x.com/BitTapGlobal/status/2137458544010207512",
       "regions": null
     },
     {
@@ -477,38 +477,6 @@
       "verifiedSourceLabel": "Official Application Form (listed in @shelleymaeph roundup)",
       "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdYtqV0LMqv_DgxDeHal57BRj618ztYcSvoP6vmO6XPcENe-w/viewform",
       "officialPostUrl": null,
-      "regions": null
-    },
-    {
-      "status": "Open",
-      "addedAt": "2026-12-27",
-      "id": "quantarc-ambassador-cohort-2",
-      "name": "Quant Arc Ambassador Program (Cohort 2)",
-      "project": "Quant Arc",
-      "projectHandle": "@quantarcai",
-      "projectXUrl": "https://x.com/quantarcai",
-      "niche": "DeFi",
-      "rewardSummary": "Rewards and payouts scaled by contribution",
-      "rewardType": "Perks & Rewards",
-      "summary": "Grow the Quant Arc quant-strategy ecosystem through original write-ups, backtest walkthroughs, threads and community Spaces, with direct team access.",
-      "requirements": [
-        "Write about Quant Arc in your own voice",
-        "Be active in Discord and X regularly",
-        "Help new builders with strategies, backtesting and setup",
-        "Genuine interest in algorithmic trading"
-      ],
-      "idealRoles": [
-        "Thread Writer",
-        "Community Builder",
-        "Trader / DeFi User"
-      ],
-      "minFollowers": "Under 1K",
-      "deadline": "2027-01-14",
-      "deadlineLabel": "Apply by Jan 14, 2027",
-      "verifiedSourceUrl": "https://x.com/quantarcai/status/2135379420202385661",
-      "verifiedSourceLabel": "Official X Announcement",
-      "applyUrl": "https://forms.gle/xA892m93c3AFmCr16",
-      "officialPostUrl": "https://x.com/quantarcai/status/2135379420202385661",
       "regions": null
     },
     {
